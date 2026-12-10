@@ -1,148 +1,77 @@
-/* PartyCart redesign DRAFT, Dec 8, 2026. Not live.
-   Dec 8 research fixes: Georgia committed as display face, muted text
-   darkened to #6b5a4c for WCAG AA, whole-card tap targets, 66ch post measure,
-   nav / about / related / save-button styles, focus + reduced-motion. */
-:root {
-  --cream: #fdf8f0;
-  --paper: #fffdf8;
-  --ink: #3a2e28;
-  /* Was #857468: 4.23:1 on cream, 4.40:1 on paper, 3.62:1 on blush (all fail AA).
-     #6b5a4c: 6.22:1 on cream, 6.47:1 on paper, 5.32:1 on blush, 5.60:1 on gold-soft. */
-  --muted: #6b5a4c;
-  --evergreen: #1f4634;
-  --evergreen-dark: #173527;
-  --berry: #a63d50;
-  --blush: #f7e3dc;
-  --gold: #b98a2f; /* decorative trim only, 2.95:1 on cream: never text */
-  --gold-soft: #f6ecd4;
-  --line: #ecdfca;
-  --radius: 1rem;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0; background: var(--cream); color: var(--ink);
-  font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
-  font-size: 1.05rem; line-height: 1.7;
-}
-/* Georgia is the display face, on purpose: zero webfont bytes. */
-h1, h2, h3, .brand { font-family: Georgia, "Times New Roman", serif; }
-a:focus-visible, button:focus-visible, input:focus-visible {
-  outline: 3px solid var(--berry); outline-offset: 3px; border-radius: 4px;
-}
-.site-header a:focus-visible { outline-color: var(--gold-soft); }
-.site-header {
-  background: linear-gradient(160deg, var(--evergreen) 0%, var(--evergreen-dark) 100%);
-  color: #fff; text-align: center; padding: 2.2rem 1rem 1.6rem;
-  border-bottom: 6px dotted var(--gold-soft);
-}
-.brand { display: inline-flex; align-items: center; gap: .6rem; color: #fff; text-decoration: none; font-size: 2.3rem; font-weight: 700; min-height: 44px; }
-.brand-mark { display: inline-flex; width: 2.1rem; height: 2.1rem; color: var(--gold-soft); }
-.brand-mark svg { width: 100%; height: 100%; }
-.tagline { margin: .4rem auto 0; max-width: 32rem; color: #e6efe7; font-style: italic; font-family: Georgia, serif; }
-.site-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .25rem 1.4rem; margin-top: .7rem; }
-.site-nav a {
-  color: #fff; text-decoration: none; font-weight: 700; font-size: .98rem;
-  display: inline-flex; align-items: center; min-height: 44px; padding: 0 .35rem;
-}
-.site-nav a:hover { color: var(--gold-soft); text-decoration: underline; }
-.wrap { max-width: 62rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
-.disclosure { text-align: center; color: var(--muted); font-size: .9rem; }
-.welcome { max-width: 66ch; margin: 1.4rem auto 0; text-align: left; }
-.welcome h1 { font-size: 2.1rem; line-height: 1.2; color: var(--evergreen-dark); }
-section h2 { color: var(--evergreen-dark); text-align: center; font-size: 1.6rem; margin-top: 2.8rem; }
-section h2::after { content: ""; display: block; width: 3.5rem; height: 3px; background: var(--berry); border-radius: 2px; margin: .45rem auto 0; }
-.section-note { color: var(--muted); text-align: center; }
-.eyebrow { text-align: center; text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 700; color: var(--berry); margin: 0 0 .2rem; }
-.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(16.5rem, 1fr)); gap: 1.2rem; margin-top: 1.4rem; }
-/* Whole card is one tap target: the title link stretches over the card.
-   One link per card in the tab order; the "Read the story" line is a span. */
-.card { position: relative; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 10px rgba(58,46,40,.06); transition: transform .15s ease, box-shadow .15s ease; }
-.card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(58,46,40,.12); }
-.card:focus-within { outline: 3px solid var(--berry); outline-offset: 3px; }
-.card h3 a::after { content: ""; position: absolute; inset: 0; }
-.card img { display: block; width: 100%; height: 11rem; object-fit: cover; }
-.card-body { padding: 1rem 1.15rem 1.15rem; display: flex; flex-direction: column; flex: 1; }
-.card-body .read-link { margin-top: auto; padding-top: .4rem; }
-.index-hero-link { display: block; text-decoration: none; }
-.index-hero { display: block; width: 100%; aspect-ratio: 1200 / 504; max-height: 26rem; object-fit: cover; border-radius: var(--radius); box-shadow: 0 6px 24px rgba(58,46,40,.14); margin: 1.2rem 0 0; }
-.hero-caption { display: block; text-align: center; margin: .55rem 0 0; }
-.hero-caption .read-link { display: inline-flex; align-items: center; min-height: 44px; }
-.card h3 { margin: 0 0 .4rem; font-size: 1.15rem; line-height: 1.3; }
-.card h3 a { color: var(--evergreen); text-decoration: none; }
-.card:hover h3 a, .card:focus-within h3 a { color: var(--berry); }
-.card p { margin: 0 0 .7rem; font-size: .97rem; }
-.read-link { color: var(--berry); font-weight: 700; text-decoration: none; }
-.planner { background: var(--gold-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.6rem; margin-top: 2.8rem; }
-.planner h2 { margin-top: 0; }
-.planner h2::after { display: none; }
-.about { max-width: 66ch; margin: 2.8rem auto 0; text-align: left; }
-.about h2 { text-align: left; }
-.about h2::after { margin: .45rem 0 0; }
-.post { max-width: 66ch; margin: 0 auto; }
-.post h1 { font-size: 2.1rem; line-height: 1.2; color: var(--evergreen-dark); text-align: center; }
-.byline { text-align: center; color: var(--muted); font-size: .95rem; margin: -.4rem 0 1.4rem; }
-.post h2 { text-align: left; font-size: 1.45rem; margin-top: 2.4rem; }
-.post h2::after { margin: .45rem 0 0; }
-.post-hero { margin: 0 0 1.6rem; }
-.post-hero img { display: block; width: 100%; aspect-ratio: 1200 / 504; max-height: 36rem; object-fit: cover; border-radius: var(--radius); box-shadow: 0 6px 24px rgba(58,46,40,.14); }
-.post-hero figcaption { color: var(--muted); font-size: .9rem; text-align: center; margin-top: .5rem; }
-.post-actions { display: flex; flex-wrap: wrap; gap: .7rem; justify-content: center; margin: 0 0 1.6rem; }
-.pill-link {
-  display: inline-flex; align-items: center; min-height: 44px; padding: .5rem 1.15rem;
-  border-radius: 2rem; font-weight: 700; text-decoration: none;
-  background: var(--berry); color: #fff;
-}
-.pill-link:hover { background: #8c3244; }
-.pill-link--save { background: var(--evergreen); }
-.pill-link--save:hover { background: var(--evergreen-dark); }
-.shop-line { font-size: .97rem; }
-.shop-line a { color: var(--berry); font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; }
-.cart-disclosure { color: var(--muted); font-size: .9rem; }
-.cart-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.2rem; }
-.cart-item { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 10px rgba(58,46,40,.06); }
-.cart-item img { display: block; width: 100%; height: 13rem; object-fit: cover; }
-.cart-body { padding: .95rem 1.15rem 1.15rem; }
-.cart-body h3 { margin: 0 0 .4rem; font-size: 1.08rem; line-height: 1.3; }
-.cart-attrs { color: var(--muted); font-size: .9rem; margin: 0 0 .4rem; }
-.cart-body p { font-size: .96rem; }
-.shop-link { display: inline-flex; align-items: center; min-height: 44px; background: var(--berry); color: #fff; font-weight: 700; text-decoration: none; padding: .5rem 1rem; border-radius: 2rem; margin-top: .3rem; }
-.shop-link:hover { background: #8c3244; }
-.related { margin-top: 2.8rem; }
-.back-link { text-align: center; margin-top: 1.4rem; }
-.back-link a { color: var(--berry); font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; }
-/* Subscribe: blush panel is the closer; compact inline version is the
-   second placement (after the index welcome, after the post cart). */
-.subscribe { background: var(--blush); border-top: 6px dotted var(--gold-soft); border-radius: var(--radius); padding: 1.8rem 1.6rem; margin: 3rem auto 0; max-width: 44rem; text-align: center; }
-.subscribe h2 { margin-top: 0; }
-.subscribe p { max-width: 30rem; margin: .6rem auto 1.1rem; }
-.subscribe form { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; align-items: end; }
-.subscribe label { display: block; text-align: left; font-weight: 700; font-size: .92rem; margin-bottom: .3rem; }
-.subscribe input[type="email"] { font: inherit; min-height: 44px; padding: .65rem 1rem; border: 1px solid var(--muted); border-radius: 2rem; min-width: min(18rem, 100%); background: #fff; }
-.subscribe button { font: inherit; font-weight: 700; min-height: 44px; background: var(--evergreen); color: #fff; border: 0; border-radius: 2rem; padding: .65rem 1.4rem; cursor: pointer; }
-.subscribe button:hover { background: var(--evergreen-dark); }
-.subscribe .fine { font-size: .9rem; color: var(--muted); margin-top: .8rem; }
-.subscribe--inline { padding: 1.3rem 1.4rem; margin-top: 2.2rem; }
-.subscribe--inline h2 { font-size: 1.3rem; }
-/* Reserved ad slot: collapses to nothing while empty. Enable later by
-   dropping an ad unit inside and removing the .ad-slot--empty class. */
-.ad-slot { margin: 2rem auto; max-width: 44rem; text-align: center; }
-.ad-slot--empty { display: none; }
-.site-footer { border-top: 6px dotted var(--gold-soft); text-align: center; color: var(--muted); padding: 1.5rem 1rem 2.5rem; font-size: .95rem; }
-.site-footer a { color: var(--evergreen); }
-.footer-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .25rem 1.4rem; margin-bottom: .6rem; }
-.footer-nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: none; }
-.footer-nav a:hover { text-decoration: underline; }
-@media (max-width: 40rem) {
-  /* Trimmed so brand, tagline, nav, and the top of the hero share screen one. */
-  .site-header { padding: 1.15rem .8rem .8rem; }
-  .brand { font-size: 1.8rem; }
-  .tagline { font-size: .95rem; margin-top: .2rem; }
-  .site-nav { margin-top: .3rem; gap: .1rem .9rem; }
-  .wrap { padding-top: .9rem; }
-  .welcome h1, .post h1 { font-size: 1.65rem; }
-  .cart-list { grid-template-columns: 1fr; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .card { transition: none; }
-  .card:hover { transform: none; }
-}
+/* PartyCart premium editorial redesign Dec 9 2026. Research basis: high-value home/party blogs use cream masthead, hairline rules, letterspaced nav, large light serif, borderless cards, one accent CTA, author/trust signals, generous whitespace. No dotted trim, no pills. */
+:root{--cream:#faf6ef;--paper:#fffdf9;--ink:#2e2a26;--muted:#6b5a4c;--evergreen:#1f4634;--evergreen-dark:#142e22;--berry:#9c3a4c;--blush:#f3e6dd;--gold:#b98a2f;--gold-soft:#e9dcc0;--line:#e3d8c6;--radius:4px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;font-size:1.06rem;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+a{color:var(--berry)}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--berry);outline-offset:3px}
+.site-header{background:var(--cream);color:var(--evergreen-dark);text-align:center;padding:2.6rem 1rem 0}
+.brand{display:inline-flex;align-items:center;gap:.55rem;color:var(--evergreen-dark);text-decoration:none;font-size:2.9rem;letter-spacing:.01em;line-height:1;min-height:44px}
+.brand-mark{display:inline-flex;width:1.7rem;height:1.7rem;color:var(--gold)}.brand-mark svg{width:100%;height:100%}
+.tagline{margin:.7rem auto 1.5rem;max-width:36rem;color:var(--muted);font-family:Georgia,serif;font-style:italic;font-size:1.02rem}
+.site-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.2rem 2.2rem;border-top:1px solid var(--line);border-bottom:3px double var(--gold-soft);padding:.35rem 0}
+.site-nav a{color:var(--evergreen-dark);text-decoration:none;font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;min-height:44px}
+.site-nav a:hover{color:var(--berry)}
+.wrap{max-width:68rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+.disclosure{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.02em}
+.index-hero-link{display:block;position:relative;text-decoration:none}
+.index-hero{display:block;width:100%;aspect-ratio:1200/504;max-height:30rem;object-fit:cover;border-radius:2px}
+.hero-caption{position:absolute;left:0;bottom:0;background:rgba(20,46,34,.88);color:#fff;padding:.7rem 1.2rem}
+.hero-caption .read-link{color:#fff;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;display:inline-flex;align-items:center;min-height:32px}
+.welcome{max-width:44rem;margin:3.2rem auto 0;text-align:center}
+.welcome h1{font-size:2.7rem;line-height:1.15;color:var(--evergreen-dark);margin:.4rem 0 1.1rem}
+.welcome p{text-align:left}
+.eyebrow{text-align:center;text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--berry);margin:0}
+section h2{color:var(--evergreen-dark);text-align:center;font-size:2rem;margin:3.6rem 0 .4rem}
+section h2::after{content:"";display:block;width:2.6rem;height:1px;background:var(--gold);margin:.7rem auto 0}
+.section-note{color:var(--muted);text-align:center;max-width:36rem;margin:.6rem auto 0}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:2.2rem 1.8rem;margin-top:2.2rem}
+.card{position:relative;display:flex;flex-direction:column;background:transparent}
+.card h3 a::after{content:"";position:absolute;inset:0}
+.card img{display:block;width:100%;height:12.5rem;object-fit:cover;border-radius:2px}
+.card-body{padding:1rem .1rem 0;display:flex;flex-direction:column;flex:1;border-top:1px solid var(--line);margin-top:1rem}
+.card h3{margin:0 0 .45rem;font-size:1.32rem;line-height:1.28}
+.card h3 a{color:var(--evergreen-dark);text-decoration:none}.card:hover h3 a{color:var(--berry)}
+.card p{margin:0 0 .8rem;font-size:.97rem;color:#4a423b}
+.read-link{color:var(--berry);font-weight:700;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;margin-top:auto}
+.planner{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);padding:2rem 2.2rem;margin-top:3.6rem}
+.planner h2{margin-top:0}.planner h2::after{display:none}
+.about{max-width:44rem;margin:3.6rem auto 0}.about h2{text-align:left}.about h2::after{margin:.7rem 0 0}
+.post{max-width:42rem;margin:0 auto}
+.post h1{font-size:2.6rem;line-height:1.18;color:var(--evergreen-dark);text-align:center;margin:.6rem 0 1rem}
+.byline{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 2rem}
+.post h2{text-align:left;font-size:1.65rem;margin-top:2.8rem}.post h2::after{margin:.6rem 0 0}
+.post-hero{margin:0 0 2rem}.post-hero img{display:block;width:100%;aspect-ratio:1200/504;max-height:36rem;object-fit:cover;border-radius:2px}
+.post-hero figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:.6rem;font-style:italic}
+.post-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin:0 0 2rem}
+.pill-link{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1.3rem;border-radius:2px;font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;background:var(--berry);color:#fff}
+.pill-link--save{background:var(--evergreen)}
+.shop-line a{color:var(--berry);font-weight:700}
+.cart-disclosure{color:var(--muted);font-size:.88rem}
+.cart-list{display:grid;grid-template-columns:1fr 1fr;gap:2rem 1.8rem;margin-top:1.6rem}
+.cart-item{background:var(--paper);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.cart-item img{display:block;width:100%;height:13rem;object-fit:cover}
+.cart-body{padding:1.1rem 1.25rem 1.3rem}.cart-body h3{margin:0 0 .4rem;font-size:1.2rem;line-height:1.3}
+.cart-attrs{color:var(--muted);font-size:.88rem;margin:0 0 .4rem}
+.shop-link{display:inline-flex;align-items:center;min-height:44px;background:var(--evergreen);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:.55rem 1.15rem;border-radius:2px;margin-top:.4rem}
+.shop-link:hover{background:var(--berry)}
+.related{margin-top:3.6rem}.back-link{text-align:center;margin-top:2rem}
+.back-link a{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.subscribe{background:var(--evergreen-dark);color:#f5efe4;padding:2.6rem 2rem;margin:3.6rem auto 0;max-width:46rem;text-align:center;border-top:3px solid var(--gold)}
+.subscribe h2{color:#fff;margin-top:0}.subscribe h2::after{background:var(--gold)}
+.subscribe .eyebrow{color:var(--gold-soft)}
+.subscribe p{max-width:32rem;margin:.8rem auto 1.3rem}
+.subscribe form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;align-items:end}
+.subscribe label{display:block;text-align:left;font-weight:700;font-size:.85rem;margin-bottom:.35rem}
+.subscribe input[type=email]{font:inherit;min-height:48px;padding:.65rem 1rem;border:1px solid var(--gold-soft);border-radius:2px;min-width:min(19rem,100%);background:#fff;color:var(--ink)}
+.subscribe button{font:inherit;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem;min-height:48px;background:var(--berry);color:#fff;border:0;border-radius:2px;padding:.65rem 1.5rem;cursor:pointer}
+.subscribe .fine{font-size:.87rem;color:#cfd8cf;margin-top:1rem}.subscribe .fine a{color:var(--gold-soft)}
+.subscribe--inline{padding:2rem 1.6rem;margin-top:2.6rem}.subscribe--inline h2{font-size:1.55rem}
+.ad-slot{margin:2rem auto;max-width:44rem;text-align:center}.ad-slot--empty{display:none}
+.site-footer{background:var(--evergreen-dark);color:#cfd8cf;text-align:center;padding:2.6rem 1rem 3rem;font-size:.93rem;margin-top:0}
+.site-footer a{color:#fff}
+.footer-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.2rem 2rem;margin-bottom:1rem}
+.footer-nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;text-decoration:none}
+@media(max-width:40rem){.site-header{padding-top:1.6rem}.brand{font-size:2.15rem}.tagline{font-size:.95rem}.site-nav{gap:.1rem 1.1rem}.wrap{padding-top:1.2rem}.welcome h1,.post h1{font-size:1.95rem}section h2{font-size:1.6rem}.cart-list{grid-template-columns:1fr}.hero-caption{position:static;background:var(--evergreen-dark);text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html,body{overflow-x:hidden}img{max-width:100%}
+@media(max-width:40rem){.site-nav{gap:.1rem .85rem}.site-nav a{font-size:.72rem;letter-spacing:.1em}.tagline{padding:0 .5rem}}
