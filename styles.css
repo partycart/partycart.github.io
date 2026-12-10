@@ -6,7 +6,7 @@ h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif;font-weight:400}
 a{color:var(--berry)}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--berry);outline-offset:3px}
 .site-header{background:var(--cream);color:var(--evergreen-dark);text-align:center;padding:2.6rem 1rem 0}
 .brand{display:inline-flex;align-items:center;gap:.55rem;color:var(--evergreen-dark);text-decoration:none;font-size:2.9rem;letter-spacing:.01em;line-height:1;min-height:44px}
-.brand-mark{display:inline-flex;width:1.7rem;height:1.7rem;color:var(--gold)}.brand-mark svg{width:100%;height:100%}
+.brand-logo{width:min(320px,80vw);height:auto;display:block}
 .tagline{margin:.7rem auto 1.5rem;max-width:36rem;color:var(--muted);font-family:Georgia,serif;font-style:italic;font-size:1.02rem}
 .site-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.2rem 2.2rem;border-top:1px solid var(--line);border-bottom:3px double var(--gold-soft);padding:.35rem 0}
 .site-nav a{color:var(--evergreen-dark);text-decoration:none;font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;min-height:44px}
