@@ -75,3 +75,17 @@ section h2::after{content:"";display:block;width:2.6rem;height:1px;background:va
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 html,body{overflow-x:hidden}img{max-width:100%}
 @media(max-width:40rem){.site-nav{gap:.1rem .85rem}.site-nav a{font-size:.72rem;letter-spacing:.1em}.tagline{padding:0 .5rem}}
+
+/* Sticky cart bar (Dec 12, 2026): look pins earn saves, but the cart sits far down
+   each post, so outbound clicks lag. A quiet bottom bar keeps the cart one tap
+   away while reading. It steps aside while the cart itself is on screen. */
+#cart{scroll-margin-top:1rem}
+body:has(.cart-bar){padding-bottom:5.75rem}
+.cart-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--evergreen-dark);border-top:3px solid var(--gold);color:#f5efe4;padding:.65rem 1rem calc(.65rem + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(20,46,34,.22);transition:opacity .25s ease,transform .25s ease,visibility .25s}
+.cart-bar p{margin:0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1rem;line-height:1.35}
+.cart-bar a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.15rem;border-radius:2px;background:var(--cream);color:var(--evergreen-dark);font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.cart-bar a:hover{background:var(--gold-soft)}
+.cart-bar--hidden{opacity:0;visibility:hidden;transform:translateY(100%);pointer-events:none}
+@media(min-width:40rem){.cart-bar{left:50%;right:auto;bottom:1rem;width:min(42rem,calc(100% - 2rem));transform:translateX(-50%);border:1px solid var(--gold-soft);border-top:3px solid var(--gold);border-radius:4px;padding:.7rem 1.1rem}.cart-bar--hidden{transform:translateX(-50%) translateY(calc(100% + 1.5rem))}}
+@media(max-width:24rem){.cart-bar p{font-size:.92rem}.cart-bar a{padding:.6rem .8rem;letter-spacing:.06em}}
+@media(prefers-reduced-motion:reduce){.cart-bar{transition:none}}
