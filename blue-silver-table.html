@@ -348,5 +348,7 @@
 
 <!-- Pinterest Save button script: upgrades the visible Save link above. -->
 <script async defer src="//assets.pinterest.com/js/pinit.js"></script>
+<div class="cart-bar"><p>Ready when you are. The cart's right here.</p><a href="#cart">See the 7 pieces &darr;</a></div>
+<script>(function(){var b=document.querySelector('.cart-bar'),c=document.querySelector('.cart-list')||document.getElementById('cart');if(!b||!c||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){b.classList.toggle('cart-bar--hidden',e[0].isIntersecting);}).observe(c);})();</script>
 </body>
 </html>
