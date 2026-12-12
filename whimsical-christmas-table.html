@@ -112,7 +112,7 @@
       <li><strong>Grab batteries.</strong> The gingerbread house takes two AAA batteries, and they are not included.</li>
     </ul>
 
-    <h2>The cart</h2>
+    <h2 id="cart">The cart</h2>
     <p>Seven pieces build the look: snow down the middle, peppermint at every seat, red glass for depth, gingerbread at the center, paper color behind the table, a pink nutcracker at the end, and hot pink candlelight over it all. If the budget only stretches to three, start with the plates, goblets, and gingerbread house. Those three carry the theme even on a plain white cloth.</p>
 
     <div class="cart-list">
@@ -229,5 +229,7 @@
   <p class="disclosure">As an Amazon Associate, I earn from qualifying purchases.</p>
 </footer>
 
+<div class="cart-bar"><p>Ready when you are. The cart's right here.</p><a href="#cart">See the 7 pieces &darr;</a></div>
+<script>(function(){var b=document.querySelector('.cart-bar'),c=document.querySelector('.cart-list')||document.getElementById('cart');if(!b||!c||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){b.classList.toggle('cart-bar--hidden',e[0].isIntersecting);}).observe(c);})();</script>
 </body>
 </html>
