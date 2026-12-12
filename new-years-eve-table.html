@@ -103,4 +103,6 @@
 </main>
 <footer class="site-footer"><nav class="footer-nav" aria-label="Footer"><a href="index.html#stories">Tables</a><a href="index.html#boards">Boards</a><a href="resources.html">Resources</a><a href="index.html#about">About</a><a href="#subscribe">Subscribe</a></nav><p>PartyCart, Atlanta, Georgia. Find every table on <a href="https://www.pinterest.com/partycart/">Pinterest</a>.</p><p class="disclosure">As an Amazon Associate, I earn from qualifying purchases.</p></footer>
 <script async defer src="//assets.pinterest.com/js/pinit.js"></script>
+<div class="cart-bar"><p>Ready when you are. The cart's right here.</p><a href="#cart">See the 7 pieces &darr;</a></div>
+<script>(function(){var b=document.querySelector('.cart-bar'),c=document.querySelector('.cart-list')||document.getElementById('cart');if(!b||!c||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){b.classList.toggle('cart-bar--hidden',e[0].isIntersecting);}).observe(c);})();</script>
 </body></html>
