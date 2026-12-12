@@ -1,0 +1,15 @@
+# PartyCart
+
+> PartyCart is a party styling blog by Charli in Atlanta, Georgia. Each post is one styled table or party setup with a shoppable cart of the pieces that make the look. Prices and links are on each post. Some links are affiliate links.
+
+## Posts
+- [Pomegranate Christmas Table](https://partycart.github.io/pomegranate-christmas-table.html)
+- [Farmhouse Christmas Table](https://partycart.github.io/farmhouse-christmas-table.html)
+- [Pearls and Prosecco Bridal Shower Decor](https://partycart.github.io/pearls-prosecco-bridal-shower-decor.html)
+- [Dusty Blue Baby Shower](https://partycart.github.io/dusty-blue-baby-shower-table.html)
+- [Blue and Silver Christmas Table](https://partycart.github.io/blue-silver-table.html)
+- [Whimsical Christmas Table](https://partycart.github.io/whimsical-christmas-table.html)
+- [Heirloom Tartan Christmas Table](https://partycart.github.io/christmas-table.html)
+- [New Year's Eve Table](https://partycart.github.io/new-years-eve-table.html)
+- [Party Resources](https://partycart.github.io/resources.html)
+- [Frequently Asked Questions](https://partycart.github.io/faq.html)
