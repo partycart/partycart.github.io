@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build My Table: Party Table Calculator With Quantities, Cart and Timeline - PartyCart</title>
+<meta name="description" content="Free party table calculator. Pick occasion, colors, guest count and budget to get charger, napkin, glass and candle quantities, a shop-the-look cart, setup timeline and skip list.">
+<link rel="canonical" href="https://partycart.github.io/build-my-table.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PartyCart"><meta property="og:title" content="Build My Table - PartyCart"><meta property="og:description" content="Occasion, colors, guests, budget. Get quantities, cart, timeline and what to skip.">
+<link rel="stylesheet" href="styles.css"><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many charger plates and napkins do I need per guest?","acceptedAnswer":{"@type":"Answer","text":"One charger and one cloth napkin per guest, plus about 10 percent spares for napkins and glasses. Chargers rarely move, so a smaller spare buffer is fine."}},{"@type":"Question","name":"How many candles for a dinner table?","acceptedAnswer":{"@type":"Answer","text":"Two to four candles per table of six to eight, grouped low so guests can see across. Add one grouping per additional table."}},{"@type":"Question","name":"Are cart items the exact items pictured?","acceptedAnswer":{"@type":"Answer","text":"No. PartyCart cart pieces are shop-the-look matches, close in color, size and role, not exact items pictured."}}]}</script>
+<style>.tool{max-width:760px;margin:auto;padding:24px}.tool label{display:block;margin:14px 0 4px;font-weight:600}.tool select,.tool input{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;font-size:16px}.tool button{margin-top:18px;padding:14px 22px;border:0;border-radius:999px;background:#222;color:#fff;font-size:16px;cursor:pointer}#out{margin-top:24px;line-height:1.55}</style></head>
+<body><header class="site-header"><a class="brand" href="index.html"><span>PartyCart</span></a></header>
+<main class="tool"><h1>Build my table</h1>
+<p>Pick the occasion, colors, guest count and budget. You get quantities with spares, a shop-the-look cart from our tested tables, a setup timeline, and what to skip.</p>
+<label>Occasion</label><select id="occ"><option value="nye">New Year's Eve dinner</option><option value="gal">Galentine's / Valentine's</option><option value="baby">Baby shower</option><option value="bridal">Bridal shower</option><option value="dinner">Dinner party</option></select>
+<label>Colors</label><select id="col"><option>Black, ivory and gold</option><option>Chrome and silver</option><option>Pink and red</option><option>Sage and cream</option><option>Dusty blue and white</option><option>Pearl and cream</option></select>
+<label>Guests</label><input id="guests" type="number" min="2" max="100" value="8">
+<label>Budget</label><select id="bud"><option value="low">Under $100, core only</option><option value="mid" selected>$100 to $250, core plus finish</option><option value="high">$250+, full look</option></select>
+<button onclick="build()">Build my table</button>
+<div id="out" aria-live="polite"></div>
+<h2>Get the next table cart by email</h2>
+<form action="https://buttondown.com/api/emails/embed-subscribe/partycart" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/partycart','popupwindow')">
+<label for="bd-email">Email</label><input type="email" name="email" id="bd-email" required placeholder="you@example.com">
+<input type="hidden" name="tag" value="build-my-table"><button type="submit">Subscribe</button></form>
+<p><small>As an Amazon Associate, PartyCart earns from qualifying purchases. Cart pieces are shop-the-look matches, not exact items pictured. Prices change, check before buying.</small></p>
+</main>
+<script>
+const CARTS={
+nye:{page:"black-bow-new-years-eve-table.html",name:"Black Velvet Bow New Year's Eve Table",items:[["Velvet ribbon for bows","B0D7PQCQJM"],["Cream table runner","B08D5GGX85"],["Gold charger plates","B08T1YL6SM"],["Cloth napkins","B07T5S99JW"],["Champagne coupes","B0CY22T2Z7"],["Candle holders","B0FNR7VWB7"],["Taper candles","B096KR1G3L"]]},
+gal:{page:"galentines-day-table.html",name:"Galentine's Day Table",items:[["Table core piece","B0919NHWWW"],["Runner / linen","B0DMNWJ4JW"],["Chargers / plates","B0DTHXT425"],["Napkins","B0CWB424W5"],["Glassware","B0DFVZQDPZ"],["Candles","B0DLLGRKNT"],["Finishing decor","B094YMSSR9"]]},
+baby:{page:"woodland-sage-cream-baby-shower-table.html",name:"Woodland Sage and Cream Baby Shower Table",items:[["Table core piece","B0D97MY9D8"],["Runner / linen","B0DZNLG9W2"],["Plates / chargers","B0B93V2F1R"],["Napkins","B0G2CFB2L2"],["Glassware / cups","B09WN3924T"],["Candles / holders","B088F2DNJ3"],["Finishing decor","B0DMVW84FG"]]},
+bridal:{page:"pearls-prosecco-bridal-shower-decor.html",name:"Pearls and Prosecco Bridal Shower",items:[["Backdrop / garland","B09JWJJS2T"],["Table linen","B0CQ83GTFG"],["Plates / chargers","B0CKSWD3PK"],["Napkins","B0FHC6WBM6"],["Glassware","B0CGTXSX4R"],["Candles","B0CSYH28B8"],["Gold candlestick holders","B0F7HM6KX5"]]},
+dinner:{page:"pearl-cream-new-years-eve-table.html",name:"Pearl and Cream Dinner Table",items:[["Table core piece","B0FP24KWZF"],["Runner / linen","B0BV8D1W7M"],["Chargers / plates","B00ZJ9TSSC"],["Napkins","B08NF6TXSC"],["Glassware","B0CXFBQC29"],["Candles","B0BBV155KW"],["Finishing decor","B000HJ6TT0"]]}
+};
+function build(){
+ const g=Math.max(2,+document.getElementById('guests').value||8), occ=document.getElementById('occ').value, col=document.getElementById('col').value, bud=document.getElementById('bud').value;
+ const tables=Math.ceil(g/8), spare=Math.ceil(g*1.1), candles=tables*4;
+ const c=CARTS[occ]; const n=bud==='low'?4:bud==='mid'?6:7;
+ const items=c.items.slice(0,n).map(i=>`<li>${i[0]}: <a rel="sponsored nofollow" href="https://www.amazon.com/dp/${i[1]}/?tag=partycart-20">check price on Amazon</a></li>`).join('');
+ document.getElementById('out').innerHTML=`<h2>Your ${col.toLowerCase()} table for ${g}</h2>
+ <p>Start from our <a href="${c.page}">${c.name}</a> cart. Quantities include spares, because one dropped napkin should not break the table.</p>
+ <h3>Quantities</h3><ul><li>Tables / runners: ${tables}</li><li>Chargers or placemats: ${g} plus ${Math.max(1,Math.round(g*.05))} spare</li><li>Cloth napkins: ${spare}</li><li>Glasses: ${spare}</li><li>Candles: ${candles}, in low groupings guests can see across</li><li>Centerpiece groupings: ${tables}</li></ul>
+ <h3>Cart, core first</h3><ul>${items}</ul>
+ <h3>Timeline</h3><ol><li>2 weeks out: order chargers, linen, candles.</li><li>3 days out: confirm guest count, add 10 percent spares.</li><li>Day before: iron linen, tie napkin bows, set chargers 24 inches apart.</li><li>Day of: runner, centerpiece low, candles last, light 15 minutes before guests.</li></ol>
+ <h3>Skip list</h3><ul><li>Skip chair decor until core table is funded.</li><li>Skip tall centerpieces, they block conversation.</li><li>Skip matching every piece exactly, shop-the-look is enough.</li>${bud==='low'?'<li>Skip backdrop and favors at this budget.</li>':''}</ul>`;
+}
+build();
+</script></body></html>
