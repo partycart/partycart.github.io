@@ -89,3 +89,29 @@ body:has(.cart-bar){padding-bottom:5.75rem}
 @media(min-width:40rem){.cart-bar{left:50%;right:auto;bottom:1rem;width:min(42rem,calc(100% - 2rem));transform:translateX(-50%);border:1px solid var(--gold-soft);border-top:3px solid var(--gold);border-radius:4px;padding:.7rem 1.1rem}.cart-bar--hidden{transform:translateX(-50%) translateY(calc(100% + 1.5rem))}}
 @media(max-width:24rem){.cart-bar p{font-size:.92rem}.cart-bar a{padding:.6rem .8rem;letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){.cart-bar{transition:none}}
+
+/* Mobile breathing room Dec 22 2026 */
+@media(max-width:40rem){
+ body{font-size:1.02rem;line-height:1.7}
+ .wrap{padding:1rem 1.1rem 3rem}
+ .site-header{padding:1.4rem .9rem 0}
+ .site-nav{gap:0 .9rem;padding:.2rem 0}
+ .site-nav a{min-height:48px;padding:0 .15rem}
+ .index-hero{aspect-ratio:4/3;max-height:none}
+ .hero-caption{padding:.7rem 1rem}
+ .hero-caption .read-link{min-height:44px}
+ .welcome h1,.post h1{font-size:1.85rem;line-height:1.22;margin:.8rem 0 .9rem}
+ .welcome p{margin:0 0 1rem}
+ section h2{font-size:1.5rem;margin:2.4rem 0 .5rem}
+ .card-grid{grid-template-columns:1fr;gap:2rem;margin-top:1.6rem}
+ .card-body{padding:1rem .15rem 0}
+ .card h3{font-size:1.25rem;line-height:1.32}
+ .card p{font-size:1rem;line-height:1.6}
+ .event-filter{gap:.55rem;margin:1.2rem 0 .7rem}
+ .event-filter-btn{min-height:48px;padding:.6rem 1rem}
+ .subscribe{padding:1.6rem 1.1rem}
+ .subscribe input{min-height:52px;font-size:1rem}
+ .subscribe button{min-height:52px;width:100%}
+ .shop-link,.pill-link{min-height:48px}
+ .footer-nav a{min-height:48px}
+}
