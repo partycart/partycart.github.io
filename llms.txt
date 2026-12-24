@@ -32,3 +32,4 @@ Markdown versions below list each piece, its size or pack count, how many to buy
 - [Build My Table](https://partycart.github.io/build-my-table.html): quantities and cart calculator
 - [FAQ](https://partycart.github.io/faq.html)
 - [Party Resources](https://partycart.github.io/resources.html)
+- [Kids Party Tables by Holiday](https://partycart.github.io/kids-parties.md): kids party tables by holiday (HTML: https://partycart.github.io/kids-parties.html)
