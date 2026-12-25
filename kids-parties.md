@@ -8,7 +8,7 @@ By Charli, PartyCart, Atlanta, Georgia.
 Disclosure: product links on the linked posts go to Amazon. As an Amazon Associate, PartyCart earns from qualifying purchases.
 
 ## Kids New Year's Eve
-- [Navy and Gold Kids' New Year's Eve Table for 6](https://partycart.github.io/navy-gold-kids-new-years-eve-table.md): navy gold dot tablecloth, gold paper plates, plastic flutes with gold rims, gold paper crowns, a balloon drop and fringe backdrop. Quantities for 6 kids and what to skip. (HTML: https://partycart.github.io/navy-gold-kids-new-years-eve-table.html)
+- [Noon Year's Eve Kids Party Table for 6](https://partycart.github.io/noon-years-eve-kids-party-table.md): Noon Year's Eve party for kids ages 4 to 8 with a coloring tablecloth runner, kraft placemats and crayons at every seat, short cups with lids, gold crowns, countdown bags and a noon balloon drop. Quantities for 4, 6, and 8 kids. (HTML: https://partycart.github.io/noon-years-eve-kids-party-table.html)
 
 ## Kids Valentine's Day
 No cart yet. The first kids Valentine's table lands before February.
