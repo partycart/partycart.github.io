@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 If you are shopping now, start with the core 4, because they carry navy and silver at every seat. Add the garland, holders, and tapers when you want the frost and candlelight down the middle.
 
-Red and green had a good run. This table goes the other direction: navy, ice blue, silver, and white, like the coldest clear night of December brought indoors and set for dinner.
+An all-pale blue table disappears in photos. White on silver on ice blue looks pretty in person, then every setting melts into the cloth the second somebody takes a picture. Navy fixes that, because the runner and napkins give each seat a dark edge, and silver and blue glass catch the light in between.
 
 ## What to buy, and how much
 

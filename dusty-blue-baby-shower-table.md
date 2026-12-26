@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 If you are shopping now, start with the core 4, because they put dusty blue and cream at every seat. Add the other 3 when you want the greenery, the glow, and the balloons behind the table.
 
-Baby blue had a good run. This table goes softer: dusty blue and sage on cream, like a winter morning that decided to behave. It's for the shower where the guest of honor wants pretty, not precious, and everybody else wants brunch.
+Baby blue turns a shower into a nursery in about one napkin. Dusty blue does not, as long as cream carries most of the table and sage and woven texture keep the blue from going sweet. That is the plan here for 12 guests: pretty enough for photos, calm enough that brunch still feels like brunch.
 
 ## What to buy, and how much
 

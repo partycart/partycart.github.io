@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Valentine's red had a good run. This party is for your friends: cream walls, soft pink balloons, one big bow, and a dessert table nobody has to ask about.
+Red everywhere makes a Galentine's party look like a date night that lost its date. Your friends came for each other, so keep the room mostly cream and soft pink, pick one big red moment like the bow, and let the dessert table be easy to find. Pretty, not loud, and nobody has to ask where anything is.
 
 Here's the color split that keeps it pretty instead of loud. About 60 percent cream and blush, 30 percent mid pink, and the last 10 percent split between red and gold. That 60-30-10 split is the whole trick for saturated color. Pick one red hero, the bow or the hearts, never both at full volume.
 

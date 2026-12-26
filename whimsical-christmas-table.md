@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 If you are shopping now, start with the runner, plates, and goblets, because they set the pink and red at every seat. The gingerbread house, paper chains, nutcracker, and tapers finish the middle and the wall behind it.
 
-The heirloom Christmas table is quiet and collected. This one is not trying to be quiet. It's pink, peppermint striped, a little bit sugary, and completely fine with being the loudest thing in the room.
+Pink Christmas goes wrong when every single piece has a print on it. One candy cane stripe is playful, but stripes plus baubles plus gingerbread plus paper chains at full volume just looks like the wrapping paper drawer exploded. So this table picks one loud pattern and lets solid pink, red, and cream carry the rest, which is how it stays fun instead of noisy.
 
 ## What to buy, and how much
 

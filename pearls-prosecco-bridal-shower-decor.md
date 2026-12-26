@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Blush and gold had a good run. This shower goes softer: ivory, champagne, and pearls, like the inside of a jewelry box. It's for the winter bride who wants pretty photos and a room that still feels like a living room, not a banquet hall.
+A bridal shower is mostly standing, grazing, and photos, so decorating it like a banquet hall wastes your money. Put the effort into one pretty corner for pictures, a dessert and drink table guests can work on their own, and a welcome sign at the door. Ivory, champagne, and pearls keep it soft, and the room still feels like a living room, which is the point.
 
 Pearls and champagne are a classic for a reason. So the cart leads with fabric and pearls, not with place settings. A bridal shower is mostly standing, grazing, and photos. Decorate for that.
 

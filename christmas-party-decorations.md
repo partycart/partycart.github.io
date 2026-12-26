@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-The tree had a good run as the whole plan. This party gives the room a job too: a hello at the door, one wall built for photos, and a dessert station guests can find without asking you.
+A tree in the corner does not run a party. Without a plan for the room, guests bunch up by the door, ask you where dessert is, and take their Christmas photos against a blank wall. Give the room three jobs instead, a hello at the entrance, one wall built for photos, and a dessert station people can find on their own, and the party mostly runs itself.
 
 A balloon arch photo wall with greenery woven in looks like Christmas, not a birthday, because the greenery does the seasonal work. Red leads here, green backs it up, and gold and ivory keep it from shouting.
 

@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-If you're hosting a shower between work and a grocery run, this is the table you want. It looks calm even when your week isn't. Sage linen, cream cake, little terracotta pots of succulents, eucalyptus trailing where it wants. Nothing matches exactly, and that's why it works.
+Matching everything is the fastest way to make a baby shower look like a catalog. This table goes the other way on purpose, with sage leading, cream giving your eye a rest, and warm wood and terracotta keeping the green from going cold. Nothing matches exactly, and that is exactly why it works, even if you set it up between work and a grocery run.
 
 Sage and eucalyptus have become the upscale-but-not-fussy default for showers because the palette suits any gender and any season. The trick is restraint: sage leads, cream gives your eye a rest, warm wood and terracotta keep it from going cold, and gold shows up once, on the cake stand.
 

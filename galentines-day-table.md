@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-A balloon wall had a good run. This one starts where your friends actually sit: a pink gingham brunch table, heart plates, and red bows at every seat.
+A balloon wall is fun for exactly one photo, and then your friends sit down at a table that got whatever was left. Put the effort where brunch actually happens instead, because pink gingham, heart plates, and red bows at every seat are what your friends look at for two hours. Keep most of the surface cream and white, and the pink stays pretty instead of tipping into candy.
 
 Here's the color split. About 55 percent cream and white, 30 percent pink in 3 depths, 10 percent flowers and green, and the last 5 percent red. Pink on pink, blush to hot pink with a gingham runner over a solid cloth. The ratio is what keeps it from tipping into candy. Red lives in the bows only. That restraint is the whole trick.
 

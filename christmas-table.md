@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-An heirloom Christmas table can look collected without matching pieces: tartan plaid, worn brass, cream dishes, deep green, and candlelight. The mix is the point, because nothing has to come from the same set.
+You do not need a matching set to set a Christmas table that looks collected. Most of us own cream dishes, some brass, and glasses from two different decades, and that mix works fine as long as one plaid runner ties the colors together. Tartan down the middle, deep green and cream around it, and the table looks like it has been in the family for years, even if half of it came from your cabinets.
 
 The trick is not any single piece. It is the order. A table like this goes together in layers, and each layer gives the next one something to sit on. Here is the order that works, and the shopping list.
 

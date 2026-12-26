@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Christmas had its month. This table is for the last night of the year: black like a good suit, gold catching every flame, and a coupe waiting at every seat.
+A black cloth by itself can look flat by 9 o'clock, and gold on everything just looks like you panicked. The fix is repetition, not more stuff: black as the anchor, gold repeated at every seat, and white plates to keep faces from disappearing into the dark. That is how this table for 8 stays sharp all the way to midnight.
 
 The formula is one metal and one anchor, repeated at least three times so the table looks like one design. That's exactly the build here. Black anchors, gold repeats, and candlelight does the rest. The disco balls aren't a detour either. Sequin runner, mini disco balls, metallics with a little playful glamour. This table borrows all of it, in small doses.
 

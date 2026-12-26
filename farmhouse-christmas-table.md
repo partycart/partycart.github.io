@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Red and green had a good run. This table goes quieter: bare wood, natural linen, and one red accent, like a farmhouse table that gets used every day. It is for the host who owns a wood table and wants Christmas dinner to look like Christmas, not like a store window.
+If you own a good wood table, covering it up for Christmas is backwards. The wood is the warmest thing in the room, so leave it bare, run natural linen down the middle, and let one red accent do the holiday work. Dinner looks like Christmas, and the table still looks like yours.
 
 I love this build because it starts with the table you already own, not with a theme bought in a box. Wood, linen, white stoneware, and one warm accent: that is the whole recipe.
 

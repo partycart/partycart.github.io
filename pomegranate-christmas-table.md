@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Red and green had a good run. This table keeps the red and changes its mind about the shape: pomegranates down the middle, burgundy underneath, magnolia leaves doing the green work. It is for the host who wants Christmas dinner to look gathered and a little old-world, not bought in one afternoon.
+Red and green is fine, but it is also the same table everybody set last year. Pomegranates fix that without a theme purchase, because the fruit is the red, the burgundy runner deepens it, and magnolia leaves handle the green. Dinner looks gathered and a little old-world, not bought in one afternoon.
 
 Fruit on the table just works in December. The trick is treating it like a color, not a theme. One red, repeated at three sizes: the runner, the fruit, and the berries in the leaves.
 
