@@ -1,6 +1,6 @@
 # New Year's Eve Ceiling Decorations and Photo Wall
 
-> How to hang New Year's Eve ceiling decorations with star garland swagged corner to corner and disco balls where a lamp can hit them, plus the photo wall, dessert table, quantities, and the 8 piece cart.
+> New Year's Eve party decorations for 12 to 20 guests: how to hang ceiling star garland and a disco ball, build a 7 to 8 foot photo wall, set the dessert and drink stations, and shop the 8 piece cart with quantities.
 
 Canonical page: https://partycart.github.io/new-years-eve-party-decorations.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -9,124 +9,124 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Came here for the ceiling? The hanging steps, the garland math for your room size, and the 2 pieces that build it are in the ceiling section below . Photo wall and dessert table steps are right before it, so you can build the whole room in order.
+Came here for the ceiling? The hanging steps, the garland math for your room size, and the 2 pieces that build it are in the ceiling section below . The entrance, photo wall, and dessert table come first, so you can build the whole room in the order guests will walk through it.
 
-The countdown had a good run as the whole plan. This party gives the room a job too: a sparkle at the door, one wall built for photos, and a drink station guests can find without asking you.
+Here is how this party usually goes sideways. Guests come in with coats in their arms, somebody asks where the drinks are, and by 11 o'clock every photo has your beige wall and a thermostat in it. None of that is a decorating problem, exactly. It is a traffic problem, and you fix it by giving each part of the room one clear job before anyone arrives.
 
 ## What to buy, and how much
 
 | Piece | Size / pack | How many for this setup | Amazon |
 | --- | --- | --- | --- |
-| Black sequin backdrop curtain | 10 x 10 feet, 2 panels | Core tier. One set for a 7 to 8 foot photo wall. The panels are 10 feet tall, so plan for puddling or a taller stand in a room with 8 foot ceilings. | [Check price on Amazon](https://www.amazon.com/dp/B0D83ZSKHF/?tag=partycart-20) |
-| Silver tinsel fringe curtains | 2 pack, 3.28 x 7.05 feet each | Core tier. Both panels, layered at one side. | [Check price on Amazon](https://www.amazon.com/dp/B0DLNX2M6Z/?tag=partycart-20) |
-| Black, gold and silver balloon garland kit | 148 pieces with star foils | Core tier. One kit for an 8 to 10 foot garland. | [Check price on Amazon](https://www.amazon.com/dp/B0DXKGK9WV/?tag=partycart-20) |
-| Backdrop stand kit | 10 x 10 feet, clamps and sandbags | Core tier. One stand, weighted feet. | [Check price on Amazon](https://www.amazon.com/dp/B0CG1JRN8H/?tag=partycart-20) |
-| 12 inch disco ball | Silver mirror ball with hanging ring | Finishing tier. One ball for most rooms, two staggered in a large room. | [Check price on Amazon](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart-20) |
-| Gold and black star garland | 130 feet, paper stars | Finishing tier. One 130 foot pack covers a ceiling X or parallel swags, plus the entrance. | [Check price on Amazon](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20) |
-| Let's Party neon sign | Warm white LED, dimmable | Finishing tier. One sign, centered on the backdrop. | [Check price on Amazon](https://www.amazon.com/dp/B0B7KZLYFK/?tag=partycart-20) |
-| New Year photo booth props | 10 piece kit, Big Dot of Happiness | Finishing tier. One kit in a holder by the wall. | [Check price on Amazon](https://www.amazon.com/dp/B09KCJJDGW/?tag=partycart-20) |
-| Champagne that stays cold | Champagne that stays cold. A standing bucket keeps bottles at hand height and off the good table. Plan 1 bottle for every 4 guests for the toast, plus whatever the evening drinks. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CRTWVHNN/?tag=partycart-20) |
-| The midnight pop | The midnight pop. Gold confetti poppers, one per couple, fired up and away from faces and fringe. Sweeping is tomorrow's problem, and it is a small one. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0DQ7H76XX/?tag=partycart-20) |
-| Drinks that run themselves | Drinks that run themselves. Two 1-gallon dispensers for the non-bubbly lane. At 2 drinks per guest in the first hour, 20 guests drink about 40 cups, which is more than 2 gallons, so keep refill pitchers ready. | See note | [Check price on Amazon](https://www.amazon.com/dp/B081D8XDCH/?tag=partycart-20) |
-| The 15-minute reset | The 15-minute reset. Leftover containers for half your guests, lids that match, so January 1 starts clean. | See note | [Check price on Amazon](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20) |
+| Black sequin backdrop curtain | 10 x 10 feet, 2 panels | Core. One set, gathered down to a 7 to 8 foot photo wall. | [Check price on Amazon](https://www.amazon.com/dp/B0D83ZSKHF/?tag=partycart-20) |
+| Silver tinsel fringe curtains | 2 pack, 3.28 x 7.05 feet each | Core. Both panels, overlapped at one side of the wall. | [Check price on Amazon](https://www.amazon.com/dp/B0DLNX2M6Z/?tag=partycart-20) |
+| Black, gold and silver balloon garland kit | 148 pieces with star foils | Core. One kit for an 8 to 10 foot garland, plus the door and dessert clusters. | [Check price on Amazon](https://www.amazon.com/dp/B0DXKGK9WV/?tag=partycart-20) |
+| Backdrop stand kit | 10 x 10 feet, clamps and sandbags | Core. One stand, with the feet weighted before anything hangs on it. | [Check price on Amazon](https://www.amazon.com/dp/B0CG1JRN8H/?tag=partycart-20) |
+| 12 inch disco ball | Silver mirror ball with hanging ring | Finishing. One ball for most rooms, two staggered in a large room. | [Check price on Amazon](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart-20) |
+| Gold and black star garland | 130 feet, paper stars | Finishing. One 130 foot pack covers one ceiling layout, plus the entrance and dessert swags. | [Check price on Amazon](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20) |
+| Let's Party neon sign | Warm white LED, dimmable | Finishing. One sign, hung a little above head height on the backdrop. | [Check price on Amazon](https://www.amazon.com/dp/B0B7KZLYFK/?tag=partycart-20) |
+| New Year photo booth props | 10 piece kit, Big Dot of Happiness | Finishing. One kit in a holder at the edge of the photo wall. | [Check price on Amazon](https://www.amazon.com/dp/B09KCJJDGW/?tag=partycart-20) |
+| Champagne that stays cold | Champagne that stays cold. A standing bucket keeps bottles at hand height and off the good table. Plan about 1 bottle for every 6 guests for the toast itself, which is 2 bottles for 12 guests and 4 for 20, plus whatever the evening drinks before midnight. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CRTWVHNN/?tag=partycart-20) |
+| The midnight pop | The midnight pop. Gold confetti poppers at about 1 per couple, so 6 for 12 guests and 10 for 20, fired up and away from faces and fringe. Sweeping is tomorrow's problem, and it is a small one. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0DQ7H76XX/?tag=partycart-20) |
+| Drinks that run themselves | Drinks that run themselves. Two 1 gallon dispensers hold about 32 cups between them. Guests tend to have about 2 drinks in the first hour, so 20 guests can go through 40 drinks across everything you are serving, which is why a refill pitcher in the fridge matters. | See note | [Check price on Amazon](https://www.amazon.com/dp/B081D8XDCH/?tag=partycart-20) |
+| The 15 minute reset | The 15 minute reset. Leftover containers for about half your guests, so 6 to 10 containers with lids that match, and January 1 starts clean instead of with a fridge full of open bowls. | See note | [Check price on Amazon](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20) |
 
 ## Why each piece is in the cart
 
 ### Black sequin backdrop curtain
 
 - Size / pack: 10 x 10 feet, 2 panels
-- Quantity: Core tier. One set for a 7 to 8 foot photo wall. The panels are 10 feet tall, so plan for puddling or a taller stand in a room with 8 foot ceilings.
+- Quantity: Core. One set, gathered down to a 7 to 8 foot photo wall.
 
-The dark anchor. Black does the heavy lifting so gold and silver only have to sparkle. Pull it smooth and let the sequins catch the light.
+Black behind faces makes gold and silver look brighter, and it hides whatever your wall normally looks like. The panels are 10 feet tall, so fold the extra fabric over the top bar in a room with 8 foot ceilings instead of letting it pool where heels can catch it.
 
 Amazon: [Black sequin backdrop curtain](https://www.amazon.com/dp/B0D83ZSKHF/?tag=partycart-20)
 
 ### Silver tinsel fringe curtains
 
 - Size / pack: 2 pack, 3.28 x 7.05 feet each
-- Quantity: Core tier. Both panels, layered at one side.
+- Quantity: Core. Both panels, overlapped at one side of the wall.
 
-The movement layer. Fringe sways when guests walk past and it photographs like midnight. Keep it well away from any flame.
+Fringe moves when guests walk past, and that movement is what makes photos look like a party. Keep it at the edge of the wall rather than behind faces, and keep it well away from any flame or heater, because foil fringe is plastic film.
 
 Amazon: [Silver tinsel fringe curtains](https://www.amazon.com/dp/B0DLNX2M6Z/?tag=partycart-20)
 
 ### Black, gold and silver balloon garland kit
 
 - Size / pack: 148 pieces with star foils
-- Quantity: Core tier. One kit for an 8 to 10 foot garland.
+- Quantity: Core. One kit for an 8 to 10 foot garland, plus the door and dessert clusters.
 
-The photo wall in one bag. Air-fill it, cluster the big balloons first, tuck the small ones into gaps. Plan 90 minutes with a helper.
+At 10 to 12 balloons per foot, the wall garland uses 80 to 120 balloons, which leaves the rest of the kit for the small clusters and spares. Build it the night before with a helper, and give it 90 minutes to 2 hours the first time.
 
 Amazon: [Black, gold and silver balloon garland kit](https://www.amazon.com/dp/B0DXKGK9WV/?tag=partycart-20)
 
 ### Backdrop stand kit
 
 - Size / pack: 10 x 10 feet, clamps and sandbags
-- Quantity: Core tier. One stand, weighted feet.
+- Quantity: Core. One stand, with the feet weighted before anything hangs on it.
 
-The plain hardware. It holds the curtain where there is no good wall, and the sandbags keep the whole thing upright when somebody bumps it. Borrow one if you can.
+The stand holds the curtain where there is no good wall, and the sandbags keep the whole thing upright when somebody backs into it during a group photo. Borrow one if you can, because it is the least exciting thing in the cart to own.
 
 Amazon: [Backdrop stand kit](https://www.amazon.com/dp/B0CG1JRN8H/?tag=partycart-20)
 
 ### 12 inch disco ball
 
 - Size / pack: Silver mirror ball with hanging ring
-- Quantity: Finishing tier. One ball for most rooms, two staggered in a large room.
+- Quantity: Finishing. One ball for most rooms, two staggered in a large room.
 
-The room's light show. Weigh it first, hang it from a secure joist hook rated for at least twice its weight, and keep the bottom at least 7 feet above the floor where people walk. Full steps are in the ceiling section above.
+Weigh it when it arrives, hang it from a secure hook in a joist or beam rated for at least twice its weight, and keep the bottom at least 7 feet above the floor where people walk. The full hanging steps are in the ceiling section above.
 
 Amazon: [12 inch disco ball](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart-20)
 
 ### Gold and black star garland
 
 - Size / pack: 130 feet, paper stars
-- Quantity: Finishing tier. One 130 foot pack covers a ceiling X or parallel swags, plus the entrance.
+- Quantity: Finishing. One 130 foot pack covers one ceiling layout, plus the entrance and dessert swags.
 
-Cheap, light, and it stores in a shoebox. An X in a 12 by 16 foot room takes about 48 feet with sag, so one pack leaves plenty for the door. Removable hooks, one full hour to set, lowest point at least 7 feet up.
+An X in a 12 by 16 foot room takes about 48 feet with sag, so one pack leaves plenty for the door. Use removable hooks, give them a full hour to set, and keep the lowest point at least 7 feet up.
 
 Amazon: [Gold and black star garland](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20)
 
 ### Let's Party neon sign
 
 - Size / pack: Warm white LED, dimmable
-- Quantity: Finishing tier. One sign, centered on the backdrop.
+- Quantity: Finishing. One sign, hung a little above head height on the backdrop.
 
-The words in the photo, so you do not need a caption. Keep the cord taped flat and the sign a little clear of the balloons.
+Warm white photographs kinder than blue-white light, and the dimmer matters because a sign at full brightness blows out in phone photos. Tape the cord flat along the stand leg, and keep the sign clear of the balloons.
 
 Amazon: [Let's Party neon sign](https://www.amazon.com/dp/B0B7KZLYFK/?tag=partycart-20)
 
 ### New Year photo booth props
 
 - Size / pack: 10 piece kit, Big Dot of Happiness
-- Quantity: Finishing tier. One kit in a holder by the wall.
+- Quantity: Finishing. One kit in a holder at the edge of the photo wall.
 
-The shy guest fix. Props give hands something to do and the photos get funnier. Put them where the light is good, not in a dark corner.
+Props give hands something to do, which is most of what shy guests need. One kit is enough for 12 to 20 guests because the pieces get passed around, and the holder keeps them off the floor between photos.
 
 Amazon: [New Year photo booth props](https://www.amazon.com/dp/B09KCJJDGW/?tag=partycart-20)
 
 ### Champagne that stays cold
 
-Champagne that stays cold. A standing bucket keeps bottles at hand height and off the good table. Plan 1 bottle for every 4 guests for the toast, plus whatever the evening drinks.
+Champagne that stays cold. A standing bucket keeps bottles at hand height and off the good table. Plan about 1 bottle for every 6 guests for the toast itself, which is 2 bottles for 12 guests and 4 for 20, plus whatever the evening drinks before midnight.
 
 Amazon: [Champagne that stays cold](https://www.amazon.com/dp/B0CRTWVHNN/?tag=partycart-20)
 
 ### The midnight pop
 
-The midnight pop. Gold confetti poppers, one per couple, fired up and away from faces and fringe. Sweeping is tomorrow's problem, and it is a small one.
+The midnight pop. Gold confetti poppers at about 1 per couple, so 6 for 12 guests and 10 for 20, fired up and away from faces and fringe. Sweeping is tomorrow's problem, and it is a small one.
 
 Amazon: [The midnight pop](https://www.amazon.com/dp/B0DQ7H76XX/?tag=partycart-20)
 
 ### Drinks that run themselves
 
-Drinks that run themselves. Two 1-gallon dispensers for the non-bubbly lane. At 2 drinks per guest in the first hour, 20 guests drink about 40 cups, which is more than 2 gallons, so keep refill pitchers ready.
+Drinks that run themselves. Two 1 gallon dispensers hold about 32 cups between them. Guests tend to have about 2 drinks in the first hour, so 20 guests can go through 40 drinks across everything you are serving, which is why a refill pitcher in the fridge matters.
 
 Amazon: [Drinks that run themselves](https://www.amazon.com/dp/B081D8XDCH/?tag=partycart-20)
 
-### The 15-minute reset
+### The 15 minute reset
 
-The 15-minute reset. Leftover containers for half your guests, lids that match, so January 1 starts clean.
+The 15 minute reset. Leftover containers for about half your guests, so 6 to 10 containers with lids that match, and January 1 starts clean instead of with a fridge full of open bowls.
 
-Amazon: [The 15-minute reset](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20)
+Amazon: [The 15 minute reset](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20)
 
 ---
 Full post with photos: https://partycart.github.io/new-years-eve-party-decorations.html
