@@ -1,6 +1,6 @@
 # Chrome and Silver New Year's Eve Table for 8
 
-> New Year's Eve table setting in chrome and silver: silver table runner, chrome charger plates, champagne coupe glasses, taper candles and star garland. Quantities for 8, core set first, and what to skip.
+> Chrome and silver New Year's Eve table for 8: silver runner, chrome chargers, coupes and star garland, with quantities, candle safety and what to skip.
 
 Canonical page: https://partycart.github.io/chrome-silver-new-years-eve-table.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -25,7 +25,7 @@ Most of the table is matte white and ivory, with silver and chrome as the shine 
 | Ivory taper candles | Pack of 10, 10 inches, unscented | Finishing tier. Light 2, keep spares. | [Check price on Amazon](https://www.amazon.com/dp/B011ABWSDE/?tag=partycart-20) |
 | Silver star garland | 40 feet of hanging star strands | Finishing tier. Backdrop for the drink station and photos. | [Check price on Amazon](https://www.amazon.com/dp/B0D17PSKVC/?tag=partycart-20) |
 | Mini silver disco balls | 12 pack, 1.18 inches, mirror tile | Finishing tier. A few down the center, rest at the stations. | [Check price on Amazon](https://www.amazon.com/dp/B0BFBTNSF2/?tag=partycart-20) |
-| Cocktail napkins for the drink station | Cocktail napkins for the drink station. Silver leaf, 80 pack. Plan on more than feels reasonable. Coupe glasses drip. | See note | [Check price on Amazon](https://www.amazon.com/dp/B087TL8LPH/?tag=partycart-20) |
+| Cocktail napkins for the drink station | Cocktail napkins for the drink station. Silver leaf, 80 pack. Order more than feels reasonable, because coupes drip on the way back to the table. | See note | [Check price on Amazon](https://www.amazon.com/dp/B087TL8LPH/?tag=partycart-20) |
 | An ice bucket that holds its own | An ice bucket that holds its own. Stainless steel, 5 liters, with a handle. Bottles stay cold at the station, not in a kitchen sink. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0FHWKCJ34/?tag=partycart-20) |
 | A white cake stand with some height | A white cake stand with some height. Porcelain, 10 inches, ruffle trim. Cake, cookies, or a pile of clementines all look better lifted. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CXX3JQMT/?tag=partycart-20) |
 | Favor tins guests actually take | Favor tins guests actually take. Silver tins with clear lids, 24 pack. Mints, chocolates, or a folded note inside, done. | See note | [Check price on Amazon](https://www.amazon.com/dp/B081VH38C4/?tag=partycart-20) |
@@ -37,7 +37,7 @@ Most of the table is matte white and ivory, with silver and chrome as the shine 
 - Size / pack: 4 pack, 12 x 108 inches, mirror silver foil
 - Quantity: Core tier. One on the table, spares for the drink and dessert stations.
 
-This runner carries the chrome look. At 108 inches long it drops 18 inches at each end of a 72 inch table and 12 inches at each end of an 84 inch table, and the mirror grid catches candlelight without a single sequin in the gravy. Keep the cloth underneath matte white. Shine needs something quiet to sit on.
+This runner is where most of the chrome shine lives, so the rest of the table can stay matte. At 108 inches long it drops 18 inches at each end of a 72 inch table and 12 inches at each end of an 84 inch table, and the mirror grid catches candlelight without a single sequin in the gravy. Keep the cloth underneath matte white. Shine needs something quiet to sit on.
 
 Amazon: [Silver mirror table runner](https://www.amazon.com/dp/B0CFGP9WHV/?tag=partycart-20)
 
@@ -55,7 +55,7 @@ Amazon: [Chrome silver charger plates](https://www.amazon.com/dp/B0C8PS12FK/?tag
 - Size / pack: Set of 12, 18 x 18 inches, cotton with fringed edge
 - Quantity: Core tier. Eight on the table, spares in the drawer.
 
-Matte cotton, and that's deliberate. The runner and chargers already shine, so the napkin should not. Tie each one with a thin black ribbon. That ribbon is the only black on the table, and one anchor is all this palette needs.
+The napkins are matte cotton on purpose, because the runner and chargers already shine and the napkin should not. Tie each one with a thin black ribbon. That ribbon is the only black on the table, and one anchor is all this palette needs.
 
 Amazon: [White cloth napkins](https://www.amazon.com/dp/B0DH2FJP41/?tag=partycart-20)
 
@@ -82,7 +82,7 @@ Amazon: [Silver taper candle holders](https://www.amazon.com/dp/B0FN46KR2Q/?tag=
 - Size / pack: Pack of 10, 10 inches, unscented
 - Quantity: Finishing tier. Light 2, keep spares.
 
-Warm flame over cool chrome is the whole palette in one shot. Unscented, because dinner should smell like dinner. Keep every flame at least 12 inches from ribbon, napkins, and star garland, and use flameless tapers if the end seats are too close.
+Warm flame over cool chrome is the whole palette in one shot. They are unscented, so the food still smells like food. Keep every flame at least 12 inches from ribbon, napkins, and star garland, and use flameless tapers if the end seats are too close.
 
 Amazon: [Ivory taper candles](https://www.amazon.com/dp/B011ABWSDE/?tag=partycart-20)
 
@@ -100,13 +100,13 @@ Amazon: [Silver star garland](https://www.amazon.com/dp/B0D17PSKVC/?tag=partycar
 - Size / pack: 12 pack, 1.18 inches, mirror tile
 - Quantity: Finishing tier. A few down the center, rest at the stations.
 
-Small accent, not the theme. Scattered with metallic stars, at 1.18 inches they look like sparkle, not a disco party. Keep them low, keep them out of plates and food, and let the stars lead.
+These are a small accent rather than the theme, and scattered with metallic stars at 1.18 inches they look like sparkle instead of a disco party. Keep them low, keep them out of plates and food, and let the stars lead.
 
 Amazon: [Mini silver disco balls](https://www.amazon.com/dp/B0BFBTNSF2/?tag=partycart-20)
 
 ### Cocktail napkins for the drink station
 
-Cocktail napkins for the drink station. Silver leaf, 80 pack. Plan on more than feels reasonable. Coupe glasses drip.
+Cocktail napkins for the drink station. Silver leaf, 80 pack. Order more than feels reasonable, because coupes drip on the way back to the table.
 
 Amazon: [Cocktail napkins for the drink station](https://www.amazon.com/dp/B087TL8LPH/?tag=partycart-20)
 
@@ -127,6 +127,12 @@ Amazon: [A white cake stand with some height](https://www.amazon.com/dp/B0CXX3JQ
 Favor tins guests actually take. Silver tins with clear lids, 24 pack. Mints, chocolates, or a folded note inside, done.
 
 Amazon: [Favor tins guests actually take](https://www.amazon.com/dp/B081VH38C4/?tag=partycart-20)
+
+## Quantities
+
+- This cart is sized for 8 guests at a seated dinner. Chargers and coupes come in sets of 6 and 4, so 8 seats mean 2 sets of each before anything else. Napkins and candles come with spares built in.
+- Buy first, the core set (4 pieces). Runner, chargers, napkins, coupes. Those four set every seat, and dinner already looks set.
+- Add when you want the full look (4 more pieces). Silver holders, ivory tapers, star garland, mini disco balls. The meal works without them. They're what turn a silver table into New Year's Eve.
 
 ---
 Full post with photos: https://partycart.github.io/chrome-silver-new-years-eve-table.html

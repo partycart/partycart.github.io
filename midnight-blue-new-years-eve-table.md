@@ -1,6 +1,6 @@
 # Midnight Blue New Year's Eve Table for 8
 
-> New Year's Eve table setting in midnight blue and gold: navy blue tablecloth, antique gold charger plates, cream cloth napkins, champagne coupe glasses, brass taper candle holders and ivory taper candles. Quantities for 8, core set first, and what to skip.
+> Midnight blue New Year's Eve table for 8: navy cloth, antique gold chargers, cream napkins and coupes, with quantities, setup timing and what to skip.
 
 Canonical page: https://partycart.github.io/midnight-blue-new-years-eve-table.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Navy is the gamble on this table. In dim light it can look black, and under bright cool bulbs it can turn royal blue, so check the cloth under your evening lights before you build around it. Cream plates and antique gold soften it either way, which is why this works when a black cloth feels too hard.
+Navy can look black in dim light and royal blue under bright cool bulbs, so check the cloth under your evening lights before you build around it. Cream plates and antique gold soften it either way, which is why this works when a black cloth feels too hard.
 
 Most of what you see is navy, then warm cream at every seat, then a small amount of antique gold. Keep the gold small, because chargers, flatware, holders, and a gold runner together would take over the table. The navy still has to look blue in evening light, since black makes the gold look harsh and royal blue fights the antique finish.
 
@@ -46,7 +46,7 @@ Amazon: [Navy blue tablecloth](https://www.amazon.com/dp/B008TL76MM/?tag=partyca
 - Size / pack: 13 inches, set of 8, antique gold finish
 - Quantity: Core tier. One set covers all 8 seats.
 
-Antique gold, not mirror gold. The brushed, slightly darkened finish is what sits well on navy, and a 13 inch charger under a 10.5 inch cream plate leaves about 1.25 inches of gold rim showing. That thin rim is deliberate. That rim is enough gold at each seat without turning the whole setting gold. Hand wash them, and never serve food straight on the charger.
+The finish is antique gold rather than mirror gold, and the brushed, slightly darkened tone is what sits well on navy, and a 13 inch charger under a 10.5 inch cream plate leaves about 1.25 inches of gold rim showing. That thin rim is deliberate. That rim is enough gold at each seat without turning the whole setting gold. Hand wash them, and never serve food straight on the charger.
 
 Amazon: [Antique gold charger plates](https://www.amazon.com/dp/B0FZRYQDVQ/?tag=partycart-20)
 
@@ -73,7 +73,7 @@ Amazon: [Champagne coupe glasses](https://www.amazon.com/dp/B0974RF12M/?tag=part
 - Size / pack: Set of 3, cast iron, antique brass finish
 - Quantity: Finishing tier. Two on the table, third at the drink station with a flameless candle.
 
-Weight matters here. Cast iron holders stay put when someone bumps the table reaching for bread, and the antique brass tone matches the chargers instead of starting a second metal argument. Two holders frame the table. The third goes to the station, flameless, near the fringe.
+The weight matters here, because cast iron holders stay put when someone bumps the table reaching for bread, and the antique brass tone matches the chargers instead of starting a second metal argument. Two holders frame the table. The third goes to the station, flameless, near the fringe.
 
 Amazon: [Brass taper candle holders](https://www.amazon.com/dp/B0G18WB872/?tag=partycart-20)
 
@@ -82,7 +82,7 @@ Amazon: [Brass taper candle holders](https://www.amazon.com/dp/B0G18WB872/?tag=p
 - Size / pack: 10 inches, set of 12, unscented
 - Quantity: Finishing tier. Light 2 or 3, keep the rest as spares.
 
-Ivory, not black and not navy. The pale candle is a small repeat of the cream plates, lifted up where the light is. Unscented, because dinner should smell like dinner. Trim wicks to about 1/4 inch before you light them, and keep every flame at least 12 inches from napkins, cloth edges, and the fringe backdrop. If your table is too narrow for that, use flameless tapers on the table instead.
+The pale ivory candle repeats the cream plates up where the light is, which keeps the navy from going flat. The tapers are unscented, because scented wax fights the food. Trim wicks to about 1/4 inch before you light them, and keep every flame at least 12 inches from napkins, cloth edges, and the fringe backdrop. If your table is too narrow for that, use flameless tapers on the table instead.
 
 Amazon: [Ivory taper candles](https://www.amazon.com/dp/B0FCXC6L2T/?tag=partycart-20)
 
@@ -100,7 +100,7 @@ Amazon: [Brushed gold flatware](https://www.amazon.com/dp/B0C7G2S928/?tag=partyc
 - Size / pack: 2 pack, each about 3.28 x 7.05 feet, foil fringe curtains
 - Quantity: Supporting zone. Hang both panels side by side behind the drink station.
 
-Keep the backdrop small. It marks the drink and dessert station and gives you a photo spot for free. Two panels side by side run about 6.5 feet wide and just over 7 feet tall, which fits under a standard ceiling with room to spare. Hang it flat on the wall, keep it well away from any candle, and let the navy and gold repeat the table without shouting over it.
+Keep the backdrop to those 2 panels, because that is enough to mark the drink and dessert station and frame photos. Two panels side by side run about 6.5 feet wide and just over 7 feet tall, which fits under a standard ceiling with room to spare. Hang it flat on the wall, keep it well away from any candle, and let the navy and gold repeat the table without shouting over it.
 
 Amazon: [Blue and gold fringe backdrop](https://www.amazon.com/dp/B0DXN9TNP9/?tag=partycart-20)
 
@@ -127,6 +127,12 @@ Amazon: [A gold ice bucket with a lid and scoop](https://www.amazon.com/dp/B0FHB
 Gold cake stands in 3 heights. 8, 10, and 12 inch plates. Cake on the tall one, cookies and clementines on the others, all at the station.
 
 Amazon: [Gold cake stands in 3 heights](https://www.amazon.com/dp/B0C32TPDM8/?tag=partycart-20)
+
+## Quantities
+
+- This cart is sized for 8 guests at a seated dinner. Chargers and flatware come as full sets for 8. Coupes come in sets of 4, so 8 seats mean 2 sets. Napkins and taper candles come with spares built in.
+- Buy first, the core set (4 pieces). Navy tablecloth, antique gold chargers, cream napkins, champagne coupes. Those four set every seat, and dinner already looks set.
+- Add when you want the full look (4 more pieces). Brass holders, ivory tapers, brushed gold flatware, and the fringe backdrop for the drink station. The table still looks navy, cream, and gold without them. The tapers and the fringe are what make it feel like midnight.
 
 ---
 Full post with photos: https://partycart.github.io/midnight-blue-new-years-eve-table.html

@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-A tree in the corner does not run a party. Without a plan for the room, guests bunch up by the door, ask you where dessert is, and take their Christmas photos against a blank wall. Give the room three jobs instead, a hello at the entrance, one wall built for photos, and a dessert station people can find on their own, and the party mostly runs itself.
+Without a plan for the room, guests bunch up by the door, ask you where dessert is, and take their Christmas photos against a blank wall. Give the room three jobs instead, a hello at the entrance, one wall built for photos, and a dessert station people can find on their own, and the party mostly runs itself.
 
 A balloon arch photo wall with greenery woven in looks like Christmas, not a birthday, because the greenery does the seasonal work. Red leads here, green backs it up, and gold and ivory keep it from shouting.
 
@@ -17,14 +17,14 @@ A balloon arch photo wall with greenery woven in looks like Christmas, not a bir
 
 | Piece | Size / pack | How many for this setup | Amazon |
 | --- | --- | --- | --- |
-| Christmas balloon garland kit | 134 pieces, red green white gold, Baolaiballoon | Core tier. One kit for an 8 to 10 foot garland. | [Check price on Amazon](https://www.amazon.com/dp/B0CG499QVS/?tag=partycart-20) |
-| Ivory chiffon backdrop drape | Floroom | Core tier. One drape, hung 7 to 8 feet wide. Check the panel size on the listing against your wall before you order. | [Check price on Amazon](https://www.amazon.com/dp/B09JWJJS2T/?tag=partycart-20) |
-| Gold easel stand for the welcome sign | 43 inches, VICCGO | Core tier. One easel at the door. | [Check price on Amazon](https://www.amazon.com/dp/B0FN7Y6F4Y/?tag=partycart-20) |
-| White and gold dessert stand set | mwellewm | Finishing tier. Stands at 3 heights. | [Check price on Amazon](https://www.amazon.com/dp/B0CGTXSX4R/?tag=partycart-20) |
-| Faux cedar garland | Waydress | Finishing tier. One length for the mantel or dessert station. | [Check price on Amazon](https://www.amazon.com/dp/B0DQQ84VQN/?tag=partycart-20) |
-| Silver and gold snowflake garland | 52 feet, Cheerland | Finishing tier. One pack for ceiling swags or the entry. | [Check price on Amazon](https://www.amazon.com/dp/B07V2KTRQL/?tag=partycart-20) |
-| Flameless pillar candles | set | Finishing tier. A set for hurricanes you own. | [Check price on Amazon](https://www.amazon.com/dp/B088F2DNJ3/?tag=partycart-20) |
-| White faux pearl garland | PAXCOO | Finishing tier. One strand through the balloon garland. | [Check price on Amazon](https://www.amazon.com/dp/B0CKSWD3PK/?tag=partycart-20) |
+| Christmas balloon garland kit | 134 pieces, red green white gold, Baolaiballoon | This is a core piece, and one kit makes an 8 to 10 foot garland. | [Check price on Amazon](https://www.amazon.com/dp/B0CG499QVS/?tag=partycart-20) |
+| Ivory chiffon backdrop drape | Floroom | This is a core piece, and one drape hangs 7 to 8 feet wide. Check the panel size on the listing against your wall before you order. | [Check price on Amazon](https://www.amazon.com/dp/B09JWJJS2T/?tag=partycart-20) |
+| Gold easel stand for the welcome sign | 43 inches, VICCGO | This is a core piece, and one easel stands at the door. | [Check price on Amazon](https://www.amazon.com/dp/B0FN7Y6F4Y/?tag=partycart-20) |
+| White and gold dessert stand set | mwellewm | This is a finishing piece, and the stands sit at 3 heights. | [Check price on Amazon](https://www.amazon.com/dp/B0CGTXSX4R/?tag=partycart-20) |
+| Faux cedar garland | Waydress | This is a finishing piece, and one length covers the mantel or dessert station. | [Check price on Amazon](https://www.amazon.com/dp/B0DQQ84VQN/?tag=partycart-20) |
+| Silver and gold snowflake garland | 52 feet, Cheerland | This is a finishing piece, and one pack covers ceiling swags or the entry. | [Check price on Amazon](https://www.amazon.com/dp/B07V2KTRQL/?tag=partycart-20) |
+| Flameless pillar candles | set | This is a finishing piece, and one set fits hurricanes you own. | [Check price on Amazon](https://www.amazon.com/dp/B088F2DNJ3/?tag=partycart-20) |
+| White faux pearl garland | PAXCOO | This is a finishing piece, and one strand runs through the balloon garland. | [Check price on Amazon](https://www.amazon.com/dp/B0CKSWD3PK/?tag=partycart-20) |
 | Keep the main dish hot | Keep the main dish hot. Hot food stays above 140 degrees. This holds cooked food, it doesn't cook it. | See note | [Check price on Amazon](https://www.amazon.com/dp/B07VNTFKFJ/?tag=partycart-20) |
 | Drinks that run themselves | Drinks that run themselves. Two 1-gallon dispensers. Plan 2 drinks per guest in the first hour, 1 per hour after. | See note | [Check price on Amazon](https://www.amazon.com/dp/B081D8XDCH/?tag=partycart-20) |
 | Ice, more than you think | Ice, more than you think. Twelve to 20 pounds for this crowd indoors, drink ice separate from bottle ice. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CDZQ27K6/?tag=partycart-20) |
@@ -36,72 +36,72 @@ A balloon arch photo wall with greenery woven in looks like Christmas, not a bir
 ### Christmas balloon garland kit
 
 - Size / pack: 134 pieces, red green white gold, Baolaiballoon
-- Quantity: Core tier. One kit for an 8 to 10 foot garland.
+- Quantity: This is a core piece, and one kit makes an 8 to 10 foot garland.
 
-The photo wall in one bag. Air-fill it, cluster the big balloons first, and tuck the 5 inch ones into the gaps. Plan 90 minutes with a helper, or 2 hours solo with coffee.
+The whole photo wall comes in one bag, so air-fill the balloons, cluster the big balloons first, and tuck the 5 inch ones into the gaps. Plan 90 minutes with a helper, or 2 hours solo with coffee.
 
 Amazon: [Christmas balloon garland kit](https://www.amazon.com/dp/B0CG499QVS/?tag=partycart-20)
 
 ### Ivory chiffon backdrop drape
 
 - Size / pack: Floroom
-- Quantity: Core tier. One drape, hung 7 to 8 feet wide. Check the panel size on the listing against your wall before you order.
+- Quantity: This is a core piece, and one drape hangs 7 to 8 feet wide. Check the panel size on the listing against your wall before you order.
 
-The calm behind the color. It hides the wall you don't love and makes red and green look like Christmas instead of a school gym.
+The drape is the calm behind the color, because it hides the wall you don't love and makes red and green look like Christmas instead of a school gym.
 
 Amazon: [Ivory chiffon backdrop drape](https://www.amazon.com/dp/B09JWJJS2T/?tag=partycart-20)
 
 ### Gold easel stand for the welcome sign
 
 - Size / pack: 43 inches, VICCGO
-- Quantity: Core tier. One easel at the door.
+- Quantity: This is a core piece, and one easel stands at the door.
 
-The hello. Put your own sign on it, keep the walkway clear, and guests know they're in the right house before they find a drink.
+The easel is the hello, so put your own sign on it, keep the walkway clear, and guests know they're in the right house before they find a drink.
 
 Amazon: [Gold easel stand for the welcome sign](https://www.amazon.com/dp/B0FN7Y6F4Y/?tag=partycart-20)
 
 ### White and gold dessert stand set
 
 - Size / pack: mwellewm
-- Quantity: Finishing tier. Stands at 3 heights.
+- Quantity: This is a finishing piece, and the stands sit at 3 heights.
 
-Cookies look planned when they're not all flat. Tall in back, low in front, and leave one landing spot empty for the plate somebody brings.
+Cookies look better when they're not all flat. Tall in back, low in front, and leave one landing spot empty for the plate somebody brings.
 
 Amazon: [White and gold dessert stand set](https://www.amazon.com/dp/B0CGTXSX4R/?tag=partycart-20)
 
 ### Faux cedar garland
 
 - Size / pack: Waydress
-- Quantity: Finishing tier. One length for the mantel or dessert station.
+- Quantity: This is a finishing piece, and one length covers the mantel or dessert station.
 
-The green that ties balloons to Christmas. Keep it away from real flame, full stop.
+This cedar is the green that ties balloons to Christmas, so keep it away from real flame, full stop.
 
 Amazon: [Faux cedar garland](https://www.amazon.com/dp/B0DQQ84VQN/?tag=partycart-20)
 
 ### Silver and gold snowflake garland
 
 - Size / pack: 52 feet, Cheerland
-- Quantity: Finishing tier. One pack for ceiling swags or the entry.
+- Quantity: This is a finishing piece, and one pack covers ceiling swags or the entry.
 
-Light, cheap, and it stores in a shoebox. Hang it only where the venue or your ceiling hooks allow.
+These snowflakes are light and cheap, and they store in a shoebox. Hang it only where the venue or your ceiling hooks allow.
 
 Amazon: [Silver and gold snowflake garland](https://www.amazon.com/dp/B07V2KTRQL/?tag=partycart-20)
 
 ### Flameless pillar candles
 
 - Size / pack: set
-- Quantity: Finishing tier. A set for hurricanes you own.
+- Quantity: This is a finishing piece, and one set fits hurricanes you own.
 
-Candlelight without watching the greenery all night. If you use real candles, flames need 12 inches from anything that can burn.
+You get candle glow without watching the greenery all night. If you use real candles, flames need 12 inches from anything that can burn.
 
 Amazon: [Flameless pillar candles](https://www.amazon.com/dp/B088F2DNJ3/?tag=partycart-20)
 
 ### White faux pearl garland
 
 - Size / pack: PAXCOO
-- Quantity: Finishing tier. One strand through the balloon garland.
+- Quantity: This is a finishing piece, and one strand runs through the balloon garland.
 
-The small shine that finishes the wall. Drape it loose, don't pull it tight.
+This strand adds the small shine that finishes the wall, so drape it loose and don't pull it tight.
 
 Amazon: [White faux pearl garland](https://www.amazon.com/dp/B0CKSWD3PK/?tag=partycart-20)
 

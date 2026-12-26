@@ -1,6 +1,6 @@
 # Black Velvet Bow New Year's Eve Table for 8
 
-> New Year's Eve table setting with black bow table decor: black velvet ribbon bow napkin rings, cream velvet runner, gold charger plates, champagne coupe glasses and black taper candles. Quantities for 8, core set first, and what to skip.
+> Black bow New Year's Eve table for 8: velvet ribbon napkin bows, cream runner, gold chargers and coupes, with quantities, setup timing and what to skip.
 
 Canonical page: https://partycart.github.io/black-bow-new-years-eve-table.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -25,7 +25,7 @@ Most of the table is warm ivory and cream, with black velvet at every seat and a
 | Brass taper candle holders | Set of 3, vintage style brass tone | Finishing tier. Use 2 at the table ends, third at the drink station. | [Check price on Amazon](https://www.amazon.com/dp/B0FNR7VWB7/?tag=partycart-20) |
 | Black taper candles | 12 inches, set of 4, unscented | Finishing tier. Light 2 at the ends, keep spares. | [Check price on Amazon](https://www.amazon.com/dp/B096KR1G3L/?tag=partycart-20) |
 | Large black bow backdrop | 2 pack, about 41 x 26 inches, satin fabric | Finishing tier. One over the drink station, second at the favors if the room allows. | [Check price on Amazon](https://www.amazon.com/dp/B0FBWTMVNG/?tag=partycart-20) |
-| Cocktail napkins for the drink station | Cocktail napkins for the drink station. Black and gold, 100 pack, with a flatware pocket. Plan on more than feels reasonable. Coupe glasses drip. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0BYV1JQJY/?tag=partycart-20) |
+| Cocktail napkins for the drink station | Cocktail napkins for the drink station. Black and gold, 100 pack, with a flatware pocket. Plan on more than feels reasonable, because coupe glasses drip. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0BYV1JQJY/?tag=partycart-20) |
 | A gold ice bucket with a stand | A gold ice bucket with a stand. About 3 feet tall, so bottles stay cold at the station instead of in a kitchen sink. Set it where nobody clips it walking past. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CRTWVHNN/?tag=partycart-20) |
 | A white cake stand with some height | A white cake stand with some height. Ceramic, 10 inches. Cake, cookies, or a pile of clementines all look better lifted. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0FPMD4RFD/?tag=partycart-20) |
 | Black favor boxes tied with leftover ribbon | Black favor boxes tied with leftover ribbon. 4 x 4 x 4 inches, 24 pack. Mints, chocolates, or a folded note inside, and the bow on top ties them to the table. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CT2422N1/?tag=partycart-20) |
@@ -37,7 +37,7 @@ Most of the table is warm ivory and cream, with black velvet at every seat and a
 - Size / pack: 1.5 inches wide, 10 yard spool
 - Quantity: Core tier. One spool covers the napkin bows, bottle, and favors.
 
-This is the whole look on one spool. Cut 8 lengths at 22 inches for the napkin bows and you have used about 5 yards, which leaves the other 5 for the bottle neck and favor boxes. Full chair bows are a different math problem: Figure about 16 yards for 8 chair bows, so buy extra ribbon if chairs are on your list.
+This is the whole look on one spool. Cut 8 lengths at 22 inches for the napkin bows and you have used about 5 yards, which leaves the other 5 for the bottle neck and favor boxes. Full chair bows are a different math problem: figure about 16 yards for 8 chair bows, so buy extra ribbon if chairs are on your list.
 
 Amazon: [Black velvet ribbon](https://www.amazon.com/dp/B0D7PQCQJM/?tag=partycart-20)
 
@@ -91,7 +91,7 @@ Amazon: [Brass taper candle holders](https://www.amazon.com/dp/B0FNR7VWB7/?tag=p
 - Size / pack: 12 inches, set of 4, unscented
 - Quantity: Finishing tier. Light 2 at the ends, keep spares.
 
-Black tapers repeat the bow color up high against the cream cloth. Unscented, because dinner should smell like dinner. Trim wicks to about 1/4 inch, and keep every flame at least 12 inches from ribbon, napkins, and the backdrop bow. If the end seats are too close, use flameless tapers.
+Black tapers repeat the bow color up high against the cream cloth. Unscented is the right call next to food, because scented wax fights everything on the plate. Trim wicks to about 1/4 inch, and keep every flame at least 12 inches from ribbon, napkins, and the backdrop bow. If the end seats are too close, use flameless tapers.
 
 Amazon: [Black taper candles](https://www.amazon.com/dp/B096KR1G3L/?tag=partycart-20)
 
@@ -106,7 +106,7 @@ Amazon: [Large black bow backdrop](https://www.amazon.com/dp/B0FBWTMVNG/?tag=par
 
 ### Cocktail napkins for the drink station
 
-Cocktail napkins for the drink station. Black and gold, 100 pack, with a flatware pocket. Plan on more than feels reasonable. Coupe glasses drip.
+Cocktail napkins for the drink station. Black and gold, 100 pack, with a flatware pocket. Plan on more than feels reasonable, because coupe glasses drip.
 
 Amazon: [Cocktail napkins for the drink station](https://www.amazon.com/dp/B0BYV1JQJY/?tag=partycart-20)
 
@@ -127,6 +127,12 @@ Amazon: [A white cake stand with some height](https://www.amazon.com/dp/B0FPMD4R
 Black favor boxes tied with leftover ribbon. 4 x 4 x 4 inches, 24 pack. Mints, chocolates, or a folded note inside, and the bow on top ties them to the table.
 
 Amazon: [Black favor boxes tied with leftover ribbon](https://www.amazon.com/dp/B0CT2422N1/?tag=partycart-20)
+
+## Quantities
+
+- This cart is sized for 8 guests at a seated dinner. Chargers and coupes come in sets of 6 and 4, so 8 seats mean 2 sets of each. Napkins come with spares built in, and one ribbon spool covers every napkin bow with room to spare.
+- Buy first, the core set (4 pieces). Velvet ribbon, cream runner, gold chargers, cream napkins. Those four set every seat, and dinner already looks set.
+- Add when you want the full look (4 more pieces). Gold rim coupes, brass holders, black tapers, and the big backdrop bow. The table still looks ivory, gold, and black without them. Candlelight and the backdrop are what turn it into New Year's Eve.
 
 ---
 Full post with photos: https://partycart.github.io/black-bow-new-years-eve-table.html

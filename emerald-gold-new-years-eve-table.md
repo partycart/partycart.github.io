@@ -1,6 +1,6 @@
 # Emerald and Gold New Year's Eve Table for 8
 
-> New Year's Eve table setting in emerald green and gold: hunter green tablecloth, emerald velvet table runner, gold charger plates, ivory cloth napkins, emerald wine goblets, brass taper candle holders and flameless ivory candles. Quantities for 8, core set first, and what to skip.
+> Emerald and gold New Year's Eve table for 8: green cloth, velvet runner, gold chargers and emerald goblets, with quantities for 6, 8 and 12 and what to skip.
 
 Canonical page: https://partycart.github.io/emerald-gold-new-years-eve-table.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -46,7 +46,7 @@ Amazon: [Hunter green tablecloth](https://www.amazon.com/dp/B0D8KKY78B/?tag=part
 - Size / pack: 12 x 72 inches, sequin velvet
 - Quantity: Core tier. One runner down the center.
 
-Tone on tone is the trick here. The cloth is matte, the runner catches light, so the center of the table glows without adding a second color. This one is sequin velvet, and New Year's Eve is the one night sequins belong on a dinner table. It is 72 inches long, so it runs end to end on a 6 foot table with no drop. On an 84 inch table it stops 6 inches short at each end, and on a 96 inch table it stops 12 inches short at each end. Center it and that looks fine, because the bowls and holders sit in the middle anyway.
+The cloth is matte and the runner catches light, so the center of the table glows without adding a second color. This one is sequin velvet, and New Year's Eve is the one night sequins belong on a dinner table. It is 72 inches long, so it runs end to end on a 6 foot table with no drop. On an 84 inch table it stops 6 inches short at each end, and on a 96 inch table it stops 12 inches short at each end. Center it and that looks fine, because the bowls and holders sit in the middle anyway.
 
 Amazon: [Emerald velvet table runner](https://www.amazon.com/dp/B09V1HS2ZF/?tag=partycart-20)
 
@@ -64,7 +64,7 @@ Amazon: [Gold charger plates](https://www.amazon.com/dp/B0FDWLC5GG/?tag=partycar
 - Size / pack: Set of 12, lace edge, check the listed size before you order
 - Quantity: Core tier. Eight on the table, spares in the drawer.
 
-Ivory napkins matter on a dark green table, because the pale color keeps each seat from disappearing into the cloth. Without it, emerald goes black-green in candlelight and faces disappear. Warm ivory, not blue-white, because blue-white fights warm bulbs. The lace edge keeps them from looking like plain rental napkins. One caution: sources disagree on the size for this set, so confirm the dimensions on the listing before you order.
+Ivory napkins matter on a dark green table, because the pale color keeps each seat from disappearing into the cloth. Without it, emerald goes black-green in candlelight and faces disappear. Warm ivory, not blue-white, because blue-white fights warm bulbs. The lace edge keeps them from looking like plain rental napkins. Confirm the dimensions on the listing before you order, because the size is the one detail to check on this set.
 
 Amazon: [Ivory cloth napkins](https://www.amazon.com/dp/B081ZYTKQP/?tag=partycart-20)
 
@@ -73,7 +73,7 @@ Amazon: [Ivory cloth napkins](https://www.amazon.com/dp/B081ZYTKQP/?tag=partycar
 - Size / pack: Set of 6, 10 ounces, embossed glass. Buy 2 sets for 8 seats plus spares
 - Quantity: Core tier. Eight at the seats, spares at the drink station.
 
-Colored glass keeps the table from looking like a matched set from one box. Jewel-toned glass does the fancy part for you. Emerald goblets on an emerald cloth sounds like a lot. It's not, because the ivory plates break it up at every seat and the glass glows where the cloth absorbs. These come 6 to a set, so dinner for 8 means 2 sets. The spares live at the drink station.
+Colored glass keeps the table from looking like a matched set from one box. Jewel-toned glass does the fancy part for you. Emerald goblets on an emerald cloth sound like a lot of green until the ivory plates break it up at every seat, and the glass glows where the cloth absorbs light. These come 6 to a set, so dinner for 8 means 2 sets. The spares live at the drink station.
 
 Amazon: [Emerald green wine goblets](https://www.amazon.com/dp/B0CN6LMX65/?tag=partycart-20)
 
@@ -82,7 +82,7 @@ Amazon: [Emerald green wine goblets](https://www.amazon.com/dp/B0CN6LMX65/?tag=p
 - Size / pack: Set of 2, antique brass finish. Buy 2 sets for the table and station
 - Quantity: Finishing tier. Two on the table, two at the drink station if you buy the second set.
 
-Everything else on this table sits low, so the holders bring the height. Antique brass, not mirror gold. The darker finish sits well on emerald and hides fingerprints through a long dinner. Two holders come in the set, which is enough for the table. A second set puts candlelight at the drink station too, and that's where guests drift after midnight.
+Everything else on this table sits low, so the holders bring the height. Choose antique brass over mirror gold, because the darker finish sits well on emerald and hides fingerprints through a long dinner. Two holders come in the set, which is enough for the table. A second set puts candlelight at the drink station too, and that's where guests drift after midnight.
 
 Amazon: [Antique brass taper candle holders](https://www.amazon.com/dp/B0CL4NN7NB/?tag=partycart-20)
 

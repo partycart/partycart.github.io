@@ -33,42 +33,42 @@ The trick is not any single piece. It is the order. A table like this goes toget
 ### Buffalo Check Table Runner
 
 
-The base layer. Red and black plaid that carries the whole color story and draws the lane for the centerpiece.
+This runner is the base layer, because the red and black plaid sets the color story and draws the lane for the centerpiece.
 
 Amazon: [Buffalo Check Table Runner](https://www.amazon.com/dp/B0CKW8ZC7V/?tag=partycart-20)
 
 ### Gold Charger Plates
 
 
-Thirteen inches of gold under every plate. The setting looks finished before the food shows up.
+Each charger puts 13 inches of gold under a plate, so the setting looks finished before the food shows up.
 
 Amazon: [Gold Charger Plates](https://www.amazon.com/dp/B09PG3X1DL/?tag=partycart-20)
 
 ### Gold Snowflake Placemats
 
 
-The detail layer. Slide one under each charger on a bare table and let the cutout points peek out past the gold.
+This placemat is the detail layer, so slide one under each charger on a bare table and let the cutout points peek out past the gold.
 
 Amazon: [Gold Snowflake Placemats](https://www.amazon.com/dp/B0BFFTJ3FF/?tag=partycart-20)
 
 ### Bottle-Brush Christmas Trees
 
 
-The centerpiece forest. Mixed heights, lightly flocked, and they never shed on the tablecloth.
+These trees make the centerpiece forest in mixed heights, lightly flocked so they never shed on the tablecloth.
 
 Amazon: [Bottle-Brush Christmas Trees](https://www.amazon.com/dp/B0DJKW9MDL/?tag=partycart-20)
 
 ### Champagne Glitter Berry Stems, 16 Pack
 
 
-The filler that does the sparkling. Tuck stems around the trees wherever the middle looks thin, and keep them away from any real flame.
+These stems are the filler that sparkles, so tuck them around the trees wherever the middle looks thin, and keep them away from any real flame.
 
 Amazon: [Champagne Glitter Berry Stems, 16 Pack](https://www.amazon.com/dp/B08KGJHPB8/?tag=partycart-20)
 
 ### Brass Gold Taper Candlestick Holders, Set of 6
 
 
-Three heights, 2 of each, so the tapers step up and down the runner instead of standing in a row. Use flameless tapers here, because the trees and stems are too close for real flames.
+The holders come in 3 heights, 2 of each, so the tapers step up and down the runner instead of standing in a row. Use flameless tapers here, because the trees and stems are too close for real flames.
 
 Amazon: [Brass Gold Taper Candlestick Holders, Set of 6](https://www.amazon.com/dp/B0CJPYXTFR/?tag=partycart-20)
 
@@ -95,6 +95,11 @@ Amazon: [A spoon for every dish](https://www.amazon.com/dp/B09CGGQZVB/?tag=party
 The 15-minute reset. Leftover containers with lids that match, enough for half your guests to take food home. Start with an empty dishwasher and future you says thanks.
 
 Amazon: [The 15-minute reset](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20)
+
+## Quantities
+
+- Borrow 2 chairs before you buy 8. Renting makes sense past 24 guests, or when Christmas is your one big hosting day and storage is tight. Skip scented candles at the table. They fight the food.
+- That is the whole practical layer: hot food, cold drinks, a spoon in every dish, and containers ready before anyone asks. The table does the pretty part. This part lets you sit down at it.
 
 ---
 Full post with photos: https://partycart.github.io/christmas-table.html

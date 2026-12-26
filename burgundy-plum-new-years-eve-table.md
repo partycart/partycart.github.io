@@ -1,6 +1,6 @@
 # Burgundy and Gold New Year's Eve Table for 8
 
-> New Year's Eve table setting in burgundy and plum: burgundy tablecloth, burgundy velvet table runner, gold charger plates, ivory cloth napkins, amber wine goblets, brass taper candle holders and flameless burgundy candles. Quantities for 8, core set first, and what to skip.
+> Burgundy and gold New Year's Eve table for 8: burgundy cloth and velvet runner, gold chargers, amber goblets, quantities for 6, 8 and 12, and what to skip.
 
 Canonical page: https://partycart.github.io/burgundy-plum-new-years-eve-table.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -82,7 +82,7 @@ Amazon: [Amber wine goblets](https://www.amazon.com/dp/B0DKXBR18K/?tag=partycart
 - Size / pack: Set of 3, iron, antique brass finish, staggered heights
 - Quantity: Finishing tier. Two on the table, third at the drink station.
 
-Height is what this table needs, because everything else sits low. Three staggered holders give you that lift without a tall centerpiece blocking faces. Antique brass, not mirror gold. The darker finish sits well on burgundy and hides fingerprints through a long dinner. These are iron with a brass finish, so they stay put when someone bumps the table reaching for bread.
+Height is what this table needs, because everything else sits low. Three staggered holders give you that lift without a tall centerpiece blocking faces. The finish is antique brass rather than mirror gold, and the darker tone sits well on burgundy and hides fingerprints through a long dinner. These are iron with a brass finish, so they stay put when someone bumps the table reaching for bread.
 
 Amazon: [Antique brass taper candle holders](https://www.amazon.com/dp/B0BP75KWD6/?tag=partycart-20)
 
@@ -91,7 +91,7 @@ Amazon: [Antique brass taper candle holders](https://www.amazon.com/dp/B0BP75KWD
 - Size / pack: LED with timer, 2 per pack, buy 2 packs for 3 holders plus a spare
 - Quantity: Finishing tier. Three candles, one in each holder, with a spare in the drawer.
 
-Burgundy candles on a burgundy table sounds like too much. It's not. The candle repeats the cloth color up where the light is, and the ivory plates break it up at every seat. These are flameless with a timer, which solves the real problem: velvet runner, cloth napkins, and a foil fringe backdrop are all things a real flame should never sit near. Set the timer, forget them, and let dinner smell like dinner. If you swap in real wax, measure first and keep every flame at least 12 inches from the velvet runner, napkins, and fringe.
+Burgundy candles on a burgundy table sound like too much burgundy until you see the ivory plates break it up at every seat. The candle repeats the cloth color up where the light is, so the color carries from the table to the flame. These are flameless with a timer, which solves the real problem: velvet runner, cloth napkins, and a foil fringe backdrop are all things a real flame should never sit near. Set the timer and forget them, because unscented flameless tapers never fight the food. If you swap in real wax, measure first and keep every flame at least 12 inches from the velvet runner, napkins, and fringe.
 
 Amazon: [Burgundy flameless taper candles](https://www.amazon.com/dp/B07FRXT431/?tag=partycart-20)
 
