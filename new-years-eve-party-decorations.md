@@ -1,6 +1,6 @@
-# New Year's Eve Party Decorations and Photo Wall
+# New Year's Eve Ceiling Decorations and Photo Wall
 
-> New Year's Eve party decorations for the whole room: black sequin disco backdrop, silver fringe, black gold balloon garland, disco ball, star garland and photo wall. Core set first, quantities, companion hosting list, and what to skip.
+> How to hang New Year's Eve ceiling decorations with star garland swagged corner to corner and disco balls where a lamp can hit them, plus the photo wall, dessert table, quantities, and the 8 piece cart.
 
 Canonical page: https://partycart.github.io/new-years-eve-party-decorations.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -9,9 +9,9 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-The countdown had a good run as the whole plan. This party gives the room a job too: a sparkle at the door, one wall built for photos, and a drink station guests can find without asking you.
+Came here for the ceiling? The hanging steps, the garland math for your room size, and the 2 pieces that build it are in the ceiling section below . Photo wall and dessert table steps are right before it, so you can build the whole room in order.
 
-Check your cabinets first. A black tablecloth, clear coupes, a mirror tray, and the good ice bucket from the cabinet carry the base. The cart buys the parts you cannot fake: backdrop, fringe, balloons, and the disco ball.
+The countdown had a good run as the whole plan. This party gives the room a job too: a sparkle at the door, one wall built for photos, and a drink station guests can find without asking you.
 
 ## What to buy, and how much
 
@@ -21,8 +21,8 @@ Check your cabinets first. A black tablecloth, clear coupes, a mirror tray, and 
 | Silver tinsel fringe curtains | 2 pack, 3.28 x 7.05 feet each | Core tier. Both panels, layered at one side. | [Check price on Amazon](https://www.amazon.com/dp/B0DLNX2M6Z/?tag=partycart-20) |
 | Black, gold and silver balloon garland kit | 148 pieces with star foils | Core tier. One kit for an 8 to 10 foot garland. | [Check price on Amazon](https://www.amazon.com/dp/B0DXKGK9WV/?tag=partycart-20) |
 | Backdrop stand kit | 10 x 10 feet, clamps and sandbags | Core tier. One stand, weighted feet. | [Check price on Amazon](https://www.amazon.com/dp/B0CG1JRN8H/?tag=partycart-20) |
-| 12 inch disco ball | Silver mirror ball with hanging ring | Finishing tier. One ball over the drinks or photo wall. | [Check price on Amazon](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart-20) |
-| Gold and black star garland | 130 feet, paper stars | Finishing tier. One pack for swags and the entrance. | [Check price on Amazon](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20) |
+| 12 inch disco ball | Silver mirror ball with hanging ring | Finishing tier. One ball for most rooms, two staggered in a large room. | [Check price on Amazon](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart-20) |
+| Gold and black star garland | 130 feet, paper stars | Finishing tier. One 130 foot pack covers a ceiling X or parallel swags, plus the entrance. | [Check price on Amazon](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20) |
 | Let's Party neon sign | Warm white LED, dimmable | Finishing tier. One sign, centered on the backdrop. | [Check price on Amazon](https://www.amazon.com/dp/B0B7KZLYFK/?tag=partycart-20) |
 | New Year photo booth props | 10 piece kit, Big Dot of Happiness | Finishing tier. One kit in a holder by the wall. | [Check price on Amazon](https://www.amazon.com/dp/B09KCJJDGW/?tag=partycart-20) |
 | Champagne that stays cold | Champagne that stays cold. A standing bucket keeps bottles at hand height and off the good table. Plan 1 bottle for every 4 guests for the toast, plus whatever the evening drinks. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CRTWVHNN/?tag=partycart-20) |
@@ -71,18 +71,18 @@ Amazon: [Backdrop stand kit](https://www.amazon.com/dp/B0CG1JRN8H/?tag=partycart
 ### 12 inch disco ball
 
 - Size / pack: Silver mirror ball with hanging ring
-- Quantity: Finishing tier. One ball over the drinks or photo wall.
+- Quantity: Finishing tier. One ball for most rooms, two staggered in a large room.
 
-The room's light show. Hang it where a lamp can hit it, from a hook that can hold the weight, and keep heads clear underneath.
+The room's light show. Weigh it first, hang it from a secure joist hook rated for at least twice its weight, and keep the bottom at least 7 feet above the floor where people walk. Full steps are in the ceiling section above.
 
 Amazon: [12 inch disco ball](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart-20)
 
 ### Gold and black star garland
 
 - Size / pack: 130 feet, paper stars
-- Quantity: Finishing tier. One pack for swags and the entrance.
+- Quantity: Finishing tier. One 130 foot pack covers a ceiling X or parallel swags, plus the entrance.
 
-Cheap, light, and it stores in a shoebox. Swag it over the backdrop and the door. Hang it only where hooks are allowed.
+Cheap, light, and it stores in a shoebox. An X in a 12 by 16 foot room takes about 48 feet with sag, so one pack leaves plenty for the door. Removable hooks, one full hour to set, lowest point at least 7 feet up.
 
 Amazon: [Gold and black star garland](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20)
 
