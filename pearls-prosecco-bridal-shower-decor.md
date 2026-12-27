@@ -24,6 +24,7 @@ Pearls and champagne are a classic for a reason. So the cart leads with fabric a
 | White and gold dessert table stand set | 7 pieces, tiered stands and trays, mwellewm | This is a finishing piece. Use the tall stand for the cake, tiered stands for cupcakes, trays for cookies. | [Check price on Amazon](https://www.amazon.com/dp/B0CGTXSX4R/?tag=partycart-20) |
 | Clear vintage champagne coupe glasses | Set of 6, 6.5 ounces, wookgreat | This is a finishing piece. For 12 guests, buy 2 sets. For 20 guests, buy 4 sets, because 3 sets give you 18 glasses. Tie a small ribbon bow on the bride's glass only. | [Check price on Amazon](https://www.amazon.com/dp/B0CSYH28B8/?tag=partycart-20) |
 | Ivory satin ribbon for bows | 1.5 inches wide, 25 yards, LEEQE | This is a finishing piece. One spool covers the big backdrop bow, coupe bows, and favor ties. | [Check price on Amazon](https://www.amazon.com/dp/B0CQPZJ2F1/?tag=partycart-20) |
+| Check price | Linked in the post text. See the full post for where it fits. | See note | [Check price on Amazon](https://www.amazon.com/dp/B076ZZ9D2V/?tag=partycart-20) |
 | FSyueyun gold candlestick holders | Linked in the post text. See the full post for where it fits. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0F7HM6KX5/?tag=partycart-20) |
 
 ## Why each piece is in the cart
@@ -90,6 +91,12 @@ Amazon: [Clear vintage champagne coupe glasses](https://www.amazon.com/dp/B0CSYH
 This ribbon is the finishing layer, because one oversized bow on the drape does more than a dozen small decorations and the leftovers tie every favor bag shut.
 
 Amazon: [Ivory satin ribbon for bows](https://www.amazon.com/dp/B0CQPZJ2F1/?tag=partycart-20)
+
+### Check price
+
+Linked in the post text. See the full post for where it fits.
+
+Amazon: [Check price](https://www.amazon.com/dp/B076ZZ9D2V/?tag=partycart-20)
 
 ### FSyueyun gold candlestick holders
 

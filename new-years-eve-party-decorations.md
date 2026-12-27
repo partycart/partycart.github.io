@@ -23,6 +23,7 @@ Here is how this party usually goes sideways. Guests come in with coats in their
 | Backdrop stand kit | 10 x 10 feet, clamps and sandbags | Core. One stand, with the feet weighted before anything hangs on it. | [Check price on Amazon](https://www.amazon.com/dp/B0CG1JRN8H/?tag=partycart-20) |
 | 12 inch disco ball | Silver mirror ball with hanging ring | Finishing. One ball for most rooms, two staggered in a large room. | [Check price on Amazon](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart-20) |
 | Gold and black star garland | 130 feet, paper stars | Finishing. One 130 foot pack covers one ceiling layout, plus the entrance and dessert swags. | [Check price on Amazon](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20) |
+| Command small wire hooks | 16 hooks, 24 strips, clear | Core. One pack for one ceiling layout, plus the entrance swag. | [Check price on Amazon](https://www.amazon.com/dp/B0751TRS6Y/?tag=partycart-20) |
 | Let's Party neon sign | Warm white LED, dimmable | Finishing. One sign, hung a little above head height on the backdrop. | [Check price on Amazon](https://www.amazon.com/dp/B0B7KZLYFK/?tag=partycart-20) |
 | New Year photo booth props | 10 piece kit, Big Dot of Happiness | Finishing. One kit in a holder at the edge of the photo wall. | [Check price on Amazon](https://www.amazon.com/dp/B09KCJJDGW/?tag=partycart-20) |
 | Champagne that stays cold | Champagne that stays cold. A standing bucket keeps bottles at hand height and off the good table. Plan about 1 bottle for every 6 guests for the toast itself, which is 2 bottles for 12 guests and 4 for 20, plus whatever the evening drinks before midnight. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CRTWVHNN/?tag=partycart-20) |
@@ -85,6 +86,15 @@ Amazon: [12 inch disco ball](https://www.amazon.com/dp/B07JYGTHM6/?tag=partycart
 An X in a 12 by 16 foot room takes about 48 feet with sag, so one pack leaves plenty for the door. Use removable hooks, give them a full hour to set, and keep the lowest point at least 7 feet up.
 
 Amazon: [Gold and black star garland](https://www.amazon.com/dp/B08W7T2CT6/?tag=partycart-20)
+
+### Command small wire hooks
+
+- Size / pack: 16 hooks, 24 strips, clear
+- Quantity: Core. One pack for one ceiling layout, plus the entrance swag.
+
+These are the hooks the ceiling steps assume. Paper garland is light, so small removable hooks on clean, smooth paint are enough, and the spare strips cover the one hook you will place wrong. Put them up the night before and give them a full hour before anything hangs. They are for garland only, never for the disco ball.
+
+Amazon: [Command small wire hooks](https://www.amazon.com/dp/B0751TRS6Y/?tag=partycart-20)
 
 ### Let's Party neon sign
 
