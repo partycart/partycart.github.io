@@ -1,6 +1,6 @@
 # Heirloom Tartan Christmas Table Setting
 
-> The heirloom tartan Christmas table, built layer by layer: plaid runner, gold chargers, cream plates, a low bottle brush centerpiece, and brass tapers. Plus the full cart that copies it.
+> Heirloom tartan Christmas table for 8 with a plaid runner, gold chargers, cream plates, a low bottle brush centerpiece, and brass holders. Shopping list and quantities included.
 
 Canonical page: https://partycart.github.io/christmas-table.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 You do not need a matching set to set a Christmas table that looks collected. Most of us own cream dishes, some brass, and glasses from two different decades, and that mix works fine as long as one plaid runner ties the colors together. Tartan down the middle, deep green and cream around it, and the table looks like it has been in the family for years, even if half of it came from your cabinets.
 
-The trick is not any single piece. It is the order. A table like this goes together in layers, and each layer gives the next one something to sit on. Here is the order that works, and the shopping list.
+Put the runner down first and the rest gets easier, because the plaid tells you where the trees go and how much gold the table can take. Here is the order I would set it in.
 
 ## What to buy, and how much
 
@@ -23,17 +23,17 @@ The trick is not any single piece. It is the order. A table like this goes toget
 | Bottle-Brush Christmas Trees |  |  | [Check price on Amazon](https://www.amazon.com/dp/B0DJKW9MDL/?tag=partycart-20) |
 | Champagne Glitter Berry Stems, 16 Pack |  |  | [Check price on Amazon](https://www.amazon.com/dp/B08KGJHPB8/?tag=partycart-20) |
 | Brass Gold Taper Candlestick Holders, Set of 6 |  |  | [Check price on Amazon](https://www.amazon.com/dp/B0CJPYXTFR/?tag=partycart-20) |
-| Keep the main dish hot | Keep the main dish hot. A buffet server gives the sides somewhere to land while the roast rests and the oven is full. Hot food stays above 140 degrees. This holds cooked food, it does not cook it. | See note | [Check price on Amazon](https://www.amazon.com/dp/B07VNTFKFJ/?tag=partycart-20) |
-| Drinks that run themselves | Drinks that run themselves. Two 1-gallon dispensers, water in one and something with color in the other. Plan 2 drinks per guest in the first hour, 1 per hour after. | See note | [Check price on Amazon](https://www.amazon.com/dp/B081D8XDCH/?tag=partycart-20) |
-| A spoon for every dish | A spoon for every dish. You want 5 to 6 serving pieces for 8 guests, plus 2 spares. Count your carving board and gravy boat before you order a thing. | See note | [Check price on Amazon](https://www.amazon.com/dp/B09CGGQZVB/?tag=partycart-20) |
-| The 15-minute reset | The 15-minute reset. Leftover containers with lids that match, enough for half your guests to take food home. Start with an empty dishwasher and future you says thanks. | See note | [Check price on Amazon](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20) |
+| Keep the main dish hot | Keep the main dish hot. While the roast rests and the oven is full, the sides can sit here and stay above 140 degrees. It holds cooked food. It does not cook anything. | See note | [Check price on Amazon](https://www.amazon.com/dp/B07VNTFKFJ/?tag=partycart-20) |
+| Drinks that run themselves | Drinks that run themselves. Put water in one 1-gallon dispenser and something with color in the other. Plan on 2 drinks per guest in the first hour and 1 an hour after that. | See note | [Check price on Amazon](https://www.amazon.com/dp/B081D8XDCH/?tag=partycart-20) |
+| A spoon for every dish | A spoon for every dish. Count out 5 to 6 serving pieces, plus 2 spares. Check whether you have a carving board and a gravy boat before you order more. | See note | [Check price on Amazon](https://www.amazon.com/dp/B09CGGQZVB/?tag=partycart-20) |
+| The 15-minute reset | The 15-minute reset. Set out containers with matching lids for about half your guests. An empty dishwasher before dinner makes the end of the night much easier. | See note | [Check price on Amazon](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20) |
 
 ## Why each piece is in the cart
 
 ### Buffalo Check Table Runner
 
 
-This runner is the base layer, because the red and black plaid sets the color story and draws the lane for the centerpiece.
+The red and black plaid does the color work for the whole table, so the plates and glasses can stay plain.
 
 Amazon: [Buffalo Check Table Runner](https://www.amazon.com/dp/B0CKW8ZC7V/?tag=partycart-20)
 
@@ -47,7 +47,7 @@ Amazon: [Gold Charger Plates](https://www.amazon.com/dp/B09PG3X1DL/?tag=partycar
 ### Gold Snowflake Placemats
 
 
-This placemat is the detail layer, so slide one under each charger on a bare table and let the cutout points peek out past the gold.
+Slide one under each charger on a bare table and let the cutout points peek out past the gold.
 
 Amazon: [Gold Snowflake Placemats](https://www.amazon.com/dp/B0BFFTJ3FF/?tag=partycart-20)
 
@@ -74,32 +74,32 @@ Amazon: [Brass Gold Taper Candlestick Holders, Set of 6](https://www.amazon.com/
 
 ### Keep the main dish hot
 
-Keep the main dish hot. A buffet server gives the sides somewhere to land while the roast rests and the oven is full. Hot food stays above 140 degrees. This holds cooked food, it does not cook it.
+Keep the main dish hot. While the roast rests and the oven is full, the sides can sit here and stay above 140 degrees. It holds cooked food. It does not cook anything.
 
 Amazon: [Keep the main dish hot](https://www.amazon.com/dp/B07VNTFKFJ/?tag=partycart-20)
 
 ### Drinks that run themselves
 
-Drinks that run themselves. Two 1-gallon dispensers, water in one and something with color in the other. Plan 2 drinks per guest in the first hour, 1 per hour after.
+Drinks that run themselves. Put water in one 1-gallon dispenser and something with color in the other. Plan on 2 drinks per guest in the first hour and 1 an hour after that.
 
 Amazon: [Drinks that run themselves](https://www.amazon.com/dp/B081D8XDCH/?tag=partycart-20)
 
 ### A spoon for every dish
 
-A spoon for every dish. You want 5 to 6 serving pieces for 8 guests, plus 2 spares. Count your carving board and gravy boat before you order a thing.
+A spoon for every dish. Count out 5 to 6 serving pieces, plus 2 spares. Check whether you have a carving board and a gravy boat before you order more.
 
 Amazon: [A spoon for every dish](https://www.amazon.com/dp/B09CGGQZVB/?tag=partycart-20)
 
 ### The 15-minute reset
 
-The 15-minute reset. Leftover containers with lids that match, enough for half your guests to take food home. Start with an empty dishwasher and future you says thanks.
+The 15-minute reset. Set out containers with matching lids for about half your guests. An empty dishwasher before dinner makes the end of the night much easier.
 
 Amazon: [The 15-minute reset](https://www.amazon.com/dp/B079M8FPTW/?tag=partycart-20)
 
 ## Quantities
 
 - Borrow 2 chairs before you buy 8. Renting makes sense past 24 guests, or when Christmas is your one big hosting day and storage is tight. Skip scented candles at the table. They fight the food.
-- That is the whole practical layer: hot food, cold drinks, a spoon in every dish, and containers ready before anyone asks. The table does the pretty part. This part lets you sit down at it.
+- Get those four things sorted and you can sit down with everybody else instead of running back to the kitchen.
 
 ---
 Full post with photos: https://partycart.github.io/christmas-table.html

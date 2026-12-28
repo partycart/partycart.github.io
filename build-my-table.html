@@ -1,10 +1,10 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Build My Table Calculator: Quantities and Cart | PartyCart</title>
-<meta name="description" content="Free party table calculator. Pick occasion, colors, guest count and budget to get charger, napkin, glass and candle quantities, a shop-the-look cart, setup timeline and skip list.">
+<meta name="description" content="Free party table calculator. Pick the occasion, colors, guest count and budget to get charger, napkin, glass and candle quantities, a shopping list, a setup timeline and what to skip.">
 <link rel="canonical" href="https://partycart.github.io/build-my-table.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="PartyCart"><meta property="og:title" content="Build My Table Calculator: Quantities and Cart"><meta property="og:description" content="Occasion, colors, guests, budget. Get quantities, cart, timeline and what to skip.">
 <link rel="stylesheet" href="styles.css"><link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many charger plates and napkins do I need per guest?","acceptedAnswer":{"@type":"Answer","text":"One charger and one cloth napkin per guest, plus about 10 percent spares for napkins and glasses. Chargers rarely move, so a smaller spare buffer is fine."}},{"@type":"Question","name":"How many candles for a dinner table?","acceptedAnswer":{"@type":"Answer","text":"Two to four candles per table of six to eight, grouped low so guests can see across. Add one grouping per additional table."}},{"@type":"Question","name":"Are cart items the exact items pictured?","acceptedAnswer":{"@type":"Answer","text":"No. PartyCart cart pieces are shop-the-look matches, close in color, size and role, not exact items pictured."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many charger plates and napkins do I need per guest?","acceptedAnswer":{"@type":"Answer","text":"One charger and one cloth napkin per guest, plus about 10 percent spares for napkins and glasses. Chargers rarely move, so you need fewer spares of those."}},{"@type":"Question","name":"How many candles for a dinner table?","acceptedAnswer":{"@type":"Answer","text":"Two to four candles per table of six to eight, grouped low so guests can see across. Add one grouping per additional table."}},{"@type":"Question","name":"Are cart items the exact items pictured?","acceptedAnswer":{"@type":"Answer","text":"No. The pieces are close matches in color and size, not the exact items in the picture."}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ED4JWCFH69"></script>
 <script>
@@ -17,26 +17,26 @@
 </head>
 <body><header class="site-header"><a class="brand" href="index.html"><span>PartyCart</span></a><nav class="site-nav" aria-label="PartyCart"><a href="index.html#stories">Tables</a><a href="index.html#boards">Boards</a><a href="kids-parties.html">Kids Parties</a><a href="build-my-table.html" aria-current="page">Build My Table</a><a href="resources.html">Resources</a><a href="index.html#about">About</a></nav></header>
 <main class="tool"><h1>Build my table</h1>
-<p>Pick the occasion, colors, guest count and budget. You get quantities with spares, a shop-the-look cart from our tested tables, a setup timeline, and what to skip.</p>
+<p>Tell it the occasion, colors, guest count and budget. It counts the chargers, napkins, glasses and candles for you, with spares, then gives you a shopping list, a setup timeline, and what you can skip.</p>
 <label>Occasion</label><select id="occ"><option value="nye">New Year's Eve dinner</option><option value="gal">Galentine's / Valentine's</option><option value="baby">Baby shower</option><option value="bridal">Bridal shower</option><option value="dinner">Dinner party</option></select>
 <label>Colors</label><select id="col"><option>Black, ivory and gold</option><option>Chrome and silver</option><option>Pink and red</option><option>Sage and cream</option><option>Dusty blue and white</option><option>Pearl and cream</option></select>
 <label>Guests</label><input id="guests" type="number" min="2" max="100" value="8">
-<label>Budget</label><select id="bud"><option value="low">Under $100, core only</option><option value="mid" selected>$100 to $250, core plus finish</option><option value="high">$250+, full look</option></select>
+<label>Budget</label><select id="bud"><option value="low">Under $100, the basics only</option><option value="mid" selected>$100 to $250, basics plus extras</option><option value="high">$250+, everything</option></select>
 <button onclick="build()">Build my table</button>
 <div id="out" aria-live="polite"></div>
 <h2>Get the next table cart by email</h2>
 <form action="https://buttondown.com/api/emails/embed-subscribe/partycart" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/partycart','popupwindow')">
 <label for="bd-email">Email</label><input type="email" name="email" id="bd-email" required placeholder="you@example.com">
 <input type="hidden" name="tag" value="build-my-table"><button type="submit">Subscribe</button></form>
-<p><small>As an Amazon Associate, PartyCart earns from qualifying purchases. Cart pieces are shop-the-look matches, not exact items pictured. Prices change, check before buying.</small></p>
+<p><small>As an Amazon Associate, PartyCart earns from qualifying purchases. The pieces listed are close matches, not the exact items pictured. Prices change, so check before you buy.</small></p>
 </main>
 <script>
 const CARTS={
-nye:{page:"black-bow-new-years-eve-table.html",name:"Black Velvet Bow New Year's Eve Table",items:[["Velvet ribbon for bows","B0D7PQCQJM"],["Cream table runner","B08D5GGX85"],["Gold charger plates","B08T1YL6SM"],["Cloth napkins","B07T5S99JW"],["Champagne coupes","B0CY22T2Z7"],["Candle holders","B0FNR7VWB7"],["Taper candles","B096KR1G3L"]]},
-gal:{page:"galentines-day-table.html",name:"Galentine's Day Table",items:[["Table core piece","B0919NHWWW"],["Runner / linen","B0DMNWJ4JW"],["Chargers / plates","B0DTHXT425"],["Napkins","B0CWB424W5"],["Glassware","B0DFVZQDPZ"],["Candles","B0DLLGRKNT"],["Finishing decor","B094YMSSR9"]]},
-baby:{page:"woodland-sage-cream-baby-shower-table.html",name:"Woodland Sage and Cream Baby Shower Table",items:[["Table core piece","B0D97MY9D8"],["Runner / linen","B0DZNLG9W2"],["Plates / chargers","B0B93V2F1R"],["Napkins","B0G2CFB2L2"],["Glassware / cups","B09WN3924T"],["Candles / holders","B088F2DNJ3"],["Finishing decor","B0DMVW84FG"]]},
-bridal:{page:"pearls-prosecco-bridal-shower-decor.html",name:"Pearls and Prosecco Bridal Shower",items:[["Backdrop / garland","B09JWJJS2T"],["Table linen","B0CQ83GTFG"],["Plates / chargers","B0CKSWD3PK"],["Napkins","B0FHC6WBM6"],["Glassware","B0CGTXSX4R"],["Candles","B0CSYH28B8"],["Gold candlestick holders","B0F7HM6KX5"]]},
-dinner:{page:"pearl-cream-new-years-eve-table.html",name:"Pearl and Cream Dinner Table",items:[["Table core piece","B0FP24KWZF"],["Runner / linen","B0BV8D1W7M"],["Chargers / plates","B00ZJ9TSSC"],["Napkins","B08NF6TXSC"],["Glassware","B0CXFBQC29"],["Candles","B0BBV155KW"],["Finishing decor","B000HJ6TT0"]]}
+nye:{page:"black-bow-new-years-eve-table.html",name:"Black Velvet Bow New Year's Eve Table",items:[["Black velvet ribbon","B0D7PQCQJM"],["Cream velvet table runner","B08D5GGX85"],["Gold charger plates","B08T1YL6SM"],["Cream cloth napkins","B07T5S99JW"],["Gold rim champagne coupes","B0CY22T2Z7"],["Brass taper candle holders","B0FNR7VWB7"],["Black taper candles","B096KR1G3L"]]},
+gal:{page:"galentines-day-table.html",name:"Galentine's Day Table",items:[["Pink gingham table runner","B0919NHWWW"],["Pink heart plates","B0DMNWJ4JW"],["Pink cloth napkins","B0DTHXT425"],["Pink coupe glasses","B0CWB424W5"],["Clear bud vases","B0DFVZQDPZ"],["Brass taper candle holders","B0DLLGRKNT"],["Rose blush taper candles","B094YMSSR9"]]},
+baby:{page:"woodland-sage-cream-baby-shower-table.html",name:"Woodland Sage and Cream Baby Shower Table",items:[["Sage scalloped tablecloth","B0D97MY9D8"],["Sage cheesecloth table runner","B0DZNLG9W2"],["Eucalyptus garland","B0B93V2F1R"],["Sage green cloth napkins","B0G2CFB2L2"],["Bud vases","B09WN3924T"],["Flameless candles","B088F2DNJ3"],["Sage and cream balloon garland kit","B0DMVW84FG"]]},
+bridal:{page:"pearls-prosecco-bridal-shower-decor.html",name:"Pearls and Prosecco Bridal Shower",items:[["Ivory chiffon backdrop drape","B09JWJJS2T"],["Pearl balloon garland kit","B0CQ83GTFG"],["White faux pearl garland","B0CKSWD3PK"],["Gold easel stand for a welcome sign","B0FHC6WBM6"],["White and gold dessert stand set","B0CGTXSX4R"],["Clear vintage champagne coupes","B0CSYH28B8"],["Ivory satin ribbon for bows","B0F7HM6KX5"]]},
+dinner:{page:"pearl-cream-new-years-eve-table.html",name:"Pearl and Cream Dinner Table",items:[["Champagne sparkle table runner","B0FP24KWZF"],["Clear gold beaded charger plates","B0BV8D1W7M"],["Ivory cloth dinner napkins","B00ZJ9TSSC"],["Champagne coupe glasses","B08NF6TXSC"],["Ivory pearl garland strands","B0CXFBQC29"],["Short brass taper candle holders","B0BBV155KW"],["Ivory taper candles","B000HJ6TT0"]]}
 };
 function build(){
  const g=Math.max(2,+document.getElementById('guests').value||8), occ=document.getElementById('occ').value, col=document.getElementById('col').value, bud=document.getElementById('bud').value;
@@ -44,11 +44,11 @@ function build(){
  const c=CARTS[occ]; const n=bud==='low'?4:bud==='mid'?6:7;
  const items=c.items.slice(0,n).map(i=>`<li>${i[0]}: <a rel="sponsored nofollow" href="https://www.amazon.com/dp/${i[1]}/?tag=partycart-20">check price on Amazon</a></li>`).join('');
  document.getElementById('out').innerHTML=`<h2>Your ${col.toLowerCase()} table for ${g}</h2>
- <p>Start from our <a href="${c.page}">${c.name}</a> cart. Quantities include spares, because one dropped napkin should not break the table.</p>
- <h3>Quantities</h3><ul><li>Tables / runners: ${tables}</li><li>Chargers or placemats: ${g} plus ${Math.max(1,Math.round(g*.05))} spare</li><li>Cloth napkins: ${spare}</li><li>Glasses: ${spare}</li><li>Candles: ${candles}, in low groupings guests can see across</li><li>Centerpiece groupings: ${tables}</li></ul>
- <h3>Cart, core first</h3><ul>${items}</ul>
- <h3>Timeline</h3><ol><li>2 weeks out: order chargers, linen, candles.</li><li>3 days out: confirm guest count, add 10 percent spares.</li><li>Day before: iron linen, tie napkin bows, set chargers 24 inches apart.</li><li>Day of: runner, centerpiece low, candles last, light 15 minutes before guests.</li></ol>
- <h3>Skip list</h3><ul><li>Skip chair decor until core table is funded.</li><li>Skip tall centerpieces, they block conversation.</li><li>Skip matching every piece exactly, shop-the-look is enough.</li>${bud==='low'?'<li>Skip backdrop and favors at this budget.</li>':''}</ul>`;
+ <p>This list is based on our <a href="${c.page}">${c.name}</a>. Quantities include spares, because somebody always drops a napkin.</p>
+ <h3>Quantities</h3><ul><li>Tables / runners: ${tables}</li><li>Chargers or placemats: ${g} plus ${Math.max(1,Math.round(g*.05))} spare</li><li>Cloth napkins: ${spare}</li><li>Glasses: ${spare}</li><li>Candles: ${candles}, in low groupings guests can see across</li><li>Centerpieces: ${tables}</li></ul>
+ <h3>Shopping list, in the order to buy</h3><ul>${items}</ul>
+ <h3>Timeline</h3><ol><li>2 weeks out: order chargers, linen, candles.</li><li>3 days out: confirm guest count, add 10 percent spares.</li><li>Day before: iron the linen and set the chargers 24 inches apart.</li><li>Day of: runner and centerpiece first, candles last. Light them 15 minutes before guests arrive.</li></ol>
+ <h3>Skip list</h3><ul><li>Skip chair decorations until the table itself is covered.</li><li>Skip tall centerpieces. They block conversation.</li><li>Skip hunting for exact matches. Close in color and size looks the same from a chair.</li>${bud==='low'?'<li>Skip backdrop and favors at this budget.</li>':''}</ul>`;
 }
 build();
 </script></body></html>

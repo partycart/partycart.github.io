@@ -1,6 +1,6 @@
 # Woodland Sage Baby Shower Table Setting
 
-> Woodland sage and cream baby shower dessert table with succulents in terracotta pots, eucalyptus garland, gold cake stand and sage balloons. Shop the look in one cart, core set first.
+> Woodland sage and cream baby shower dessert table with succulents in terracotta pots, eucalyptus garland, gold cake stand and sage balloons. Shopping list and quantities for 8 or 12 guests included.
 
 Canonical page: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html
 By Charli, PartyCart, Atlanta, Georgia.
@@ -9,15 +9,15 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Matching everything is the fastest way to make a baby shower look like a catalog. This table goes the other way on purpose, with sage leading, cream giving your eye a rest, and warm wood and terracotta keeping the green from going cold. Nothing matches exactly, and that is exactly why it works, even if you set it up between work and a grocery run.
+Matching everything is the fastest way to make a baby shower look like a catalog. This table goes the other way on purpose, with plenty of sage and cream, warmed up by wood and terracotta pots. Nothing matches exactly, and that is exactly why it works, even if you set it up between work and a grocery run.
 
-Sage suits any season and does not push the shower toward pink or blue, so it is an easy color to build on. The trick is restraint, because sage leads, cream gives your eye a rest, warm wood and terracotta keep it from going cold, and gold shows up once on the cake stand.
+Sage works in any season and does not push the shower toward pink or blue. Keep the gold to the cake stand and let cream, wood, and terracotta do the rest.
 
 ## What to buy, and how much
 
 | Piece | Size / pack | How many for this setup | Amazon |
 | --- | --- | --- | --- |
-| Sage scalloped tablecloth | Sage scalloped tablecloth. This cloth is the soft green base, because it sets the color so everything else can stay cream and wood. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0D97MY9D8/?tag=partycart-20) |
+| Sage scalloped tablecloth | Sage scalloped tablecloth. This cloth brings the sage, so everything on top of it can stay cream and wood. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0D97MY9D8/?tag=partycart-20) |
 | Sage cheesecloth table runner, 2-pack | Sage cheesecloth table runner, 2-pack. Rumple it down the middle and never iron it flat, because the soft folds are what make the table feel woodland instead of formal. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0DZNLG9W2/?tag=partycart-20) |
 | Eucalyptus garland | Eucalyptus garland. Weave it through the runner and around the cake stand, and keep it low so guests can talk over it. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0B93V2F1R/?tag=partycart-20) |
 | Sage green cloth napkins, set of 12 | Sage green cloth napkins, set of 12. Use these on the guest table beside the dessert table, because cloth looks hosted and paper looks like a picnic. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0G2CFB2L2/?tag=partycart-20) |
@@ -29,7 +29,7 @@ Sage suits any season and does not push the shower toward pink or blue, so it is
 
 ### Sage scalloped tablecloth
 
-Sage scalloped tablecloth. This cloth is the soft green base, because it sets the color so everything else can stay cream and wood.
+Sage scalloped tablecloth. This cloth brings the sage, so everything on top of it can stay cream and wood.
 
 Amazon: [Sage scalloped tablecloth](https://www.amazon.com/dp/B0D97MY9D8/?tag=partycart-20)
 
@@ -72,7 +72,7 @@ Amazon: [Sage and cream balloon garland kit](https://www.amazon.com/dp/B0DMVW84F
 ## Quantities
 
 - Count 1 napkin, 1 plate to start, and 1 favor per guest, then add spares for the pieces guests drop, set down, or take home. The table pieces stay at 1 each, because a second garland or balloon kit adds clutter instead of coverage.
-- Check your cabinets before you order the plates, cups, and serving spoons, because those are the pieces most homes already own. Buy the sage and cream pieces in the cart, since color is the part you cannot fake with what is in a drawer.
+- Plates, cups, and serving spoons are probably already in your kitchen. The sage and cream pieces are the ones worth buying, because color is hard to fake.
 
 ---
 Full post with photos: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html

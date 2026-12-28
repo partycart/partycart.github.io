@@ -9,9 +9,9 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Pink Christmas goes wrong when every piece shouts at once, so start with the runner, plates, and goblets to set the pink and red at every seat. The gingerbread house, paper chains, nutcracker, and tapers finish the middle and the wall behind it, and solid color everywhere else keeps the stripe playful instead of noisy.
+Seven pieces, and the order matters less than the restraint. Runner, plates, and goblets put pink and red at every seat, then the gingerbread house sits in the middle, paper chains go on the wall, and the nutcracker and tapers fill the ends.
 
-Pink Christmas goes wrong when every single piece has a print on it. One candy cane stripe is playful, but stripes plus baubles plus gingerbread plus paper chains at full volume just looks like the wrapping paper drawer exploded. So this table picks one loud pattern and lets solid pink, red, and cream carry the rest, which is how it stays fun instead of noisy.
+Pink Christmas goes wrong when every single piece has a print on it. One candy cane stripe is playful, but stripes plus baubles plus gingerbread plus paper chains at full volume just looks like the wrapping paper drawer exploded. So this table picks one loud pattern, the stripe on the plates, and lets solid pink, red, cream, and gingerbread brown do everything else. That restraint is what keeps it fun instead of noisy.
 
 ## What to buy, and how much
 
@@ -34,21 +34,21 @@ Pink Christmas goes wrong when every single piece has a print on it. One candy c
 ### White Faux Fur Table Runner, 11.8 x 47.2 Inches
 
 
-This runner makes the snow lane, because it softens the pink and red and gives the centerpiece a bright place to land. Measure first because this one is made for a small table or the center of a longer table.
+White fur down the middle softens the pink and red and gives the gingerbread house a bright place to sit. Measure first because this one is made for a small table or the center of a longer table.
 
 Amazon: [White Faux Fur Table Runner, 11.8 x 47.2 Inches](https://www.amazon.com/dp/B0D4YFNMK5/?tag=partycart-20)
 
 ### Candy Cane Striped Paper Plates and Forks, 90 Pieces
 
 
-These plates are the pattern layer, and the set includes 60 red and white striped paper plates in 7-inch and 9-inch sizes, plus 30 red forks. Dessert plates and main plates are both covered.
+The set includes 60 red and white striped paper plates in 7-inch and 9-inch sizes, plus 30 red forks, so the stripe shows up at every seat and nowhere else. Dessert plates and main plates are both covered.
 
 Amazon: [Candy Cane Striped Paper Plates and Forks, 90 Pieces](https://www.amazon.com/dp/B0F2FTQ9KB/?tag=partycart-20)
 
 ### Fitz and Floyd Trestle Red Goblets, Set of 4
 
 
-These goblets are the deep red anchor, because each one holds 12 ounces and the pressed pattern keeps all that pink from floating away. Order two sets for eight guests.
+Each goblet holds 12 ounces, and that deep red is what keeps all the pink from floating away into pastel. Order two sets for eight guests.
 
 Amazon: [Fitz and Floyd Trestle Red Goblets, Set of 4](https://www.amazon.com/dp/B07PSPZMRK/?tag=partycart-20)
 
@@ -62,7 +62,7 @@ Amazon: [Hodao Light-Up Gingerbread House, 4.9 Inches](https://www.amazon.com/dp
 ### Frienda Paper Chain and Streamer Kit, 300 Strips
 
 
-This kit is the handmade layer, and it includes 300 paper strips, six crepe streamer rolls, and four gold star garlands. Hang a little behind the table and save the rest for another corner.
+The kit includes 300 paper strips, six crepe streamer rolls, and four gold star garlands, which is far more paper than one table needs. Hang a little behind the table and save the rest for another corner.
 
 Amazon: [Frienda Paper Chain and Streamer Kit, 300 Strips](https://www.amazon.com/dp/B0GS57QM7C/?tag=partycart-20)
 
@@ -76,7 +76,7 @@ Amazon: [PASOLABE Pink Nutcracker Figure, 12 Inches](https://www.amazon.com/dp/B
 ### Sihuida Hot Pink Taper Candles, 10 Inches, Set of 12
 
 
-These tapers are the final pop of color, so use 6 down the table and keep 6 in reserve, with flameless tapers in the holders. Light real tapers only where each flame sits 12 inches from faux fur, paper chains, plates, and napkins.
+Use 6 down the table and keep 6 in reserve, with flameless tapers in the holders so the pink shows up without a flame near the fur. Light real tapers only where each flame sits 12 inches from faux fur, paper chains, plates, and napkins.
 
 Amazon: [Sihuida Hot Pink Taper Candles, 10 Inches, Set of 12](https://www.amazon.com/dp/B0DXL9MRKZ/?tag=partycart-20)
 
@@ -106,7 +106,7 @@ Amazon: [Tongs where the cookies are](https://www.amazon.com/dp/B09CGGQZVB/?tag=
 
 ## Quantities
 
-- Skip the matching mug set if your cabinets already hold enough. Mismatched mugs suit this table just fine. A missing ladle does not.
+- Skip the matching mug set if your shelves already hold enough. Mismatched mugs suit this table just fine. A missing ladle does not.
 - Warm cocoa, spare mugs, water beside the sweet stuff, and boxes by the door are what let you enjoy your own cookie party. Set those out before guests arrive, because refilling mugs from the kitchen is how the host misses the party.
 
 ---
