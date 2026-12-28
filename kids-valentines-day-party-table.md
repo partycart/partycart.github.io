@@ -1,6 +1,6 @@
 # Kids Valentine's Day Party Table for 6
 
-> Kids Valentine's Day party table for 6 ages 4 to 8: coloring runner, paper bag valentine mailboxes, foam heart stickers, heart plates and food-free favors. Quantities and what to skip.
+> Kids Valentine's Day party table for 6 ages 4 to 8: coloring runner, paper bag valentine mailboxes, foam heart stickers, heart plates and food-free favors.
 
 Canonical page: https://partycart.github.io/kids-valentines-day-party-table.html
 By Charli, PartyCart, Atlanta, Georgia.

@@ -1,6 +1,6 @@
 # Kids Valentine Cookie Decorating Table for 6
 
-> Kids Valentine cookie decorating table for 6 ages 4 to 8: pink trays, squeeze bottle icing, heart sprinkles, cookie boxes and a food-free seat. Quantities and what to skip.
+> Kids Valentine cookie decorating table for 6 ages 4 to 8: pink trays, squeeze bottle icing, heart sprinkles, cookie boxes and a food-free seat. Quantities and.
 
 Canonical page: https://partycart.github.io/kids-valentine-cookie-decorating-table.html
 By Charli, PartyCart, Atlanta, Georgia.

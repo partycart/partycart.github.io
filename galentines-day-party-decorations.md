@@ -1,6 +1,6 @@
 # Galentine's Day Party Decorations and Photo Wall
 
-> Galentine's Day party decorations for the whole room: giant pink bow backdrop, heart balloons, pink fringe curtain, felt heart garland, dessert table and photo wall. What to buy first, quantities, hosting list, and what to skip.
+> Galentine's Day party decorations for the whole room: giant pink bow backdrop, heart balloons, pink fringe curtain, felt heart garland, dessert table and photo.
 
 Canonical page: https://partycart.github.io/galentines-day-party-decorations.html
 By Charli, PartyCart, Atlanta, Georgia.

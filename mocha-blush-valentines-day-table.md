@@ -1,6 +1,6 @@
 # Mocha and Blush Valentine's Day Table for 2
 
-> Valentine's Day table decor for a romantic dinner for two at home: blush cheesecloth runner, brown and cream striped napkins, blush plates, gold flatware and low bud vases. Quantities for 2 and 4.
+> Valentine's Day table decor for a romantic dinner for two at home: blush cheesecloth runner, brown and cream striped napkins, blush plates, gold flatware and low.
 
 Canonical page: https://partycart.github.io/mocha-blush-valentines-day-table.html
 By Charli, PartyCart, Atlanta, Georgia.

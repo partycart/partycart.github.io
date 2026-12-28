@@ -1,6 +1,6 @@
 # New Year's Eve Ceiling Decorations and Photo Wall
 
-> New Year's Eve party decorations for 12 to 20 guests: how to hang ceiling star garland and a disco ball, build a 7 to 8 foot photo wall, set the dessert and drink stations, and shop the 8 piece cart with quantities.
+> New Year's Eve party decorations for 12 to 20 guests: how to hang ceiling star garland and a disco ball, build a 7 to 8 foot photo wall, set the dessert and.
 
 Canonical page: https://partycart.github.io/new-years-eve-party-decorations.html
 By Charli, PartyCart, Atlanta, Georgia.

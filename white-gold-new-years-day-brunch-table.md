@@ -1,6 +1,6 @@
 # White and Gold New Year's Day Brunch Table for 8
 
-> New years day brunch table decor in ivory and gold: ivory linen tablecloth, gold charger plates, white cloth napkins, clear champagne coupes, a citrus centerpiece and a coffee station. Quantities for 8 and what to skip.
+> New years day brunch table decor in ivory and gold: ivory linen tablecloth, gold charger plates, white cloth napkins, clear champagne coupes, a citrus.
 
 Canonical page: https://partycart.github.io/white-gold-new-years-day-brunch-table.html
 By Charli, PartyCart, Atlanta, Georgia.

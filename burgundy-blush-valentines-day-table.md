@@ -1,6 +1,6 @@
 # Burgundy and Blush Valentine's Day Table for 4
 
-> Valentine's Day table decor for four: burgundy cheesecloth runner, natural napkins with wine velvet bows, ivory plates, pink goblets and a low gold compote. Quantities for 4 and 6.
+> Valentine's Day table decor for four: burgundy cheesecloth runner, natural napkins with wine velvet bows, ivory plates, pink goblets and a low gold compote.
 
 Canonical page: https://partycart.github.io/burgundy-blush-valentines-day-table.html
 By Charli, PartyCart, Atlanta, Georgia.

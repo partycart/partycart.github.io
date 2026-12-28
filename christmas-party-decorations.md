@@ -1,6 +1,6 @@
 # Christmas Party Decorations and Dessert Station
 
-> Christmas party decorations for the whole room: welcome sign easel, ivory backdrop, red green gold balloon garland, dessert station, mantel garland and warm light. Quantities for 12 to 20 guests, setup order, and what to skip.
+> Christmas party decorations for the whole room: welcome sign easel, ivory backdrop, red green gold balloon garland, dessert station, mantel garland and warm.
 
 Canonical page: https://partycart.github.io/christmas-party-decorations.html
 By Charli, PartyCart, Atlanta, Georgia.

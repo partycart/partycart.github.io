@@ -1,6 +1,6 @@
 # Cherry Red Galentine's Day Table for 6
 
-> Galentine's Day table decor in cherry red and pink: ivory tablecloth, red cloth napkins with satin bows, pink coupe glasses, brass taper holders and low bud vases. Quantities for 6 and what to skip.
+> Galentine's Day table decor in cherry red and pink: ivory tablecloth, red cloth napkins with satin bows, pink coupe glasses, brass taper holders and low bud.
 
 Canonical page: https://partycart.github.io/cherry-red-galentines-day-table.html
 By Charli, PartyCart, Atlanta, Georgia.

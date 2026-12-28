@@ -1,6 +1,6 @@
 # Farmhouse Christmas Table for 8
 
-> Farmhouse Christmas table settings ideas for 8: bare wood table, natural linen runner, wood slice chargers, white stoneware plates, red napkins, cedar garland and brass candle glow. Quantities for 8, setup order, and what to skip.
+> Farmhouse Christmas table settings ideas for 8: bare wood table, natural linen runner, wood slice chargers, white stoneware plates, red napkins, cedar garland.
 
 Canonical page: https://partycart.github.io/farmhouse-christmas-table.html
 By Charli, PartyCart, Atlanta, Georgia.

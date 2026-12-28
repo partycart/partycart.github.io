@@ -1,6 +1,6 @@
 # Woodland Sage Baby Shower Table Setting
 
-> Woodland sage and cream baby shower dessert table with succulents in terracotta pots, eucalyptus garland, gold cake stand and sage balloons. Shopping list and quantities for 8 or 12 guests included.
+> Woodland sage and cream baby shower dessert table with succulents in terracotta pots, eucalyptus garland, gold cake stand and sage balloons. Shopping list and.
 
 Canonical page: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html
 By Charli, PartyCart, Atlanta, Georgia.

@@ -1,6 +1,6 @@
 # Noon Year's Eve Kids Party Table for 6
 
-> Noon Year's Eve party for kids ages 4 to 8: a coloring tablecloth runner, kraft placemats and crayons at every seat, short cups with lids, gold crowns, countdown bags and a noon balloon drop. Quantities for 4, 6, and 8 kids.
+> Noon Year's Eve party for kids ages 4 to 8: a coloring tablecloth runner, kraft placemats and crayons at every seat, short cups with lids, gold crowns, countdown.
 
 Canonical page: https://partycart.github.io/noon-years-eve-kids-party-table.html
 By Charli, PartyCart, Atlanta, Georgia.

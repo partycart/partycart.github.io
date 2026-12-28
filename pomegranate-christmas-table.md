@@ -1,6 +1,6 @@
 # Pomegranate Christmas Table for 8
 
-> Pomegranate tablescape ideas for a Christmas table for 8: burgundy cheesecloth runner, gold beaded chargers, cream speckled plates, magnolia leaf garland, faux pomegranate branches and burgundy spiral tapers. Quantities for 8, setup order, and what to skip.
+> Pomegranate tablescape ideas for a Christmas table for 8: burgundy cheesecloth runner, gold beaded chargers, cream speckled plates, magnolia leaf garland, faux.
 
 Canonical page: https://partycart.github.io/pomegranate-christmas-table.html
 By Charli, PartyCart, Atlanta, Georgia.

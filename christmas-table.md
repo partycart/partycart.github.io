@@ -1,6 +1,6 @@
 # Heirloom Tartan Christmas Table Setting
 
-> Heirloom tartan Christmas table for 8 with a plaid runner, gold chargers, cream plates, a low bottle brush centerpiece, and brass holders. Shopping list and quantities included.
+> Heirloom tartan Christmas table for 8 with a plaid runner, gold chargers, cream plates, a low bottle brush centerpiece, and brass holders. Shopping list and.
 
 Canonical page: https://partycart.github.io/christmas-table.html
 By Charli, PartyCart, Atlanta, Georgia.

@@ -1,6 +1,6 @@
 # Galentine's Day Table: Pink Gingham Brunch
 
-> Galentine's Day table decor for brunch: pink gingham table runner, heart plates, pink coupe glasses, coquette bow napkins and low bud vases. What to buy first, quantities for 6, and what to skip.
+> Galentine's Day table decor for brunch: pink gingham table runner, heart plates, pink coupe glasses, coquette bow napkins and low bud vases. What to buy first.
 
 Canonical page: https://partycart.github.io/galentines-day-table.html
 By Charli, PartyCart, Atlanta, Georgia.

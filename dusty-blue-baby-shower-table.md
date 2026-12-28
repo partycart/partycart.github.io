@@ -1,6 +1,6 @@
 # Dusty Blue Baby Shower Table for 12
 
-> Dusty blue and sage winter baby shower table decor ideas for 12 guests: cheesecloth runner, woven chargers, bud vases, eucalyptus garland, and flameless candles. Core set first, quantities, and what to skip.
+> Dusty blue and sage winter baby shower table decor ideas for 12 guests: cheesecloth runner, woven chargers, bud vases, eucalyptus garland, and flameless candles.
 
 Canonical page: https://partycart.github.io/dusty-blue-baby-shower-table.html
 By Charli, PartyCart, Atlanta, Georgia.

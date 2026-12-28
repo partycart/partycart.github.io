@@ -1,6 +1,6 @@
 # Pearls and Prosecco Bridal Shower Decor
 
-> Winter bridal shower decor ideas in ivory, champagne and gold: chiffon drapery backdrop with a satin bow, pearl balloon garland, welcome sign easel, dessert stands and coupe glasses. Quantities for 12 to 20 guests, setup order, and what to skip.
+> Winter bridal shower decor ideas in ivory, champagne and gold: chiffon drapery backdrop with a satin bow, pearl balloon garland, welcome sign easel, dessert.
 
 Canonical page: https://partycart.github.io/pearls-prosecco-bridal-shower-decor.html
 By Charli, PartyCart, Atlanta, Georgia.

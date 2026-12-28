@@ -1,6 +1,6 @@
 # Pink and Red Striped Valentine's Day Table for 4
 
-> Valentine's Day table decor for four: pink and red striped cloth, ivory tablecloth, scalloped cream plates, natural napkins with red bows and red goblets. Quantities for 4 and 6.
+> Valentine's Day table decor for four: pink and red striped cloth, ivory tablecloth, scalloped cream plates, natural napkins with red bows and red goblets.
 
 Canonical page: https://partycart.github.io/pink-red-striped-valentines-day-table.html
 By Charli, PartyCart, Atlanta, Georgia.

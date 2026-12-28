@@ -1,6 +1,6 @@
 # Whimsical Pink Christmas Table Setting
 
-> Build a whimsical Christmas table with a snowy runner, candy cane plates, red goblets, a light-up gingerbread house, paper chains, a pink nutcracker, and hot pink tapers.
+> Build a whimsical Christmas table with a snowy runner, candy cane plates, red goblets, a light-up gingerbread house, paper chains, a pink nutcracker, and hot.
 
 Canonical page: https://partycart.github.io/whimsical-christmas-table.html
 By Charli, PartyCart, Atlanta, Georgia.
