@@ -238,17 +238,21 @@ body:has(.cart-bar){padding-bottom:92px}
   .cart-bar,a,.event-filter-btn,.pill-link,.shop-link,.subscribe button,.tool button{transition:none}
 }
 
-/* Quick-shop grid: ShopMy-style collection cards at cart top (Dec 28) */
-.quick-shop{margin:20px 0 8px}
-.quick-shop h3{margin:0 0 4px;font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:400;letter-spacing:.01em}
-.quick-shop p{margin:0 0 14px;color:var(--muted);font-size:14px}
-.quick-shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.quick-card{background:#fff;border:1px solid #e7e2d9;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
-.quick-card img{display:block;width:100%;height:110px;object-fit:cover}
-.quick-card-body{padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
-.quick-card-name{font-weight:600;font-size:14px;line-height:1.3}
-.quick-card-qty{color:var(--muted);font-size:12.5px;line-height:1.35;flex:1}
-.quick-card a{display:flex;align-items:center;justify-content:center;min-height:44px;background:#111;color:#fff;font-weight:600;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border-radius:3px;padding:8px 6px;text-align:center;transition:background-color 160ms var(--ease)}
-.quick-card a:hover{background:#333}
-.quick-card a:active{transform:scale(.98)}
-@media(max-width:640px){.quick-shop-grid{grid-template-columns:1fr 1fr;gap:12px}.quick-card img{height:96px}}
+/* Quick-shop grid: clean pass Dec 29, 2026 (Nick: squares better, not clean enough).
+   Site tokens only: paper card, evergreen CTA, gold rule. Whole card is the link.
+   minmax(0,1fr) so long names can never push the page sideways on mobile. */
+.quick-shop{margin:24px 0 8px}
+.quick-shop h3{margin:0 0 16px;font-size:24px;font-weight:500;line-height:1.25}
+.quick-shop h3::after{content:"";display:block;width:40px;height:2px;background:var(--gold);margin-top:10px}
+.quick-shop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.quick-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card);overflow:hidden;display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--ink);transition:border-color 160ms var(--ease),transform 160ms var(--ease),box-shadow 160ms var(--ease)}
+.quick-card:hover{border-color:rgba(156,58,76,.45);transform:translateY(-2px);box-shadow:0 6px 18px rgba(31,27,22,.08)}
+.quick-card:active{transform:scale(.99)}
+.quick-card img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.quick-card-body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.quick-card-name{font-weight:600;font-size:15px;line-height:1.35;color:var(--evergreen-dark);min-height:2.7em}
+.quick-card-qty{color:var(--secondary);font-size:13px;line-height:1.45;flex:1}
+.quick-card-cta{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;background:var(--evergreen);color:#fff;font-weight:600;font-size:14px;text-decoration:none;border-radius:var(--radius-control);padding:8px 6px;text-align:center;transition:background-color 160ms var(--ease)}
+.quick-card:hover .quick-card-cta{background:var(--berry)}
+@media(max-width:640px){.quick-shop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(prefers-reduced-motion:reduce){.quick-card,.quick-card-cta{transition:none}.quick-card:hover{transform:none}}
