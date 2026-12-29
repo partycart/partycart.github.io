@@ -90,7 +90,7 @@ Amazon: [Pink floral cloth napkins](https://www.amazon.com/dp/B0CT5NWD6H/?tag=pa
 - Size / pack: Set of 6, white, battery operated
 - Quantity: Add for the full look. Two on the table, rest for the cart and entry.
 
-The listing describes white flameless tapers in a set of six, and flameless is the right call here because real flames would sit too close to napkins and reaching forks. Two at the table ends is plenty. Check the listing for the battery size before the party.
+The listing describes white flameless tapers in a set of six, and flameless is the right call here because real flames would sit too close to napkins and reaching forks. Two at the table ends is plenty.
 
 Amazon: [White flameless taper candles](https://www.amazon.com/dp/B0DWMNXS7D/?tag=partycart-20)
 

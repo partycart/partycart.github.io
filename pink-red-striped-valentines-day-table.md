@@ -27,7 +27,7 @@ That balance works for a double date on Sunday, February 14. It feels playful wh
 | Pink spiral taper candles | 10 inches, set of 4, pink, unscented | Extra, if you want it. Two lit, the rest are spares. | [Check price on Amazon](https://www.amazon.com/dp/B0CP4WN6G6/?tag=partycart-20) |
 | White marble taper holders | White marble taper holders. Set of 2, white marble. Buy these if you don't have holders. Spiral tapers wobble in a loose fit. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0F8V135N1/?tag=partycart-20) |
 | Ivory heart dessert plates | Ivory heart dessert plates. 8 inches, ceramic, set of 2, so order 2 sets for four. Dessert is where the heart shape shows up, out on the sideboard. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0FL3VJNM5/?tag=partycart-20) |
-| Flameless LED tea lights | Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. Check the listing for the battery size. They may not be included. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20) |
+| Flameless LED tea lights | Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20) |
 
 ## Why each piece is in the cart
 
@@ -117,7 +117,7 @@ Amazon: [Ivory heart dessert plates](https://www.amazon.com/dp/B0FL3VJNM5/?tag=p
 
 ### Flameless LED tea lights
 
-Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. Check the listing for the battery size. They may not be included.
+Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers.
 
 Amazon: [Flameless LED tea lights](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20)
 

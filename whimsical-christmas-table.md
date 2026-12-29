@@ -55,7 +55,7 @@ Amazon: [Fitz and Floyd Trestle Red Goblets, Set of 4](https://www.amazon.com/dp
 ### Hodao Light-Up Gingerbread House, 4.9 Inches
 
 
-This house is the centerpiece, and it is small enough to keep sight lines open and detailed enough to reward a closer look. It runs on two AAA batteries, which are not included.
+This house is the centerpiece, and it is small enough to keep sight lines open and detailed enough to reward a closer look.
 
 Amazon: [Hodao Light-Up Gingerbread House, 4.9 Inches](https://www.amazon.com/dp/B0DJ5BJPJX/?tag=partycart-20)
 

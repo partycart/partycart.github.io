@@ -91,7 +91,7 @@ Amazon: [Antique brass taper candle holders](https://www.amazon.com/dp/B0BP75KWD
 - Size / pack: LED with timer, 2 per pack, buy 2 packs for 3 holders plus a spare
 - Quantity: Three candles, one in each holder, with a spare in the drawer.
 
-Burgundy candles on a burgundy table sound like too much burgundy until you see the ivory plates break it up at every seat. The candle repeats the cloth color up where the light is, so the burgundy continues up to the flame. These are flameless with a timer, which solves the real problem: velvet runner, cloth napkins, and a foil fringe backdrop are all things a real flame should never sit near. Set the timer and forget them, because unscented flameless tapers never fight the food. If you swap in real wax, measure first and keep every flame at least 12 inches from the velvet runner, napkins, and fringe.
+Burgundy candles on a burgundy table sound like too much burgundy until you see the ivory plates break it up at every seat. The candle repeats the cloth color up where the light is, so the burgundy continues up to the flame. These are flameless with a timer, which solves the real problem: velvet runner, cloth napkins, and a foil fringe backdrop are all things a real flame should never sit near. Unscented flameless tapers never fight the food, either. If you swap in real wax, measure first and keep every flame at least 12 inches from the velvet runner, napkins, and fringe.
 
 Amazon: [Burgundy flameless taper candles](https://www.amazon.com/dp/B07FRXT431/?tag=partycart-20)
 
