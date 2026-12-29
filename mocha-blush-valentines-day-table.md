@@ -13,6 +13,16 @@ Dinner for two goes sideways when the two settings sit at opposite ends of a tab
 
 The colors stay quiet on purpose. Blush shows up in the runner, plates, and glasses, while brown shows up in the napkin stripe and keeps the pink from turning sweet. Gold flatware is the only shine, because one metal is plenty at this size.
 
+## A gift for the other seat
+
+Dinner is covered. If you still need a gift, Say Aww prints a street map of where you met, with a heart on the spot and your names and date under it. You see the finished poster before you pay.
+
+See the map poster →
+
+[See the map poster](https://www.awin1.com/cread.php?awinmid=131978&awinaffid=3183234&clickref=partycart-mocha-card&ued=https%3A%2F%2Fsayaww.com%2Fgifts%2Fwhere-it-all-began%3Fstyle%3Dharbor-lights%26layout%3Dheart%26format%3Dframed%26size%3D18x24%26frame%3Dblack)
+
+Disclosure: that link goes to Say Aww through Awin. PartyCart earns a commission if you buy, at no extra cost to you.
+
 ## What to buy, and how much
 
 | Piece | Size / pack | How many for this setup | Amazon |
