@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 Seven pieces, and the order matters less than the restraint. Runner, plates, and goblets put pink and red at every seat, then the gingerbread house sits in the middle, paper chains go on the wall, and the nutcracker and tapers fill the ends.
 
-Pink Christmas goes wrong when every single piece has a print on it. One candy cane stripe is playful, but stripes plus baubles plus gingerbread plus paper chains at full volume just looks like the wrapping paper drawer exploded. So this table picks one loud pattern, the stripe on the plates, and lets solid pink, red, cream, and gingerbread brown do everything else. That restraint is what keeps it fun instead of noisy.
+Pink Christmas goes wrong when every single piece has a print on it. One candy cane stripe is playful, but stripes plus baubles plus gingerbread plus paper chains at full volume just looks like the wrapping paper drawer exploded. So this table picks one loud pattern, the stripe on the plates, and lets solid pink, red, cream, and gingerbread brown do everything else. Holding back keeps it fun, not noisy.
 
 ## What to buy, and how much
 
@@ -48,7 +48,7 @@ Amazon: [Candy Cane Striped Paper Plates and Forks, 90 Pieces](https://www.amazo
 ### Fitz and Floyd Trestle Red Goblets, Set of 4
 
 
-Each goblet holds 12 ounces, and that deep red is what keeps all the pink from floating away into pastel. Order two sets for eight guests.
+Each goblet holds 12 ounces, and the deep red keeps all the pink from going pastel. Order two sets for eight guests.
 
 Amazon: [Fitz and Floyd Trestle Red Goblets, Set of 4](https://www.amazon.com/dp/B07PSPZMRK/?tag=partycart-20)
 

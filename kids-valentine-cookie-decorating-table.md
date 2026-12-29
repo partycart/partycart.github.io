@@ -91,7 +91,7 @@ Amazon: [Red pink and white heart sprinkles](https://www.amazon.com/dp/B0F2437NZ
 - Size / pack: 20 boxes, 7 x 4.3 x 1.5 inches, pink paper with window
 - Quantity: Buy these first. One box per kid for the second cookie.
 
-Every kid decorates 2 cookies, eats one at the table and boxes the other, and the box is what makes the second cookie feel like a gift instead of leftovers. At 7 by 4.3 inches it holds a heart cookie flat with the window showing the sprinkles. Write each name on the lid before decorating starts, because 6 pink boxes look identical at pickup.
+Every kid decorates 2 cookies, eats one at the table and boxes the other, and the box makes the second cookie feel like a gift. At 7 by 4.3 inches it holds a heart cookie flat with the window showing the sprinkles. Write each name on the lid before decorating starts, because 6 pink boxes look identical at pickup.
 
 Amazon: [Pink cookie boxes with window](https://www.amazon.com/dp/B0F3X5YSBH/?tag=partycart-20)
 

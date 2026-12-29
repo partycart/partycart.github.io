@@ -128,7 +128,7 @@ Amazon: [The 15-minute reset](https://www.amazon.com/dp/B079M8FPTW/?tag=partycar
 ## Quantities
 
 - Chairs: 8 plus 1 spare, with 24 inches of table edge per guest. Borrow the spare. Skip the matching serving set if your cabinets already hold pieces that work.
-- Warm food, drinks on the sideboard, and a spoon in every bowl. That is what lets you stay in your chair.
+- Warm food, drinks on the sideboard, and a spoon in every bowl. That keeps you in your chair.
 
 ---
 Full post with photos: https://partycart.github.io/farmhouse-christmas-table.html

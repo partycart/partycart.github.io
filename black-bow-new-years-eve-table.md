@@ -9,7 +9,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Eight bows tied at the last minute will not match, and you will be tying ribbon while guests are taking their coats off. Tie them the day before instead, because the black velvet bows are what people will notice. One bow is cute, but eight at the same height is what makes the table feel planned.
+Eight bows tied at the last minute will not match, and you will be tying ribbon while guests are taking their coats off. Tie them the day before instead, because the black velvet bows are what people will notice. One bow is cute. Eight at the same height looks planned.
 
 Most of the table is warm ivory and cream, with black velvet at every seat and a smaller amount of brass and gold. That much cream keeps the bows sweet instead of costume-like. Keep the base warm cream rather than blue-white, because blue-white makes the black look harsh.
 

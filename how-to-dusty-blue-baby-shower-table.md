@@ -50,8 +50,6 @@ Amazon: [Dusty blue cheesecloth napkins](https://www.amazon.com/dp/B0GCWCH3QS/?t
 - Size / pack: 13 inches, set of 12, BAVIFY
 - Quantity: You need this one: 12 chargers, 1 under every plate.
 
-The woven texture is what keeps blue and cream from looking cold.
-
 Amazon: [Woven rattan charger plates](https://www.amazon.com/dp/B0DQGT4XTW/?tag=partycart-20)
 
 ### Clear glass bud vases
@@ -86,7 +84,7 @@ Amazon: [Ivory flameless pillar candles](https://www.amazon.com/dp/B088F2DNJ3/?t
 - Size / pack: 146 pieces, Vicduotex
 - Quantity: Only with money left over: build 1 arch behind the table or the gift chair.
 
-The balloons take the blue and sage up the wall, which is what makes photos of the table look finished.
+The balloons take the blue and sage up the wall, so photos of the table look finished.
 
 Amazon: [Dusty blue and sage balloon garland kit](https://www.amazon.com/dp/B0DMVW84FG/?tag=partycart-20)
 

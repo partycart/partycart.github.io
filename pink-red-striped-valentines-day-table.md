@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 Pink and red stripes go wrong when they cover the whole table, because a striped cloth, striped napkins, and red everything else starts to look like a diner. So let cream take up most of the table, keep the stripe in one narrow band down the middle, and repeat the red only in small places like the napkin bows and the goblets.
 
-That balance is what makes this work for a double date on Sunday, February 14. It feels playful when people walk in, and it still looks calm once four plates and serving dishes land on it.
+That balance works for a double date on Sunday, February 14. It feels playful when people walk in, and it still looks calm once four plates and serving dishes land on it.
 
 ## What to buy, and how much
 
@@ -45,7 +45,7 @@ Amazon: [Pink and red striped square tablecloth](https://www.amazon.com/dp/B0DPH
 - Size / pack: 60 x 84 inches, cream ivory, polyester blend, 1 cloth
 - Quantity: Get these first. Skip it if your cream cloth fits.
 
-The listing calls the color cream ivory, and that calm base is what keeps the stripe playful instead of loud. On a 60 by 36 inch table this drops 12 inches at each end and 12 inches on each side. If a cream or white cloth in your drawer fits, use it and spend the money on goblets instead.
+The listing calls the color cream ivory, and the calm base keeps the stripe playful, not loud. On a 60 by 36 inch table this drops 12 inches at each end and 12 inches on each side. If a cream or white cloth in your drawer fits, use it and spend the money on goblets instead.
 
 Amazon: [Ivory rectangle tablecloth](https://www.amazon.com/dp/B0DR28HLCR/?tag=partycart-20)
 

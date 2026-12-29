@@ -100,7 +100,7 @@ Amazon: [Rose blush taper candles](https://www.amazon.com/dp/B094YMSSR9/?tag=par
 - Size / pack: 1.5 inches by 60 yards
 - Quantity: Extra, not required. Each bow takes about 24 to 30 inches.
 
-Red is the accent, and bows are where it lives. Red repeated small at every seat is what makes pink look styled instead of sweet. Six bows take 4 to 5 yards, so the 60 yard spool leaves plenty for favor boxes. Use the leftovers to tie favor boxes.
+Red is the accent, and bows are where it lives. A little red at every seat makes pink look styled, not sweet. Six bows take 4 to 5 yards, so the 60 yard spool leaves plenty for favor boxes. Use the leftovers to tie favor boxes.
 
 Amazon: [Red satin ribbon for bow napkins](https://www.amazon.com/dp/B0CS1JSVQC/?tag=partycart-20)
 

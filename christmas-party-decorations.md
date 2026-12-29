@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 Without a plan for the room, guests bunch up by the door, ask you where dessert is, and take their Christmas photos against a blank wall. Give the room three jobs instead, a welcome sign at the entrance, one wall built for photos, and a dessert station people can find on their own, and the party mostly runs itself.
 
-A balloon arch photo wall with greenery woven in looks like Christmas, not a birthday, because the greenery is what makes it feel like Christmas. Red leads here, green backs it up, and gold and ivory keep it from shouting.
+A balloon arch photo wall with greenery woven in looks like Christmas, not a birthday, because the greenery makes it feel like Christmas. Red leads here, green backs it up, and gold and ivory keep it from shouting.
 
 ## What to buy, and how much
 

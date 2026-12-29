@@ -45,7 +45,7 @@ Amazon: [Burgundy red cheesecloth table runner](https://www.amazon.com/dp/B0CL4N
 - Size / pack: 20 x 20 inches, linen and cotton, set of 12, natural
 - Quantity: Buy first. Four on the table, spares in the drawer.
 
-The listing says natural, and that warm off-white is what keeps the burgundy ribbon from looking stark. A 20 inch napkin folds big enough to sit on a dinner plate and still cover a lap. Twelve napkins cover four guests with spares for the night somebody wipes up a spill with the good one.
+The listing says natural, and the warm off-white keeps the burgundy ribbon from looking stark. A 20 inch napkin folds big enough to sit on a dinner plate and still cover a lap. Twelve napkins cover four guests with spares for the night somebody wipes up a spill with the good one.
 
 Amazon: [Natural linen cloth napkins](https://www.amazon.com/dp/B09XBDGFNK/?tag=partycart-20)
 
@@ -72,7 +72,7 @@ Amazon: [Creamy ivory stoneware dinnerware](https://www.amazon.com/dp/B0FTW1F9P4
 - Size / pack: Set of 6, 8 ounces, pink glass, embossed pattern
 - Quantity: Buy first. Four on the table, two spare.
 
-The listing says pink glass with an embossed pattern, and that texture is what makes a plain pour look dressed up. At 8 ounces these are small goblets, so they suit water, a spritz, or a short pour better than a big glass of red. Six in the set covers four guests and a spare for dessert.
+The listing says pink glass with an embossed pattern, and the texture dresses up a plain pour. At 8 ounces these are small goblets, so they suit water, a spritz, or a short pour better than a big glass of red. Six in the set covers four guests and a spare for dessert.
 
 Amazon: [Pink embossed glass goblets](https://www.amazon.com/dp/B0FBRJ7DCR/?tag=partycart-20)
 
@@ -90,7 +90,7 @@ Amazon: [Gold compote bowls](https://www.amazon.com/dp/B0D7WFTY46/?tag=partycart
 - Size / pack: Set of 3, brass gold metal, brushed finish
 - Quantity: Add later. Two on the table, one on the sideboard.
 
-The listing says brass gold with a brushed finish, so expect a warm gold tone rather than polished shine. Two holders is the right count for four people, one toward each end of the table, and the third can sit unlit on the sideboard. Set them on a stable surface and keep each flame at least 12 inches from the runner, ribbon, and flowers.
+The listing says brass gold with a brushed finish, so expect a warm gold tone rather than polished shine. Two holders is the right count for four people, one toward each end of the table, and the third can sit unlit on the sideboard. Set them where they won't tip and keep each flame at least 12 inches from the runner, ribbon, and flowers.
 
 Amazon: [Brass gold taper holders](https://www.amazon.com/dp/B0FNR7VWB7/?tag=partycart-20)
 

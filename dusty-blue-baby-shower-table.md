@@ -41,7 +41,7 @@ Amazon: [Dusty blue cheesecloth table runner](https://www.amazon.com/dp/B0FSRWYC
 - Size / pack: 20 by 20 inches, Showgeous, pack sizes on the listing
 - Quantity: Needed for the look. For 12 guests: pick the pack that covers 12 plus spares, and knot or fold one at every seat.
 
-These napkins repeat the color, because the same dusty blue at every plate is what makes the runner look planned instead of parked.
+These napkins repeat the color, because dusty blue at every plate makes the runner look planned.
 
 Amazon: [Dusty blue cheesecloth napkins](https://www.amazon.com/dp/B0GCWCH3QS/?tag=partycart-20)
 

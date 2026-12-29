@@ -9,9 +9,9 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 ## The setup
 
-Chocolate fondue for six goes wrong in three predictable places: the friends at the far end cannot reach the pot, the cord crosses somebody's lap, and every drip lands on the cloth. Fix those three things first, with the pot in the exact center, the cord dropping off one table end, and a small plate under every fork, and the pretty part gets easy.
+Chocolate fondue for six goes wrong when the far seats can't reach the pot. The cord crosses somebody's lap, and every drip lands on the cloth. Put the pot in the center, drop the cord off one end, and give every fork a small plate. Then the pretty part is easy.
 
-This is a dessert dinner for Galentine's Day on Saturday, February 13, so nobody is rushing off to a reservation. Six friends sit down, the pot stays warm in the middle, and people dip and talk for as long as the chocolate lasts.
+Galentine's Day is Saturday, February 13. Nobody is rushing off to a reservation. Six friends sit down, the pot stays warm in the middle, and people dip and talk until the chocolate runs out.
 
 ## What to buy, and how much
 

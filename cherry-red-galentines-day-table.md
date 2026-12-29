@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 Red and pink together can go wrong in about four seconds, because too much of both turns dinner into a store display. So keep most of the surface cream, let pink show up in the glasses and flowers, and save the strong red for napkins, bows, and candles where you notice it at every seat.
 
-That balance is what keeps it from shouting. Cream cloth and white plates take up the most room, because a calm base lets the color look chosen instead of loud. Brass is the only metal, so the table does not pick up silver and rose gold on the way to the cart.
+That balance keeps it from shouting. Cream cloth and white plates take up the most room, because a calm base lets the color look chosen instead of loud. Brass is the only metal, so the table does not pick up silver and rose gold on the way to the cart.
 
 ## What to buy, and how much
 

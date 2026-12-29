@@ -54,7 +54,7 @@ Amazon: [Light yellow cheesecloth table runner](https://www.amazon.com/dp/B0DWFY
 - Size / pack: 20 x 20 inches, cotton, hemstitch edge, set of 12, pink
 - Quantity: First round. Six on the table, spares in the drawer.
 
-Pink at every seat is what makes this Galentine's instead of just brunch, and a 20 inch napkin folds big enough to hold a ribbon bow and still cover a lap. Twelve napkins cover six friends with spares for the morning somebody wipes up juice with the good one. Check the color and pack count on the listing before you order.
+Pink at every seat makes this Galentine's, not just brunch. A 20 inch napkin folds big enough to hold a ribbon bow and still cover a lap. Twelve napkins cover six friends with spares for the morning somebody wipes up juice with the good one. Check the color and pack count on the listing before you order.
 
 Amazon: [Pink cloth napkins](https://www.amazon.com/dp/B0DTHXT425/?tag=partycart-20)
 

@@ -48,7 +48,7 @@ Amazon: [Gold sequin table runner](https://www.amazon.com/dp/B0DCBD4YW7/?tag=par
 - Size / pack: 13 inches, set of 12, DEAYOU
 - Quantity: Buy first. For 8 guests: use 8, keep 4 as spares.
 
-Beaded gold under a plain white plate is what makes a black cloth look dressed for midnight instead of plain.
+Beaded gold under a plain white plate dresses up a black cloth.
 
 Amazon: [Gold charger plates](https://www.amazon.com/dp/B09JFRTLKL/?tag=partycart-20)
 

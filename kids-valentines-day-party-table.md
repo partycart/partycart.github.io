@@ -11,7 +11,7 @@ Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyC
 
 The fastest way to lose a kids Valentine party is to save the card exchange for last, when one mailbox has 2 cards and another has 9 and somebody is crying about it. So this table for 6 kids ages 4 to 8 starts with the mailbox, because decorating it is the first activity and the exchange has somewhere fair to land.
 
-Kids will be working at this table, not just eating at it, and every seat gets the same setup, because that sameness is what keeps it calm. A placemat marks the spot, a plain bag waits for a name and foam hearts, and the coloring runner down the middle gives hands something to do while coats come off. Nothing tall sits in the center, so kids can see each other and an adult can see every seat from one end.
+Kids will be working at this table, not just eating at it, and every seat gets the same setup, because the same setup at every seat keeps it calm. A placemat marks the spot, a plain bag waits for a name and foam hearts, and the coloring runner down the middle gives hands something to do while coats come off. Nothing tall sits in the center, so kids can see each other and an adult can see every seat from one end.
 
 ## What to buy, and how much
 

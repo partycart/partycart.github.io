@@ -48,7 +48,7 @@ Amazon: [Black sequin backdrop curtain](https://www.amazon.com/dp/B0D83ZSKHF/?ta
 - Size / pack: 2 pack, 3.28 x 7.05 feet each
 - Quantity: Start here. Both panels, overlapped at one side of the wall.
 
-Fringe moves when guests walk past, and that movement is what makes photos look like a party. Keep it at the edge of the wall rather than behind faces, and keep it well away from any flame or heater, because foil fringe is plastic film.
+Fringe moves when guests walk past. Photos look like a party because of it. Keep it at the edge of the wall rather than behind faces, and keep it well away from any flame or heater, because foil fringe is plastic film.
 
 Amazon: [Silver tinsel fringe curtains](https://www.amazon.com/dp/B0DLNX2M6Z/?tag=partycart-20)
 
@@ -102,7 +102,7 @@ Amazon: [Let's Party neon sign](https://www.amazon.com/dp/B0B7KZLYFK/?tag=partyc
 - Size / pack: 10 piece kit, Big Dot of Happiness
 - Quantity: Add for the full room. One kit in a holder at the edge of the photo wall.
 
-Props give hands something to do, which is most of what shy guests need. One kit is enough for 12 to 20 guests because the pieces get passed around, and the holder keeps them off the floor between photos.
+Props give hands something to do. Shy guests need that most. One kit is enough for 12 to 20 guests because the pieces get passed around, and the holder keeps them off the floor between photos.
 
 Amazon: [New Year photo booth props](https://www.amazon.com/dp/B09KCJJDGW/?tag=partycart-20)
 
