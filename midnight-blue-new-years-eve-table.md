@@ -130,7 +130,7 @@ Amazon: [Gold cake stands in 3 heights](https://www.amazon.com/dp/B0C32TPDM8/?ta
 
 ## Quantities
 
-- This cart is sized for 8 guests at a seated dinner. Chargers and flatware come as full sets for 8. Coupes come in sets of 4, so 8 seats mean 2 sets. Napkins and taper candles come with spares built in.
+- Chargers and flatware come as full sets for 8. Coupes come in sets of 4, so 8 seats mean 2 sets. Napkins and taper candles come with spares built in.
 - Start with these 4. Navy tablecloth, antique gold chargers, cream napkins, champagne coupes. That is every seat set.
 - Add these 4 when you want tapers and fringe. Brass holders, ivory tapers, brushed gold flatware, and the fringe backdrop for the drink station. The table still looks navy, cream, and gold without them. Tapers and fringe are the midnight part.
 

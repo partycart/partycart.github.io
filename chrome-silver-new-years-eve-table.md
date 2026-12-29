@@ -130,9 +130,7 @@ Amazon: [Favor tins guests actually take](https://www.amazon.com/dp/B081VH38C4/?
 
 ## Quantities
 
-- This cart is sized for 8 guests at a seated dinner. Chargers and coupes come in sets of 6 and 4, so 8 seats mean 2 sets of each before anything else. Napkins and candles come with spares built in.
-- The first 4: runner, chargers, napkins, coupes. Those set every seat, and dinner already looks done.
-- The other 4, when you want them: silver holders, ivory tapers, star garland, mini disco balls. The meal works without them. They're what turn a silver table into New Year's Eve.
+- Chargers and coupes come in sets of 6 and 4, so 8 seats mean 2 sets of each before anything else. Napkins and candles come with spares built in.
 
 ---
 Full post with photos: https://partycart.github.io/chrome-silver-new-years-eve-table.html

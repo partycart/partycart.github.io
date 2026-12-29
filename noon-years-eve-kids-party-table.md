@@ -37,7 +37,7 @@ The navy cloth and gold crowns still say New Year's Eve, but the white paper run
 - Size / pack: Paper coloring poster/tablecloth, about 46.5 x 33.5 inches, with 24 paint pens in the pack
 - Quantity: Use one runner down the middle of the table.
 
-This is the piece that makes the table a kids table, because the middle of it is something to color instead of something to guard. The listing calls it a coloring poster and tablecloth with fireworks designs, and at about 46.5 inches long it works as a runner on a 72 inch table with cloth showing at both ends. Save the paint pens for older kids or another day, since crayons do not bleed through paper onto the cloth underneath. Check the listing for the current design before you order, because seasonal artwork changes.
+This is the piece that makes the table a kids table, because the middle of it is something to color instead of something to guard. Save the paint pens for older kids or another day, since crayons do not bleed through paper onto the cloth underneath. Check the listing for the current design before you order, because seasonal artwork changes.
 
 Amazon: [New Year coloring tablecloth runner](https://www.amazon.com/dp/B0CJ95SD44/?tag=partycart-20)
 
@@ -91,7 +91,7 @@ Amazon: [Gold and white paper plates](https://www.amazon.com/dp/B0CLPCT7RX/?tag=
 - Size / pack: 3-ply paper guest towels, 200 pack, about 7.9 x 4.33 inches folded
 - Quantity: Put a stack at each end of the table.
 
-The listing calls these gold, but they are white napkins with a gold scroll border, so buy them for the white and gold look rather than solid gold. Guest towel size is bigger than a cocktail napkin, which matters when the drink is grape juice and the hands have crayon on them. A pack of 200 is more than one party needs, and the rest will get used all year.
+Guest towel size is bigger than a cocktail napkin, which matters when the drink is grape juice and the hands have crayon on them. A pack of 200 is more than one party needs, and the rest will get used all year.
 
 Amazon: [White napkins with a gold border](https://www.amazon.com/dp/B085NRKSJF/?tag=partycart-20)
 

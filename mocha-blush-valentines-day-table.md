@@ -36,7 +36,7 @@ The colors stay quiet on purpose. Blush shows up in the runner, plates, and glas
 - Size / pack: 35 x 120 inches, blush pink cheesecloth, 1 runner
 - Quantity: Buy first. Scrunch it narrow down the middle.
 
-The listing calls this blush pink cheesecloth, and cheesecloth is the point, because the crinkled gauze softens a wood table without hiding it. At 35 inches wide it is too wide to lay flat as a runner, so scrunch it lengthwise to about 14 to 18 inches wide. At 120 inches long, it leaves roughly 30 inches extra at each end of a 60 inch table and 24 inches at each end of a 72 inch table. Pool that extra on the table or fold it under, and keep every candle flame at least 12 inches from the fabric.
+At 35 inches wide it is too wide to lay flat as a runner, so scrunch it lengthwise to about 14 to 18 inches wide. At 120 inches long, it leaves roughly 30 inches extra at each end of a 60 inch table and 24 inches at each end of a 72 inch table. Pool that extra on the table or fold it under, and keep every candle flame at least 12 inches from the fabric.
 
 Amazon: [Blush pink cheesecloth runner](https://www.amazon.com/dp/B0CL4MPKR8/?tag=partycart-20)
 
@@ -45,7 +45,7 @@ Amazon: [Blush pink cheesecloth runner](https://www.amazon.com/dp/B0CL4MPKR8/?ta
 - Size / pack: 20 x 20 inches, linen, set of 4, brown and cream stripe
 - Quantity: Buy first. Two napkins go on the table with two spare.
 
-The listing says brown and cream, and that brown stripe is where the mocha side of this table lives. A 20 inch napkin folds big enough to sit on a dinner plate and still cover a lap, which a smaller cocktail napkin never quite does. The set of 4 covers dinner for two with spares, and the same set covers a double date later without another order.
+A 20 inch napkin folds big enough to sit on a dinner plate and still cover a lap, which a smaller cocktail napkin never quite does. The set of 4 covers dinner for two with spares, and the same set covers a double date later without another order.
 
 Amazon: [Brown and cream striped linen napkins](https://www.amazon.com/dp/B0FJRN4YF7/?tag=partycart-20)
 
@@ -54,7 +54,7 @@ Amazon: [Brown and cream striped linen napkins](https://www.amazon.com/dp/B0FJRN
 - Size / pack: 12 pieces, blush pink stoneware, service for 4
 - Quantity: Buy first, unless your cream plates are fine.
 
-The listing calls the color blush and pink, with a scalloped rim, and the set holds 4 dinner plates, 4 salad plates, and 4 bowls. For two people you will use 2 dinner plates and maybe the salad plates for a starter. If your cream or white plates are fine, skip these and let the runner and glasses be the pink. Plates are the biggest box in this cart.
+For two people you will use 2 dinner plates and maybe the salad plates for a starter. If your cream or white plates are fine, skip these and let the runner and glasses be the pink. Plates are the biggest box in this cart.
 
 Amazon: [Blush scallop stoneware dinnerware](https://www.amazon.com/dp/B0DLKFX92R/?tag=partycart-20)
 
@@ -72,7 +72,7 @@ Amazon: [Matte gold flatware set](https://www.amazon.com/dp/B07Q3MSRJ2/?tag=part
 - Size / pack: Set of 4, 17 ounces, blush glass
 - Quantity: Buy first. Two glasses go on the table with two for dessert.
 
-Stemless glasses suit a small table because there is no stem to catch on a sleeve when you reach for the bread. At 17 ounces these are generous, so pour partway and the drink stays cold. The listing says blush, and a pale drink in a blush glass can fade in photos, so a deeper pour shows up better.
+Stemless glasses suit a small table because there is no stem to catch on a sleeve when you reach for the bread. At 17 ounces these are generous, so pour partway and the drink stays cold.
 
 Amazon: [Blush stemless wine glasses](https://www.amazon.com/dp/B0BKBNZT2S/?tag=partycart-20)
 
@@ -81,7 +81,7 @@ Amazon: [Blush stemless wine glasses](https://www.amazon.com/dp/B0BKBNZT2S/?tag=
 - Size / pack: 10 inches, pack of 8, unscented
 - Quantity: Add if you like. Two tapers get lit while the rest stay as spares.
 
-The listing calls these Sahara beige, and the spiral shape gives a plain table some height without a tall centerpiece. There is no scent to compete with dinner, which is how it should be. Put the holders at the outer edges of the table and keep each flame at least 12 inches from the runner, napkins, and flowers.
+There is no scent to compete with dinner, which is how it should be. Put the holders at the outer edges of the table and keep each flame at least 12 inches from the runner, napkins, and flowers.
 
 Amazon: [Sahara beige spiral taper candles](https://www.amazon.com/dp/B0CYGRC8BD/?tag=partycart-20)
 
@@ -90,7 +90,7 @@ Amazon: [Sahara beige spiral taper candles](https://www.amazon.com/dp/B0CYGRC8BD
 - Size / pack: Set of 2, brass color metal
 - Quantity: Add if you like. One holder sits at each end.
 
-The listing says brass color, so expect a gold-toned finish rather than solid brass. Two holders is the right count for two people, one toward each end of the table, and the wide base keeps a 10 inch taper steady. Set them on the bare wood beside the runner, not on the gathered fabric.
+Two holders is the right count for two people, one toward each end of the table, and the wide base keeps a 10 inch taper steady. Set them on the bare wood beside the runner, not on the gathered fabric.
 
 Amazon: [Gold brass-color taper holders](https://www.amazon.com/dp/B0CF4HVQHN/?tag=partycart-20)
 

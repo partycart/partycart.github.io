@@ -36,7 +36,7 @@ That balance works for a double date on Sunday, February 14. It feels playful wh
 - Size / pack: 54 x 54 inches, pink and red stripe, polyester, 1 cloth
 - Quantity: Get these first. Fold it into the center band.
 
-The listing calls this a pink and red stripe square tablecloth, and we are using it folded, not spread flat. Fold it in quarters lengthwise for a band about 13.5 inches wide and 54 inches long. Centered on a 60 inch table it stops 3 inches short at each end, and on a 72 inch table it stops 9 inches short, so cream cloth shows at both ends.
+Fold it in quarters lengthwise for a band about 13.5 inches wide and 54 inches long. Centered on a 60 inch table it stops 3 inches short at each end, and on a 72 inch table it stops 9 inches short, so cream cloth shows at both ends.
 
 Amazon: [Pink and red striped square tablecloth](https://www.amazon.com/dp/B0DPHLGVR5/?tag=partycart-20)
 
@@ -45,7 +45,7 @@ Amazon: [Pink and red striped square tablecloth](https://www.amazon.com/dp/B0DPH
 - Size / pack: 60 x 84 inches, cream ivory, polyester blend, 1 cloth
 - Quantity: Get these first. Skip it if your cream cloth fits.
 
-The listing calls the color cream ivory, and the calm base keeps the stripe playful, not loud. On a 60 by 36 inch table this drops 12 inches at each end and 12 inches on each side. If a cream or white cloth in your drawer fits, use it and spend the money on goblets instead.
+On a 60 by 36 inch table this drops 12 inches at each end and 12 inches on each side. If a cream or white cloth in your drawer fits, use it and spend the money on goblets instead.
 
 Amazon: [Ivory rectangle tablecloth](https://www.amazon.com/dp/B0DR28HLCR/?tag=partycart-20)
 
@@ -63,7 +63,7 @@ Amazon: [Cream white scalloped stoneware dinnerware](https://www.amazon.com/dp/B
 - Size / pack: 20 x 20 inches, cotton linen, set of 12, natural
 - Quantity: Get these first. Four on the table, spares in the drawer.
 
-The listing says natural with hemstitched edges, and that warm off-white is the quiet seat-level color this table needs. At 20 inches square, each napkin sits nicely on a dinner plate and still covers a lap. You get 12, so 4 go on the table and the rest wait for spills.
+At 20 inches square, each napkin sits nicely on a dinner plate and still covers a lap. You get 12, so 4 go on the table and the rest wait for spills.
 
 Amazon: [Natural hemstitch cloth napkins](https://www.amazon.com/dp/B07T5S99JW/?tag=partycart-20)
 
@@ -72,7 +72,7 @@ Amazon: [Natural hemstitch cloth napkins](https://www.amazon.com/dp/B07T5S99JW/?
 - Size / pack: Set of 6, red glass, hand crafted look
 - Quantity: Get these first. Four on the table, two spare.
 
-The listing says red glass goblets in a set of six, and red glass is the repeat that makes the stripe look planned. Six covers four guests, a spare for dessert, and one for the cook. Check the capacity on the listing before you order, since goblet sizes vary more than the photos suggest.
+Six covers four guests, a spare for dessert, and one for the cook. Check the capacity on the listing before you order, since goblet sizes vary more than the photos suggest.
 
 Amazon: [Red glass goblets](https://www.amazon.com/dp/B0B57Z7S7P/?tag=partycart-20)
 
@@ -81,7 +81,7 @@ Amazon: [Red glass goblets](https://www.amazon.com/dp/B0B57Z7S7P/?tag=partycart-
 - Size / pack: 1.5 inches wide, 25 yards, red satin, 1 spool
 - Quantity: Extra, if you want it. Four napkin bows, plenty left over.
 
-The listing gives 1.5 inches wide and 25 yards long, which is wide enough for a bow that holds its shape on a folded napkin. Cut four lengths at 24 inches for the bows, which uses 96 inches of the 900 inches on the spool. The rest can tie the cake stand or favor bags, and every bow will match because they all came off one spool.
+Cut four lengths at 24 inches for the bows, which uses 96 inches of the 900 inches on the spool. The rest can tie the cake stand or favor bags, and every bow will match because they all came off one spool.
 
 Amazon: [Red satin ribbon](https://www.amazon.com/dp/B0CXXD644N/?tag=partycart-20)
 
@@ -90,7 +90,7 @@ Amazon: [Red satin ribbon](https://www.amazon.com/dp/B0CXXD644N/?tag=partycart-2
 - Size / pack: Set of 12, pink glass, vintage style
 - Quantity: Extra, if you want it. Three on the table, rest for sideboard and entry.
 
-The listing says pink glass bud vases in a set of twelve, and small vases are the right scale here because short stems stay under 10 inches total. Use three down the center, one on the sideboard, and one by the door. The spares mean a chipped vase never cancels the centerpiece.
+Use three down the center, one on the sideboard, and one by the door. The spares mean a chipped vase never cancels the centerpiece.
 
 Amazon: [Pink glass bud vases](https://www.amazon.com/dp/B0C9MJ6VN7/?tag=partycart-20)
 
@@ -99,7 +99,7 @@ Amazon: [Pink glass bud vases](https://www.amazon.com/dp/B0C9MJ6VN7/?tag=partyca
 - Size / pack: 10 inches, set of 4, pink, unscented
 - Quantity: Extra, if you want it. Two lit, the rest are spares.
 
-The listing says pink spiral tapers, 10 inches, unscented, and the twist is the playful note that matches the stripe without more pattern. There is no scent on these, so dinner still smells like dinner. Set them in holders that won't tip, beside the striped band and keep each flame at least 12 inches from fabric, ribbon, and flowers.
+There is no scent on these, so dinner still smells like dinner. Set them in holders that won't tip, beside the striped band and keep each flame at least 12 inches from fabric, ribbon, and flowers.
 
 Amazon: [Pink spiral taper candles](https://www.amazon.com/dp/B0CP4WN6G6/?tag=partycart-20)
 

@@ -36,7 +36,7 @@ Most of what you see is ivory and white, because a calm base is the whole point 
 - Size / pack: 60 x 120 inches, linen polyester, sold as 1 cloth
 - Quantity: Use one cloth to cover the table.
 
-The listing calls this ivory, not white, and that warm tone is what you want in morning light because blue-white can look gray next to gold. It is 120 inches long, so it drops 12 inches at each end of a 96 inch table and 18 inches at each end of an 84 inch table. On a 72 inch table the drop is 24 inches at each end, which lands in laps, so pick a shorter cloth for a table that size.
+It is 120 inches long, so it drops 12 inches at each end of a 96 inch table and 18 inches at each end of an 84 inch table. On a 72 inch table the drop is 24 inches at each end, which lands in laps, so pick a shorter cloth for a table that size.
 
 Amazon: [Ivory linen tablecloth](https://www.amazon.com/dp/B0FLX845ZG/?tag=partycart-20)
 

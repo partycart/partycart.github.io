@@ -36,7 +36,7 @@ Four people also need somewhere for the serving dishes to land. A low compote in
 - Size / pack: 120 inches long, burgundy red cheesecloth, 1 runner
 - Quantity: Buy first. Scrunch it narrow down the middle.
 
-The listing calls this burgundy red cheesecloth, and the crinkled gauze is the point, because it softens a cream cloth without hiding it. Scrunch it lengthwise to about 14 to 16 inches wide so the plates sit on the cloth. The 120 inch length leaves 30 inches of extra fabric at each end of a 60 inch table and 24 inches at each end of a 72 inch table, so pool the ends on the table or fold them under. Keep every candle flame at least 12 inches from the fabric.
+Scrunch it lengthwise to about 14 to 16 inches wide so the plates sit on the cloth. The 120 inch length leaves 30 inches of extra fabric at each end of a 60 inch table and 24 inches at each end of a 72 inch table, so pool the ends on the table or fold them under. Keep every candle flame at least 12 inches from the fabric.
 
 Amazon: [Burgundy red cheesecloth table runner](https://www.amazon.com/dp/B0CL4NCP7L/?tag=partycart-20)
 
@@ -45,7 +45,7 @@ Amazon: [Burgundy red cheesecloth table runner](https://www.amazon.com/dp/B0CL4N
 - Size / pack: 20 x 20 inches, linen and cotton, set of 12, natural
 - Quantity: Buy first. Four on the table, spares in the drawer.
 
-The listing says natural, and the warm off-white keeps the burgundy ribbon from looking stark. A 20 inch napkin folds big enough to sit on a dinner plate and still cover a lap. Twelve napkins cover four guests with spares for the night somebody wipes up a spill with the good one.
+A 20 inch napkin folds big enough to sit on a dinner plate and still cover a lap. Twelve napkins cover four guests with spares for the night somebody wipes up a spill with the good one.
 
 Amazon: [Natural linen cloth napkins](https://www.amazon.com/dp/B09XBDGFNK/?tag=partycart-20)
 
@@ -54,7 +54,7 @@ Amazon: [Natural linen cloth napkins](https://www.amazon.com/dp/B09XBDGFNK/?tag=
 - Size / pack: 5/8 inch wide, 10 yards, wine color, 1 spool
 - Quantity: Buy first. Four napkin bows, plenty left over.
 
-The listing calls the color wine, and velvet is the right finish here because it looks deep next to matte linen instead of shiny. Cut four lengths at 24 inches for the napkin bows, which uses 96 inches of the 360 inches on the spool. The rest can tie chair backs or the cake stand, and every bow will match because they all came off one spool.
+Cut four lengths at 24 inches for the napkin bows, which uses 96 inches of the 360 inches on the spool. The rest can tie chair backs or the cake stand, and every bow will match because they all came off one spool.
 
 Amazon: [Wine velvet ribbon](https://www.amazon.com/dp/B07PF71H7N/?tag=partycart-20)
 
@@ -63,7 +63,7 @@ Amazon: [Wine velvet ribbon](https://www.amazon.com/dp/B07PF71H7N/?tag=partycart
 - Size / pack: 16 pieces, creamy ivory stoneware, service for 4
 - Quantity: Buy first. Skip these if your cream plates are fine.
 
-The listing calls the color creamy ivory, with scroll embossing and scalloped edges, and the set holds 4 dinner plates, 4 salad plates, 4 bowls, and 4 mugs. Ivory is the calm base that lets the burgundy runner look rich instead of heavy. If your cream or white plates are fine, skip these. Plates are the biggest box in this cart.
+Ivory is the calm base that lets the burgundy runner look rich instead of heavy. If your cream or white plates are fine, skip these. Plates are the biggest box in this cart.
 
 Amazon: [Creamy ivory stoneware dinnerware](https://www.amazon.com/dp/B0FTW1F9P4/?tag=partycart-20)
 
@@ -72,7 +72,7 @@ Amazon: [Creamy ivory stoneware dinnerware](https://www.amazon.com/dp/B0FTW1F9P4
 - Size / pack: Set of 6, 8 ounces, pink glass, embossed pattern
 - Quantity: Buy first. Four on the table, two spare.
 
-The listing says pink glass with an embossed pattern, and the texture dresses up a plain pour. At 8 ounces these are small goblets, so they suit water, a spritz, or a short pour better than a big glass of red. Six in the set covers four guests and a spare for dessert.
+At 8 ounces these are small goblets, so they suit water, a spritz, or a short pour better than a big glass of red. Six in the set covers four guests and a spare for dessert.
 
 Amazon: [Pink embossed glass goblets](https://www.amazon.com/dp/B0FBRJ7DCR/?tag=partycart-20)
 
@@ -81,7 +81,7 @@ Amazon: [Pink embossed glass goblets](https://www.amazon.com/dp/B0FBRJ7DCR/?tag=
 - Size / pack: Set of 2, gold metal, about 4 inches tall, 7.2 inch mouth
 - Quantity: Add later. One on the table, one on the sideboard.
 
-The listing gives a 7.2 inch mouth and about 4 inches of height, so short roses stay under 10 inches total and nobody has to lean around the centerpiece. The listing also says not to add water, so set a small glass jar or floral foam inside first. The second bowl goes on the sideboard with dessert, which ties the two surfaces together.
+The listing also says not to add water, so set a small glass jar or floral foam inside first. The second bowl goes on the sideboard with dessert, which ties the two surfaces together.
 
 Amazon: [Gold compote bowls](https://www.amazon.com/dp/B0D7WFTY46/?tag=partycart-20)
 
@@ -90,7 +90,7 @@ Amazon: [Gold compote bowls](https://www.amazon.com/dp/B0D7WFTY46/?tag=partycart
 - Size / pack: Set of 3, brass gold metal, brushed finish
 - Quantity: Add later. Two on the table, one on the sideboard.
 
-The listing says brass gold with a brushed finish, so expect a warm gold tone rather than polished shine. Two holders is the right count for four people, one toward each end of the table, and the third can sit unlit on the sideboard. Set them where they won't tip and keep each flame at least 12 inches from the runner, ribbon, and flowers.
+Two holders is the right count for four people, one toward each end of the table, and the third can sit unlit on the sideboard. Set them where they won't tip and keep each flame at least 12 inches from the runner, ribbon, and flowers.
 
 Amazon: [Brass gold taper holders](https://www.amazon.com/dp/B0FNR7VWB7/?tag=partycart-20)
 
@@ -99,7 +99,7 @@ Amazon: [Brass gold taper holders](https://www.amazon.com/dp/B0FNR7VWB7/?tag=par
 - Size / pack: 10 inches, set of 8, unscented
 - Quantity: Add later. Two lit, the rest are spares.
 
-The listing says white and unscented, and white is the right call here because burgundy candles on a burgundy runner disappear. Unscented matters at dinner because the food should be the thing you smell. Trim the wicks before guests arrive and light the tapers when you sit down, not while you are still cooking.
+Unscented matters at dinner because the food should be the thing you smell. Trim the wicks before guests arrive and light the tapers when you sit down, not while you are still cooking.
 
 Amazon: [White taper candles](https://www.amazon.com/dp/B0G2MXYX5G/?tag=partycart-20)
 

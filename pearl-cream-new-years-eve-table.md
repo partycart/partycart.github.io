@@ -130,7 +130,7 @@ Amazon: [Flameless votives for the close spots](https://www.amazon.com/dp/B09Y1G
 
 ## Quantities
 
-- This cart is sized for 6 guests at a 72 inch table. Chargers and coupes come in sets of 6, so a bigger table means a second set of each before anything else.
+- Chargers and coupes come in sets of 6, so a bigger table means a second set of each before anything else.
 - These 4 set the table. Runner, chargers, napkins, coupes. Six seats, covered.
 - Add these 4 for pearls, candlelight, and bows. Pearl strands, brass holders, ivory tapers, satin ribbon. The meal works without them. That is when it starts to feel like midnight.
 

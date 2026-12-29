@@ -36,7 +36,7 @@ That balance keeps it from shouting. Cream cloth and white plates take up the mo
 - Size / pack: 60 x 102 inches, jacquard polyester, sold as 1 cloth
 - Quantity: First four. One cloth covers the table.
 
-The listing calls this ivory, and that warm cream base matters here because bright red next to bright pink gets busy fast. It is 102 inches long, so it drops 15 inches at each end of a 72 inch table and 9 inches at each end of an 84 inch table. On a 60 inch table the drop is 21 inches at each end, which pools in laps, so fold the extra under or pick a shorter cloth.
+It is 102 inches long, so it drops 15 inches at each end of a 72 inch table and 9 inches at each end of an 84 inch table. On a 60 inch table the drop is 21 inches at each end, which pools in laps, so fold the extra under or pick a shorter cloth.
 
 Amazon: [Ivory tablecloth](https://www.amazon.com/dp/B0DQQ66M5L/?tag=partycart-20)
 
@@ -45,7 +45,7 @@ Amazon: [Ivory tablecloth](https://www.amazon.com/dp/B0DQQ66M5L/?tag=partycart-2
 - Size / pack: 18 x 18 inches, cotton, set of 12
 - Quantity: First four. Six napkins go on the table with spares for spills.
 
-The listing says red, not cherry, so expect a clear true red rather than a deep wine shade. That is fine here, because the napkins are where the strong color lives and everything around them stays cream or pink. Cotton matters at dinner, since a sauce drip soaks in instead of sliding onto a dress. The set of 12 covers 6 guests and leaves spares, which somebody will need before dessert.
+That is fine here, because the napkins are where the strong color lives and everything around them stays cream or pink. Cotton matters at dinner, since a sauce drip soaks in instead of sliding onto a dress. The set of 12 covers 6 guests and leaves spares, which somebody will need before dessert.
 
 Amazon: [Red cotton napkins](https://www.amazon.com/dp/B0D8T15KQ2/?tag=partycart-20)
 

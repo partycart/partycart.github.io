@@ -36,7 +36,7 @@ Galentine's Day is Saturday, February 13. Nobody is rushing off to a reservation
 - Size / pack: 60 x 84 inches, cream ivory, polyester, 1 cloth
 - Quantity: Buy first. Skip it if your cream cloth fits.
 
-The listing calls the color cream ivory, and the warm cream makes the brown placemats and pink plates stand out. On a 72 by 36 inch table it drops 6 inches at each end and 12 inches on each side. Chocolate shows on cream, so pick a cloth you can wash without a second thought.
+On a 72 by 36 inch table it drops 6 inches at each end and 12 inches on each side. Chocolate shows on cream, so pick a cloth you can wash without a second thought.
 
 Amazon: [Cream ivory rectangle tablecloth](https://www.amazon.com/dp/B0DR28HLCR/?tag=partycart-20)
 
@@ -63,7 +63,7 @@ Amazon: [Red electric fondue pot set](https://www.amazon.com/dp/B09GL27DJB/?tag=
 - Size / pack: 7 inches, pink and white floral, plastic, 10 pack
 - Quantity: Buy first. Six drip plates, four spares.
 
-The listing calls these pink and white floral dessert plates, and at 7 inches they are the right size to sit on a placemat and catch drips under a fork. They are plastic and disposable, which helps on a sticky night, and the 10 pack covers six friends plus a swap when one gets truly coated.
+They are plastic and disposable, which helps on a sticky night, and the 10 pack covers six friends plus a swap when one gets truly coated.
 
 Amazon: [Pink floral dessert plates](https://www.amazon.com/dp/B0GCLTC3C2/?tag=partycart-20)
 
@@ -99,7 +99,7 @@ Amazon: [White flameless taper candles](https://www.amazon.com/dp/B0DWMNXS7D/?ta
 - Size / pack: Set of 12, pink glass, vintage style
 - Quantity: Add for the full look. Two on the table, rest are spares.
 
-The listing says pink glass bud vases in a set of twelve, and small vases suit this table because the pot owns the center. Use two at the table ends with short raspberry-pink roses, one on the side cart, and keep the rest for the entry or the next party. Trim stems short so flowers stay out of the fork path.
+Use two at the table ends with short raspberry-pink roses, one on the side cart, and keep the rest for the entry or the next party. Trim stems short so flowers stay out of the fork path.
 
 Amazon: [Pink glass bud vases](https://www.amazon.com/dp/B0C9MJ6VN7/?tag=partycart-20)
 

@@ -141,7 +141,7 @@ Amazon: [FSyueyun gold candlestick holders](https://www.amazon.com/dp/B0F7HM6KX5
 
 ## Quantities
 
-- This cart is sized for 8 guests at a seated New Year's Eve dinner that turns into a countdown. Keep the center low. People lean, toast, and reach across this table all night, so nothing tall belongs between faces.
+- Keep the center low. People lean, toast, and reach across this table all night, so nothing tall belongs between faces.
 - Buy these 4 first. They put black and gold at every seat, over a black cloth with your own white plates:
 - Gold sequin runner: 1 runner, 12 by 108 inches, straight down the middle.
 - Gold chargers, 13 inches: use 8 from the set of 12, spares included.

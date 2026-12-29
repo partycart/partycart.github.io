@@ -130,9 +130,8 @@ Amazon: [Black favor boxes tied with leftover ribbon](https://www.amazon.com/dp/
 
 ## Quantities
 
-- This cart is sized for 8 guests at a seated dinner. Chargers and coupes come in sets of 6 and 4, so 8 seats mean 2 sets of each. Napkins come with spares built in, and one ribbon spool covers every napkin bow with room to spare.
+- Chargers and coupes come in sets of 6 and 4, so 8 seats mean 2 sets of each. Napkins come with spares built in, and one ribbon spool covers every napkin bow with room to spare.
 - Start with these 4. Velvet ribbon, cream runner, gold chargers, cream napkins. With those at every seat, the table already looks like itself.
-- The other 4, when you want candles and the big bow too. Gold rim coupes, brass holders, black tapers, and the big backdrop bow. The table still looks ivory, gold, and black without them. Candlelight and the backdrop are what turn it into New Year's Eve.
 
 ---
 Full post with photos: https://partycart.github.io/black-bow-new-years-eve-table.html

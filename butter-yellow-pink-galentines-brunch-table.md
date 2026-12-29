@@ -36,7 +36,7 @@ Brunch helps too. Daylight makes pale yellow look creamy instead of washed out, 
 - Size / pack: 108 x 60 inches, natural cream, linen and polyester blend, 1 cloth
 - Quantity: First round. Skip it if your cream cloth fits.
 
-The listing calls the color natural cream, and cream is the whole trick here, because bright white makes butter yellow and pink look like a baby shower. On a 72 by 36 inch table this cloth drops 18 inches at each end and 12 inches at each side. Measure your table before you order, since the drop math changes with every size.
+On a 72 by 36 inch table this cloth drops 18 inches at each end and 12 inches at each side. Measure your table before you order, since the drop math changes with every size.
 
 Amazon: [Natural cream hemstitch tablecloth](https://www.amazon.com/dp/B0GTXC26BJ/?tag=partycart-20)
 
@@ -45,7 +45,7 @@ Amazon: [Natural cream hemstitch tablecloth](https://www.amazon.com/dp/B0GTXC26B
 - Size / pack: 35 x 120 inches, light yellow, pack of 6
 - Quantity: First round. One on the table, one on the drink bar.
 
-The listing says light yellow cheesecloth, and the crinkled gauze softens the cream cloth without hiding it. Scrunch the 35 inch width down to about 14 inches wide so plates sit on the cloth. The pack holds 6 runners, so use one on the table, one on the drink bar, and keep the rest for the next brunch.
+Scrunch the 35 inch width down to about 14 inches wide so plates sit on the cloth. The pack holds 6 runners, so use one on the table, one on the drink bar, and keep the rest for the next brunch.
 
 Amazon: [Light yellow cheesecloth table runner](https://www.amazon.com/dp/B0DWFYPYH5/?tag=partycart-20)
 
@@ -63,7 +63,7 @@ Amazon: [Pink cloth napkins](https://www.amazon.com/dp/B0DTHXT425/?tag=partycart
 - Size / pack: 11 inches, cream, melamine, set of 6
 - Quantity: First round. Skip these if your cream plates are fine.
 
-The listing says cream with a beaded edge, and that little rim is enough detail that the plates do not need a pattern. These are melamine, so they are light to carry and fine for brunch, but do not put them in the oven. Six plates means nobody eats off a mismatched spare.
+These are melamine, so they are light to carry and fine for brunch, but do not put them in the oven. Six plates means nobody eats off a mismatched spare.
 
 Amazon: [Cream beaded dinner plates](https://www.amazon.com/dp/B0FR28MZ6P/?tag=partycart-20)
 
@@ -81,7 +81,7 @@ Amazon: [Pink coupe glasses](https://www.amazon.com/dp/B0DJ8NCVFZ/?tag=partycart
 - Size / pack: 4 inches tall, clear glass, set of 12
 - Quantity: If budget allows. Three or four on the table, spares for the door.
 
-The listing gives 4 inches of height, so short tulips and carnations stay low enough to talk over. Clear glass keeps the pastel colors from turning sugary, because the stems show through. Twelve vases is more than one table needs, so put one by the door and keep the rest for stems that break.
+Clear glass keeps the pastel colors from turning sugary, because the stems show through. Twelve vases is more than one table needs, so put one by the door and keep the rest for stems that break.
 
 Amazon: [Clear cylinder vases](https://www.amazon.com/dp/B0D2W2ZLRH/?tag=partycart-20)
 
@@ -90,7 +90,7 @@ Amazon: [Clear cylinder vases](https://www.amazon.com/dp/B0D2W2ZLRH/?tag=partyca
 - Size / pack: 10 inches, white porcelain, ruffle trim, 1 stand
 - Quantity: If budget allows. Pastries up, table space saved.
 
-The listing says white porcelain with a ruffle trim, and the ruffle echoes the beaded plates without matching them exactly. A 10 inch stand holds croissants for six stacked loosely, with strawberries tucked around the edge. Set the stand where everyone can reach it.
+A 10 inch stand holds croissants for six stacked loosely, with strawberries tucked around the edge. Set the stand where everyone can reach it.
 
 Amazon: [White ruffle cake stand](https://www.amazon.com/dp/B0CXX3JQMT/?tag=partycart-20)
 
@@ -99,7 +99,7 @@ Amazon: [White ruffle cake stand](https://www.amazon.com/dp/B0CXX3JQMT/?tag=part
 - Size / pack: 10 inches, yellow, set of 4
 - Quantity: If budget allows. Two on the table, unlit for brunch.
 
-The listing says yellow tapers, and at brunch they are color, not light, so leave them unlit in your holders. No flame near the ribbon tails, either. If you move this table to evening, keep every flame at least 12 inches from fabric, ribbon, paper, and flowers.
+No flame near the ribbon tails, either. If you move this table to evening, keep every flame at least 12 inches from fabric, ribbon, paper, and flowers.
 
 Amazon: [Yellow taper candles](https://www.amazon.com/dp/B0DQSLN85F/?tag=partycart-20)
 

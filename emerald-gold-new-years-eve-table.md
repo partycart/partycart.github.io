@@ -37,7 +37,7 @@ Most of what you see here is emerald, with ivory plates and napkins breaking it 
 - Size / pack: 60 x 102 inches, matte polyester, sold as an 8 pack
 - Quantity: One cloth on the table, one on the drink station, the rest are spares.
 
-Buy the cloth first, because every other color has to work against it. The listing calls this shade hunter green, not emerald, so check the shade name and size before you order and hold it under your evening lights when it arrives. It sells 8 cloths at once, which covers the table, the drink station, and a spare if something spills.
+Buy the cloth first, because every other color has to work against it. It sells 8 cloths at once, which covers the table, the drink station, and a spare if something spills.
 
 Amazon: [Hunter green tablecloth](https://www.amazon.com/dp/B0D8KKY78B/?tag=partycart-20)
 

@@ -46,7 +46,7 @@ Amazon: [Burgundy tablecloth](https://www.amazon.com/dp/B0F9WF6MH9/?tag=partycar
 - Size / pack: 20 x 120 inches, 10 feet, velvet
 - Quantity: One runner down the center. Check the drop against your table length first.
 
-The listing calls this runner burgundy, so expect a deeper version of the cloth color, not a separate plum. Velvet pile catches light differently than the matte cloth under it, so the center of the table glows instead of sitting flat. It is 20 inches wide, which leaves only 8 inches of table on each side of a 36 inch wide table and 10 inches on each side of a 40 inch table, so 12.7 inch chargers will sit partly on the velvet. On a 48 inch wide table each side gets 14 inches and the chargers sit flat on the cloth. Use the flameless tapers below, because a real flame would need to stay 12 inches from the velvet.
+Velvet pile catches light differently than the matte cloth under it, so the center of the table glows instead of sitting flat. It is 20 inches wide, which leaves only 8 inches of table on each side of a 36 inch wide table and 10 inches on each side of a 40 inch table, so 12.7 inch chargers will sit partly on the velvet. On a 48 inch wide table each side gets 14 inches and the chargers sit flat on the cloth. Use the flameless tapers below, because a real flame would need to stay 12 inches from the velvet.
 
 Amazon: [Burgundy velvet table runner](https://www.amazon.com/dp/B0B6BVCL4D/?tag=partycart-20)
 
