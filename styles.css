@@ -237,3 +237,18 @@ body:has(.cart-bar){padding-bottom:92px}
   html{scroll-behavior:auto}
   .cart-bar,a,.event-filter-btn,.pill-link,.shop-link,.subscribe button,.tool button{transition:none}
 }
+
+/* Quick-shop grid: ShopMy-style collection cards at cart top (Dec 28) */
+.quick-shop{margin:20px 0 8px}
+.quick-shop h3{margin:0 0 4px;font-size:17px}
+.quick-shop p{margin:0 0 14px;color:var(--muted);font-size:14px}
+.quick-shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.quick-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-panel);overflow:hidden;display:flex;flex-direction:column}
+.quick-card img{display:block;width:100%;height:110px;object-fit:cover}
+.quick-card-body{padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.quick-card-name{font-weight:600;font-size:14px;line-height:1.3}
+.quick-card-qty{color:var(--muted);font-size:12.5px;line-height:1.35;flex:1}
+.quick-card a{display:flex;align-items:center;justify-content:center;min-height:44px;background:var(--evergreen-dark);color:#fff;font-weight:600;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border-radius:var(--radius-control);padding:8px 6px;text-align:center;transition:background-color 160ms var(--ease)}
+.quick-card a:hover{background:var(--berry)}
+.quick-card a:active{transform:scale(.98)}
+@media(max-width:640px){.quick-shop-grid{grid-template-columns:1fr 1fr;gap:12px}.quick-card img{height:96px}}

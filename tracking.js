@@ -10,7 +10,7 @@
     var a=e.target.closest('a[href]'); if(!a) return;
     var url=a.href;
     if(/amazon\.|amzn\./.test(url)){
-      send('affiliate_click',{article_slug:slug(),product_label:(a.textContent||'').trim().slice(0,100),merchant:'amazon',placement:placement(a),link_url:url});
+      send('affiliate_click',{article_slug:slug(),product_label:((a.dataset&&a.dataset.product)||a.textContent||'').trim().slice(0,100),merchant:'amazon',placement:placement(a),link_url:url});
     } else if(a.hostname && a.hostname!==location.hostname){
       send('outbound_click',{article_slug:slug(),placement:placement(a),link_url:url});
     }
