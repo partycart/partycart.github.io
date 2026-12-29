@@ -63,7 +63,7 @@ Amazon: [Wine velvet ribbon](https://www.amazon.com/dp/B07PF71H7N/?tag=partycart
 - Size / pack: 16 pieces, creamy ivory stoneware, service for 4
 - Quantity: Buy first. Skip these if your cream plates are fine.
 
-The listing calls the color creamy ivory, with scroll embossing and scalloped edges, and the set holds 4 dinner plates, 4 salad plates, 4 bowls, and 4 mugs. Ivory is the calm base that lets the burgundy runner look rich instead of heavy. If you already own cream or white plates you like, skip this piece, because plates are the biggest box in this cart.
+The listing calls the color creamy ivory, with scroll embossing and scalloped edges, and the set holds 4 dinner plates, 4 salad plates, 4 bowls, and 4 mugs. Ivory is the calm base that lets the burgundy runner look rich instead of heavy. If your cream or white plates are fine, skip these. Plates are the biggest box in this cart.
 
 Amazon: [Creamy ivory stoneware dinnerware](https://www.amazon.com/dp/B0FTW1F9P4/?tag=partycart-20)
 

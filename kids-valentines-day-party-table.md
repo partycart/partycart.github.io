@@ -64,7 +64,7 @@ Amazon: [Foam heart stickers](https://www.amazon.com/dp/B08NK1Y74Q/?tag=partycar
 - Size / pack: 24 count, assorted colors, 1 box
 - Quantity: For the party itself. One box splits into 3 cups.
 
-One box of 24 split three ways gives each pair of kids 8 crayons, which is enough colors to share without a negotiation. Put them in short cups you already own, because a crayon cup that tips just makes a noise and a small pile to pick up. Skip markers for ages 4 to 6 unless you enjoy finding them on sleeves.
+One box of 24 split three ways gives each pair of kids 8 crayons, which is enough colors to share without a negotiation. Put them in short cups from your cabinet, because a crayon cup that tips just makes a noise and a small pile to pick up. Skip markers for ages 4 to 6 unless you enjoy finding them on sleeves.
 
 Amazon: [Crayola crayons](https://www.amazon.com/dp/B09F5GGJL2/?tag=partycart-20)
 

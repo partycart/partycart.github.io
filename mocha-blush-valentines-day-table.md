@@ -54,7 +54,7 @@ Amazon: [Brown and cream striped linen napkins](https://www.amazon.com/dp/B0FJRN
 - Size / pack: 12 pieces, blush pink stoneware, service for 4
 - Quantity: Buy first, unless your cream plates are fine.
 
-The listing calls the color blush and pink, with a scalloped rim, and the set holds 4 dinner plates, 4 salad plates, and 4 bowls. For two people you will use 2 dinner plates and maybe the salad plates for a starter. If you already own cream or white plates you like, skip these and let the runner and glasses be the pink, because plates are the biggest box in this cart.
+The listing calls the color blush and pink, with a scalloped rim, and the set holds 4 dinner plates, 4 salad plates, and 4 bowls. For two people you will use 2 dinner plates and maybe the salad plates for a starter. If your cream or white plates are fine, skip these and let the runner and glasses be the pink. Plates are the biggest box in this cart.
 
 Amazon: [Blush scallop stoneware dinnerware](https://www.amazon.com/dp/B0DLKFX92R/?tag=partycart-20)
 

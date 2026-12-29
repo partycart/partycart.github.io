@@ -25,9 +25,9 @@ That balance is what makes this work for a double date on Sunday, February 14. I
 | Red satin ribbon | 1.5 inches wide, 25 yards, red satin, 1 spool | Extra, if you want it. Four napkin bows, plenty left over. | [Check price on Amazon](https://www.amazon.com/dp/B0CXXD644N/?tag=partycart-20) |
 | Pink glass bud vases | Set of 12, pink glass, vintage style | Extra, if you want it. Three on the table, rest for sideboard and entry. | [Check price on Amazon](https://www.amazon.com/dp/B0C9MJ6VN7/?tag=partycart-20) |
 | Pink spiral taper candles | 10 inches, set of 4, pink, unscented | Extra, if you want it. Two lit, the rest are spares. | [Check price on Amazon](https://www.amazon.com/dp/B0CP4WN6G6/?tag=partycart-20) |
-| White marble taper holders | White marble taper holders. Set of 2, white marble. Buy these if you do not already own stable holders, because spiral tapers need a firm base beside the striped band. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0F8V135N1/?tag=partycart-20) |
+| White marble taper holders | White marble taper holders. Set of 2, white marble. Buy these if you don't have holders. Spiral tapers wobble in a loose fit. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0F8V135N1/?tag=partycart-20) |
 | Ivory heart dessert plates | Ivory heart dessert plates. 8 inches, ceramic, set of 2, so order 2 sets for four. Dessert is where the heart shape shows up, out on the sideboard. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0FL3VJNM5/?tag=partycart-20) |
-| Flameless LED tea lights | Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. Check the battery type on the listing and use batteries you own if they are not included. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20) |
+| Flameless LED tea lights | Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. Check the listing for the battery size. They may not be included. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20) |
 
 ## Why each piece is in the cart
 
@@ -45,7 +45,7 @@ Amazon: [Pink and red striped square tablecloth](https://www.amazon.com/dp/B0DPH
 - Size / pack: 60 x 84 inches, cream ivory, polyester blend, 1 cloth
 - Quantity: Get these first. Skip it if your cream cloth fits.
 
-The listing calls the color cream ivory, and that calm base is what keeps the stripe playful instead of loud. On a 60 by 36 inch table this drops 12 inches at each end and 12 inches on each side. If you already own a cream or white cloth that fits, use yours and put the money toward goblets.
+The listing calls the color cream ivory, and that calm base is what keeps the stripe playful instead of loud. On a 60 by 36 inch table this drops 12 inches at each end and 12 inches on each side. If a cream or white cloth in your drawer fits, use it and spend the money on goblets instead.
 
 Amazon: [Ivory rectangle tablecloth](https://www.amazon.com/dp/B0DR28HLCR/?tag=partycart-20)
 
@@ -99,13 +99,13 @@ Amazon: [Pink glass bud vases](https://www.amazon.com/dp/B0C9MJ6VN7/?tag=partyca
 - Size / pack: 10 inches, set of 4, pink, unscented
 - Quantity: Extra, if you want it. Two lit, the rest are spares.
 
-The listing says pink spiral tapers, 10 inches, unscented, and the twist is the playful note that matches the stripe without more pattern. There is no scent on these, so dinner still smells like dinner. Set them in stable holders beside the striped band and keep each flame at least 12 inches from fabric, ribbon, and flowers.
+The listing says pink spiral tapers, 10 inches, unscented, and the twist is the playful note that matches the stripe without more pattern. There is no scent on these, so dinner still smells like dinner. Set them in holders that won't tip, beside the striped band and keep each flame at least 12 inches from fabric, ribbon, and flowers.
 
 Amazon: [Pink spiral taper candles](https://www.amazon.com/dp/B0CP4WN6G6/?tag=partycart-20)
 
 ### White marble taper holders
 
-White marble taper holders. Set of 2, white marble. Buy these if you do not already own stable holders, because spiral tapers need a firm base beside the striped band.
+White marble taper holders. Set of 2, white marble. Buy these if you don't have holders. Spiral tapers wobble in a loose fit.
 
 Amazon: [White marble taper holders](https://www.amazon.com/dp/B0F8V135N1/?tag=partycart-20)
 
@@ -117,7 +117,7 @@ Amazon: [Ivory heart dessert plates](https://www.amazon.com/dp/B0FL3VJNM5/?tag=p
 
 ### Flameless LED tea lights
 
-Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. Check the battery type on the listing and use batteries you own if they are not included.
+Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. Check the listing for the battery size. They may not be included.
 
 Amazon: [Flameless LED tea lights](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20)
 

@@ -36,7 +36,7 @@ This is a dessert dinner for Galentine's Day on Saturday, February 13, so nobody
 - Size / pack: 60 x 84 inches, cream ivory, polyester, 1 cloth
 - Quantity: Buy first. Skip it if your cream cloth fits.
 
-The listing calls the color cream ivory, and that warm base is what lets brown placemats and raspberry drinks do the talking. On a 72 by 36 inch table it drops 6 inches at each end and 12 inches on each side. Chocolate shows on cream, so pick a cloth you can wash without a second thought.
+The listing calls the color cream ivory, and the warm cream makes the brown placemats and pink plates stand out. On a 72 by 36 inch table it drops 6 inches at each end and 12 inches on each side. Chocolate shows on cream, so pick a cloth you can wash without a second thought.
 
 Amazon: [Cream ivory rectangle tablecloth](https://www.amazon.com/dp/B0DR28HLCR/?tag=partycart-20)
 
@@ -45,7 +45,7 @@ Amazon: [Cream ivory rectangle tablecloth](https://www.amazon.com/dp/B0DR28HLCR/
 - Size / pack: 17 x 13 inches, brown, cotton rope braided, set of 6
 - Quantity: Buy first. One per friend, no spares in the set.
 
-The listing describes oval woven placemats in brown, and that cocoa color is what keeps pink plates and napkins from tipping the table into a baby shower. At 13 inches deep, two facing placemats leave a 10 inch strip down the middle of a 36 inch wide table for the pot. Shake crumbs off outside and spot clean drips before they set.
+The listing describes oval woven placemats in brown, and the cocoa keeps the pink from looking like a baby shower. At 13 inches deep, two facing placemats leave a 10 inch strip down the middle of a 36 inch wide table for the pot. Shake crumbs off outside and spot clean drips before they set.
 
 Amazon: [Brown oval woven placemats](https://www.amazon.com/dp/B0FVSQGYG5/?tag=partycart-20)
 
@@ -54,7 +54,7 @@ Amazon: [Brown oval woven placemats](https://www.amazon.com/dp/B0FVSQGYG5/?tag=p
 - Size / pack: 2.1 quart, red, stainless steel set, 6 forks included
 - Quantity: Buy first. This is the center of the table.
 
-The listing describes a red electric fondue set with 6 forks, which is exactly one fork per friend and no spare, so keep wooden skewers you own nearby as backup. Read the manual for melting and cord guidance before the party, and set the pot on a board or trivet you own. The 2.1 quart size is the pot capacity, so follow your recipe for how much chocolate to melt.
+The listing describes a red electric fondue set with 6 forks, which is exactly one fork per friend and no spare, so keep a few wooden skewers nearby as backup. Read the manual for melting and cord guidance before the party, and set the pot on a board or trivet. The 2.1 quart size is the pot capacity, so follow your recipe for how much chocolate to melt.
 
 Amazon: [Red electric fondue pot set](https://www.amazon.com/dp/B09GL27DJB/?tag=partycart-20)
 
@@ -63,7 +63,7 @@ Amazon: [Red electric fondue pot set](https://www.amazon.com/dp/B09GL27DJB/?tag=
 - Size / pack: 7 inches, pink and white floral, plastic, 10 pack
 - Quantity: Buy first. Six drip plates, four spares.
 
-The listing calls these pink and white floral dessert plates, and at 7 inches they are the right size to sit on a placemat and catch drips under a fork. They are plastic and disposable, which is honest help on a sticky night, and the 10 pack covers six friends plus a swap when one gets truly coated.
+The listing calls these pink and white floral dessert plates, and at 7 inches they are the right size to sit on a placemat and catch drips under a fork. They are plastic and disposable, which helps on a sticky night, and the 10 pack covers six friends plus a swap when one gets truly coated.
 
 Amazon: [Pink floral dessert plates](https://www.amazon.com/dp/B0GCLTC3C2/?tag=partycart-20)
 
@@ -72,7 +72,7 @@ Amazon: [Pink floral dessert plates](https://www.amazon.com/dp/B0GCLTC3C2/?tag=p
 - Size / pack: Set of 6, pink glass, 14 ounces
 - Quantity: Buy first. Exactly six, so handle with care.
 
-The listing describes pink coupe glasses in a set of six, and pink glass with a raspberry drink is the color repeat that ties the plates to the roses. At 14 ounces these are generous coupes, so pour them partway and refill from the side cart instead of filling to the rim next to a warm pot.
+The listing describes pink coupe glasses in a set of six, and pink glass picks up the plates and the roses. At 14 ounces these are generous coupes, so pour them partway and refill from the side cart instead of filling to the rim next to a warm pot.
 
 Amazon: [Pink coupe glasses](https://www.amazon.com/dp/B0DJ8NCVFZ/?tag=partycart-20)
 
@@ -90,7 +90,7 @@ Amazon: [Pink floral cloth napkins](https://www.amazon.com/dp/B0CT5NWD6H/?tag=pa
 - Size / pack: Set of 6, white, battery operated
 - Quantity: Add for the full look. Two on the table, rest for the cart and entry.
 
-The listing describes white flameless tapers in a set of six, and flameless is the right call here because real flames would sit too close to napkins and reaching forks. Put two in stable holders you already own at the table ends, check the battery size on the listing, and use batteries you own or buy the size it names.
+The listing describes white flameless tapers in a set of six, and flameless is the right call here because real flames would sit too close to napkins and reaching forks. Two at the table ends is plenty. Check the listing for the battery size before the party.
 
 Amazon: [White flameless taper candles](https://www.amazon.com/dp/B0DWMNXS7D/?tag=partycart-20)
 

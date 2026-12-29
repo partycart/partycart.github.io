@@ -25,7 +25,7 @@ Brunch helps too. Daylight makes pale yellow look creamy instead of washed out, 
 | Clear cylinder vases | 4 inches tall, clear glass, set of 12 | If budget allows. Three or four on the table, spares for the door. | [Check price on Amazon](https://www.amazon.com/dp/B0D2W2ZLRH/?tag=partycart-20) |
 | White ruffle cake stand | 10 inches, white porcelain, ruffle trim, 1 stand | If budget allows. Pastries up, table space saved. | [Check price on Amazon](https://www.amazon.com/dp/B0CXX3JQMT/?tag=partycart-20) |
 | Yellow taper candles | 10 inches, yellow, set of 4 | If budget allows. Two on the table, unlit for brunch. | [Check price on Amazon](https://www.amazon.com/dp/B0DQSLN85F/?tag=partycart-20) |
-| Baby pink satin ribbon | Baby pink satin ribbon. 1-1/2 inches wide, 50 yards, polyester. Six 18 inch napkin bows use 3 yards, so one spool also covers the carafe bow and the door. Use scissors you own. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0FSD51NG7/?tag=partycart-20) |
+| Baby pink satin ribbon | Baby pink satin ribbon. 1-1/2 inches wide, 50 yards, polyester. Six 18 inch napkin bows use 3 yards, so one spool also covers the carafe bow and the door. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0FSD51NG7/?tag=partycart-20) |
 | Stainless ice bucket with tong | Stainless ice bucket with tong. 2 liter, double walled, with lid. Buy or make the ice to fill it, because the bucket does not come with any. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0F2T1YG7C/?tag=partycart-20) |
 | Glass juice carafes with cork lids | Glass juice carafes with cork lids. Set of 2. One for orange juice, one for pink grapefruit, so the drink bar has color before anyone pours. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0C6L49XFM/?tag=partycart-20) |
 
@@ -90,7 +90,7 @@ Amazon: [Clear cylinder vases](https://www.amazon.com/dp/B0D2W2ZLRH/?tag=partyca
 - Size / pack: 10 inches, white porcelain, ruffle trim, 1 stand
 - Quantity: If budget allows. Pastries up, table space saved.
 
-The listing says white porcelain with a ruffle trim, and the ruffle echoes the beaded plates without matching them exactly. A 10 inch stand holds croissants for six stacked loosely, with strawberries tucked around the edge. Use serving tongs you own, and set the stand where everyone can reach it.
+The listing says white porcelain with a ruffle trim, and the ruffle echoes the beaded plates without matching them exactly. A 10 inch stand holds croissants for six stacked loosely, with strawberries tucked around the edge. Set the stand where everyone can reach it.
 
 Amazon: [White ruffle cake stand](https://www.amazon.com/dp/B0CXX3JQMT/?tag=partycart-20)
 
@@ -99,13 +99,13 @@ Amazon: [White ruffle cake stand](https://www.amazon.com/dp/B0CXX3JQMT/?tag=part
 - Size / pack: 10 inches, yellow, set of 4
 - Quantity: If budget allows. Two on the table, unlit for brunch.
 
-The listing says yellow tapers, and at brunch they are color, not light, so leave them unlit in holders you own. That also means no lighter to buy and no flame near ribbon tails. If you move this table to evening, keep every flame at least 12 inches from fabric, ribbon, paper, and flowers.
+The listing says yellow tapers, and at brunch they are color, not light, so leave them unlit in your holders. No flame near the ribbon tails, either. If you move this table to evening, keep every flame at least 12 inches from fabric, ribbon, paper, and flowers.
 
 Amazon: [Yellow taper candles](https://www.amazon.com/dp/B0DQSLN85F/?tag=partycart-20)
 
 ### Baby pink satin ribbon
 
-Baby pink satin ribbon. 1-1/2 inches wide, 50 yards, polyester. Six 18 inch napkin bows use 3 yards, so one spool also covers the carafe bow and the door. Use scissors you own.
+Baby pink satin ribbon. 1-1/2 inches wide, 50 yards, polyester. Six 18 inch napkin bows use 3 yards, so one spool also covers the carafe bow and the door.
 
 Amazon: [Baby pink satin ribbon](https://www.amazon.com/dp/B0FSD51NG7/?tag=partycart-20)
 

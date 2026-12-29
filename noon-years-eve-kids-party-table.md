@@ -118,7 +118,7 @@ Amazon: [Gold paper crowns](https://www.amazon.com/dp/B07K8HXC8S/?tag=partycart-
 - Size / pack: 12 inches, 50 pack: 15 navy, 15 pearl white, 10 gold confetti, 10 gold metallic
 - Quantity: Use about 24 to 36 balloons for the drop and keep the rest as spares.
 
-This pack is balloons only, with no drop bag or net, so the drop itself is a sheet or net you already own. Adults blow up the balloons before kids arrive and keep uninflated spares put away, because the safety rules below matter most with this piece. Use about 24 to 36 balloons for a home drop, since 50 balloons over a living room floor is a cleanup that outlasts the party.
+This pack is balloons only, with no drop bag or net, so the drop itself is a sheet or net from home. Adults blow up the balloons before kids arrive and keep uninflated spares put away, because the safety rules below matter most with this piece. Use about 24 to 36 balloons for a home drop, since 50 balloons over a living room floor is a cleanup that outlasts the party.
 
 Amazon: [Navy, white and gold balloons for the drop](https://www.amazon.com/dp/B07Q2B447Y/?tag=partycart-20)
 
