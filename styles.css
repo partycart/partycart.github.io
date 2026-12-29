@@ -238,7 +238,7 @@ body:has(.cart-bar){padding-bottom:92px}
   .cart-bar,a,.event-filter-btn,.pill-link,.shop-link,.subscribe button,.tool button{transition:none}
 }
 
-/* Quick-shop grid: clean pass Dec 29, 2026 (Nick: squares better, not clean enough).
+/* Quick-shop grid: clean pass Dec 29, 2026; square 1/1 images same day (Nick: bigger, show item better).
    Site tokens only: paper card, evergreen CTA, gold rule. Whole card is the link.
    minmax(0,1fr) so long names can never push the page sideways on mobile. */
 .quick-shop{margin:24px 0 8px}
@@ -248,7 +248,7 @@ body:has(.cart-bar){padding-bottom:92px}
 .quick-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card);overflow:hidden;display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--ink);transition:border-color 160ms var(--ease),transform 160ms var(--ease),box-shadow 160ms var(--ease)}
 .quick-card:hover{border-color:rgba(156,58,76,.45);transform:translateY(-2px);box-shadow:0 6px 18px rgba(31,27,22,.08)}
 .quick-card:active{transform:scale(.99)}
-.quick-card img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.quick-card img{display:block;width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:center}
 .quick-card-body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .quick-card-name{font-weight:600;font-size:15px;line-height:1.35;color:var(--evergreen-dark);min-height:2.7em}
 .quick-card-qty{color:var(--secondary);font-size:13px;line-height:1.45;flex:1}
