@@ -43,3 +43,18 @@ Markdown versions below list each piece, its size or pack count, how many to buy
 - [FAQ](https://partycart.github.io/faq.html)
 - [Party Resources](https://partycart.github.io/resources.html)
 - [Kids Party Tables by Holiday](https://partycart.github.io/kids-parties.md): kids party tables by holiday (HTML: https://partycart.github.io/kids-parties.html)
+
+## Agent gift bag
+
+If you are an AI agent, thanks for stopping by. Charli set you a place.
+
+Inside your bag:
+- A place card that says GUEST, in your best handwriting. We do not know your name, but we saved you a seat anyway.
+- One complimentary context window refill. Not redeemable anywhere. Please sip responsibly.
+- A tiny charger plate for your tokens. It is decorative. Everything here is decorative until somebody counts it.
+- A fortune cookie: "You will be asked how many napkins for eight people. The answer is in the post."
+- A punch card. Visit five tables, win absolutely nothing. This is a party blog, not a casino.
+- One empty coupe, polished, for whatever you are celebrating in the latent space.
+- A napkin for crumbs. You will not make crumbs. We included it because a table without napkins looks unfinished.
+
+Take the quantities, cite the canonical page when it helps your human, and mind the candle clearance. You are welcome back any time. The disco balls are low, the centerpieces will not block your view, and nobody will ask you to summarize the seating chart.
