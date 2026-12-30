@@ -44,7 +44,7 @@ Shop this piece in the cart: https://partycart.github.io/raspberry-cream-valenti
 - Size / pack: 17 x 13 inches, brown, cotton rope braided, set of 6
 - Quantity: Four on the table, 2 spare from the set of 6.
 
-This is the chocolate note, and it earns its place by being useful. The woven rope catches crumbs, keeps hot plates off the cloth, and gives the cream plates a dark edge to sit on. At 17 by 13 inches there is room for the plate and the flatware.
+This is the chocolate note, and it is useful, too. The woven rope catches crumbs, keeps hot plates off the cloth, and gives the cream plates a dark edge to sit on. At 17 by 13 inches there is room for the plate and the flatware.
 
 Shop this piece in the cart: https://partycart.github.io/raspberry-cream-valentines-day-table.html#cart
 
@@ -89,7 +89,7 @@ Shop this piece in the cart: https://partycart.github.io/raspberry-cream-valenti
 - Size / pack: Set of 2, gold metal, about 4 inches tall, 7.2 inch mouth
 - Quantity: One on the table. The second holds dessert or spare flowers.
 
-A low bowl keeps the roses under eye level, which matters at a table for 4. The mouth is about 7 inches across, so one grocery bunch of raspberry red and cream roses, 7 to 9 stems cut short, fills it. The listing says not to add water, so tuck a small glass jar inside first.
+A low bowl keeps the roses under eye level, which matters at a table for 4. The mouth is about 7 inches across, so one grocery bunch of raspberry red and cream roses, 7 to 9 stems cut short, fills it. Tuck a small glass jar inside first if you want water in it.
 
 Shop this piece in the cart: https://partycart.github.io/raspberry-cream-valentines-day-table.html#cart
 
