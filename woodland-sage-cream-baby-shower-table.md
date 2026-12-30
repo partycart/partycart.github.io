@@ -5,7 +5,7 @@
 Canonical page: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html
 By Charli, PartyCart, Atlanta, Georgia.
 
-Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
+Disclosure: product links live on the canonical HTML page above. As an Amazon Associate, PartyCart earns from qualifying purchases made through links on that page, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
 
 ## The setup
 
@@ -15,15 +15,15 @@ Sage works in any season and does not push the shower toward pink or blue. Keep 
 
 ## What to buy, and how much
 
-| Piece | Size / pack | How many for this setup | Amazon |
+| Piece | Size / pack | How many for this setup | Shop |
 | --- | --- | --- | --- |
-| Sage scalloped tablecloth | Sage scalloped tablecloth. This cloth brings the sage, so everything on top of it can stay cream and wood. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0D97MY9D8/?tag=partycart-20) |
-| Sage cheesecloth table runner, 2-pack | Sage cheesecloth table runner, 2-pack. Rumple it down the middle and never iron it flat, because the soft folds are what make the table feel woodland instead of formal. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0DZNLG9W2/?tag=partycart-20) |
-| Eucalyptus garland | Eucalyptus garland. Weave it through the runner and around the cake stand, and keep it low so guests can talk over it. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0B93V2F1R/?tag=partycart-20) |
-| Sage green cloth napkins, set of 12 | Sage green cloth napkins, set of 12. Use these on the guest table beside the dessert table, because cloth looks hosted and paper looks like a picnic. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0G2CFB2L2/?tag=partycart-20) |
-| Bud vases | Bud vases. Put 1 stem in each vase, such as eucalyptus, fern, or baby's breath, and group them in odd numbers at staggered heights. | See note | [Check price on Amazon](https://www.amazon.com/dp/B09WN3924T/?tag=partycart-20) |
-| Flameless candles | Flameless candles. These give you a warm glow with no flame near balloons, greenery, or little hands. | See note | [Check price on Amazon](https://www.amazon.com/dp/B088F2DNJ3/?tag=partycart-20) |
-| Sage and cream balloon garland kit | Sage and cream balloon garland kit. Hang this kit as the backdrop behind the table and not over the food, and use matte balloons only with no shiny chrome. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0DMVW84FG/?tag=partycart-20) |
+| Sage scalloped tablecloth | Sage scalloped tablecloth. This cloth brings the sage, so everything on top of it can stay cream and wood. | See note | [Cart on PartyCart](https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart) |
+| Sage cheesecloth table runner, 2-pack | Sage cheesecloth table runner, 2-pack. Rumple it down the middle and never iron it flat, because the soft folds are what make the table feel woodland instead of formal. | See note | [Cart on PartyCart](https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart) |
+| Eucalyptus garland | Eucalyptus garland. Weave it through the runner and around the cake stand, and keep it low so guests can talk over it. | See note | [Cart on PartyCart](https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart) |
+| Sage green cloth napkins, set of 12 | Sage green cloth napkins, set of 12. Use these on the guest table beside the dessert table, because cloth looks hosted and paper looks like a picnic. | See note | [Cart on PartyCart](https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart) |
+| Bud vases | Bud vases. Put 1 stem in each vase, such as eucalyptus, fern, or baby's breath, and group them in odd numbers at staggered heights. | See note | [Cart on PartyCart](https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart) |
+| Flameless candles | Flameless candles. These give you a warm glow with no flame near balloons, greenery, or little hands. | See note | [Cart on PartyCart](https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart) |
+| Sage and cream balloon garland kit | Sage and cream balloon garland kit. Hang this kit as the backdrop behind the table and not over the food, and use matte balloons only with no shiny chrome. | See note | [Cart on PartyCart](https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart) |
 
 ## Why each piece is in the cart
 
@@ -31,43 +31,43 @@ Sage works in any season and does not push the shower toward pink or blue. Keep 
 
 Sage scalloped tablecloth. This cloth brings the sage, so everything on top of it can stay cream and wood.
 
-Amazon: [Sage scalloped tablecloth](https://www.amazon.com/dp/B0D97MY9D8/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart
 
 ### Sage cheesecloth table runner, 2-pack
 
 Sage cheesecloth table runner, 2-pack. Rumple it down the middle and never iron it flat, because the soft folds are what make the table feel woodland instead of formal.
 
-Amazon: [Sage cheesecloth table runner, 2-pack](https://www.amazon.com/dp/B0DZNLG9W2/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart
 
 ### Eucalyptus garland
 
 Eucalyptus garland. Weave it through the runner and around the cake stand, and keep it low so guests can talk over it.
 
-Amazon: [Eucalyptus garland](https://www.amazon.com/dp/B0B93V2F1R/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart
 
 ### Sage green cloth napkins, set of 12
 
 Sage green cloth napkins, set of 12. Use these on the guest table beside the dessert table, because cloth looks hosted and paper looks like a picnic.
 
-Amazon: [Sage green cloth napkins, set of 12](https://www.amazon.com/dp/B0G2CFB2L2/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart
 
 ### Bud vases
 
 Bud vases. Put 1 stem in each vase, such as eucalyptus, fern, or baby's breath, and group them in odd numbers at staggered heights.
 
-Amazon: [Bud vases](https://www.amazon.com/dp/B09WN3924T/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart
 
 ### Flameless candles
 
 Flameless candles. These give you a warm glow with no flame near balloons, greenery, or little hands.
 
-Amazon: [Flameless candles](https://www.amazon.com/dp/B088F2DNJ3/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart
 
 ### Sage and cream balloon garland kit
 
 Sage and cream balloon garland kit. Hang this kit as the backdrop behind the table and not over the food, and use matte balloons only with no shiny chrome.
 
-Amazon: [Sage and cream balloon garland kit](https://www.amazon.com/dp/B0DMVW84FG/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html#cart
 
 ## Quantities
 

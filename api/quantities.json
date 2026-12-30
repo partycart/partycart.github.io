@@ -1,0 +1,123 @@
+{
+ "guest_rounding": "Odd guest counts round up to the next tier for coverage: 9 guests use the 10-guest quantities, 3 use 4, 5 use 6, 7 use 8, 11 use 12. Exact seat items still make sense at the true count; pack buying and spares get coverage from the tier above.",
+ "source": "PartyCart Valentine's quantity page rows for 2/4/6/8, formula-extended to 10/12",
+ "guest_counts": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12
+ ],
+ "rules": {
+  "chargers": {
+   "formula": "guests",
+   "note": "1 per seat; first thing to skip on a tight budget",
+   "by_guests": {
+    "2": 2,
+    "4": 4,
+    "6": 6,
+    "8": 8,
+    "10": 10,
+    "12": 12
+   }
+  },
+  "dinner_plates": {
+   "formula": "guests",
+   "note": "1 per seat",
+   "by_guests": {
+    "2": 2,
+    "4": 4,
+    "6": 6,
+    "8": 8,
+    "10": 10,
+    "12": 12
+   }
+  },
+  "cloth_napkins": {
+   "formula": "guests + 2",
+   "note": "1 per guest plus 2 spares",
+   "by_guests": {
+    "2": 4,
+    "4": 6,
+    "6": 8,
+    "8": 10,
+    "10": 12,
+    "12": 14
+   }
+  },
+  "glasses": {
+   "formula": "guests + 2",
+   "note": "1 per guest plus 2 spares for a chip",
+   "by_guests": {
+    "2": 4,
+    "4": 6,
+    "6": 8,
+    "8": 10,
+    "10": 12,
+    "12": 14
+   }
+  },
+  "taper_candles": {
+   "formula": "guests",
+   "note": "spaced down the middle; flames 12 inches from anything that can burn",
+   "by_guests": {
+    "2": 2,
+    "4": 4,
+    "6": 6,
+    "8": 8,
+    "10": 10,
+    "12": 12
+   }
+  },
+  "runner": {
+   "formula": "1",
+   "note": "1 per table",
+   "by_guests": {
+    "2": 1,
+    "4": 1,
+    "6": 1,
+    "8": 1,
+    "10": 1,
+    "12": 1
+   }
+  },
+  "centerpiece": {
+   "formula": "1 if guests <= 6 else 2",
+   "note": "low, so guests can see over it",
+   "by_guests": {
+    "2": 1,
+    "4": 1,
+    "6": 1,
+    "8": 2,
+    "10": 2,
+    "12": 2
+   }
+  },
+  "place_cards": {
+   "formula": "guests",
+   "note": "1 per seat, if using them",
+   "by_guests": {
+    "2": 2,
+    "4": 4,
+    "6": 6,
+    "8": 8,
+    "10": 10,
+    "12": 12
+   }
+  },
+  "favors": {
+   "formula": "guests + 1",
+   "note": "1 spare, if doing favors",
+   "by_guests": {
+    "2": 3,
+    "4": 5,
+    "6": 7,
+    "8": 9,
+    "10": 11,
+    "12": 13
+   }
+  }
+ },
+ "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you."
+}

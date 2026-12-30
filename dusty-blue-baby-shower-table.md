@@ -5,7 +5,7 @@
 Canonical page: https://partycart.github.io/dusty-blue-baby-shower-table.html
 By Charli, PartyCart, Atlanta, Georgia.
 
-Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
+Disclosure: product links live on the canonical HTML page above. As an Amazon Associate, PartyCart earns from qualifying purchases made through links on that page, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
 
 ## The setup
 
@@ -15,15 +15,15 @@ Baby blue turns a shower into a nursery in about one napkin. Dusty blue does not
 
 ## What to buy, and how much
 
-| Piece | Size / pack | How many for this setup | Amazon |
+| Piece | Size / pack | How many for this setup | Shop |
 | --- | --- | --- | --- |
-| Dusty blue cheesecloth table runner | 35 by 120 inches, Veblandy | Needed for the look. For 12 guests: use 1 runner, gathered loose down the middle. | [Check price on Amazon](https://www.amazon.com/dp/B0FSRWYC3D/?tag=partycart-20) |
-| Dusty blue cheesecloth napkins | 20 by 20 inches, Showgeous, pack sizes on the listing | Needed for the look. For 12 guests: pick the pack that covers 12 plus spares, and knot or fold one at every seat. | [Check price on Amazon](https://www.amazon.com/dp/B0GCWCH3QS/?tag=partycart-20) |
-| Woven rattan charger plates | 13 inches, set of 12, BAVIFY | Needed for the look. For 12 guests: use all 12, one under every white plate. | [Check price on Amazon](https://www.amazon.com/dp/B0DQGT4XTW/?tag=partycart-20) |
-| Clear glass bud vases | Set of 12, Peohud | Needed for the look. For 12 guests: use 6 to 8 down the center, keep the rest for the gift table. | [Check price on Amazon](https://www.amazon.com/dp/B09WN3924T/?tag=partycart-20) |
-| Faux eucalyptus garland | 6.56 feet, Ouddy Decor | Pretty, but optional. For 12 guests: lay 1 garland low along the runner, vases tucked in. | [Check price on Amazon](https://www.amazon.com/dp/B0B93V2F1R/?tag=partycart-20) |
-| Ivory flameless pillar candles | 3 by 4 inches, set of 12 with remote, flamecan | Pretty, but optional. For 12 guests: use 4 to 6 in hurricane glass from home, timer set before guests arrive. | [Check price on Amazon](https://www.amazon.com/dp/B088F2DNJ3/?tag=partycart-20) |
-| Dusty blue and sage balloon garland kit | 146 pieces, Vicduotex | Pretty, but optional. For 12 guests: build 1 arch behind the table or the gift chair, not both. | [Check price on Amazon](https://www.amazon.com/dp/B0DMVW84FG/?tag=partycart-20) |
+| Dusty blue cheesecloth table runner | 35 by 120 inches, Veblandy | Needed for the look. For 12 guests: use 1 runner, gathered loose down the middle. | [Cart on PartyCart](https://partycart.github.io/dusty-blue-baby-shower-table.html#cart) |
+| Dusty blue cheesecloth napkins | 20 by 20 inches, Showgeous, pack sizes on the listing | Needed for the look. For 12 guests: pick the pack that covers 12 plus spares, and knot or fold one at every seat. | [Cart on PartyCart](https://partycart.github.io/dusty-blue-baby-shower-table.html#cart) |
+| Woven rattan charger plates | 13 inches, set of 12, BAVIFY | Needed for the look. For 12 guests: use all 12, one under every white plate. | [Cart on PartyCart](https://partycart.github.io/dusty-blue-baby-shower-table.html#cart) |
+| Clear glass bud vases | Set of 12, Peohud | Needed for the look. For 12 guests: use 6 to 8 down the center, keep the rest for the gift table. | [Cart on PartyCart](https://partycart.github.io/dusty-blue-baby-shower-table.html#cart) |
+| Faux eucalyptus garland | 6.56 feet, Ouddy Decor | Pretty, but optional. For 12 guests: lay 1 garland low along the runner, vases tucked in. | [Cart on PartyCart](https://partycart.github.io/dusty-blue-baby-shower-table.html#cart) |
+| Ivory flameless pillar candles | 3 by 4 inches, set of 12 with remote, flamecan | Pretty, but optional. For 12 guests: use 4 to 6 in hurricane glass from home, timer set before guests arrive. | [Cart on PartyCart](https://partycart.github.io/dusty-blue-baby-shower-table.html#cart) |
+| Dusty blue and sage balloon garland kit | 146 pieces, Vicduotex | Pretty, but optional. For 12 guests: build 1 arch behind the table or the gift chair, not both. | [Cart on PartyCart](https://partycart.github.io/dusty-blue-baby-shower-table.html#cart) |
 
 ## Why each piece is in the cart
 
@@ -34,7 +34,7 @@ Baby blue turns a shower into a nursery in about one napkin. Dusty blue does not
 
 Gauzy blue bunched down the middle of a cream cloth sets the color before a single plate lands.
 
-Amazon: [Dusty blue cheesecloth table runner](https://www.amazon.com/dp/B0FSRWYC3D/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/dusty-blue-baby-shower-table.html#cart
 
 ### Dusty blue cheesecloth napkins
 
@@ -43,7 +43,7 @@ Amazon: [Dusty blue cheesecloth table runner](https://www.amazon.com/dp/B0FSRWYC
 
 These napkins repeat the color, because dusty blue at every plate makes the runner look planned.
 
-Amazon: [Dusty blue cheesecloth napkins](https://www.amazon.com/dp/B0GCWCH3QS/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/dusty-blue-baby-shower-table.html#cart
 
 ### Woven rattan charger plates
 
@@ -52,7 +52,7 @@ Amazon: [Dusty blue cheesecloth napkins](https://www.amazon.com/dp/B0GCWCH3QS/?t
 
 Woven texture keeps dusty blue and cream from looking cold, and it hides a multitude of sins on a plain plate.
 
-Amazon: [Woven rattan charger plates](https://www.amazon.com/dp/B0DQGT4XTW/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/dusty-blue-baby-shower-table.html#cart
 
 ### Clear glass bud vases
 
@@ -61,7 +61,7 @@ Amazon: [Woven rattan charger plates](https://www.amazon.com/dp/B0DQGT4XTW/?tag=
 
 These vases save the flower budget, because one white rose and a sprig of greenery per vase looks like a florist did it.
 
-Amazon: [Clear glass bud vases](https://www.amazon.com/dp/B09WN3924T/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/dusty-blue-baby-shower-table.html#cart
 
 ### Faux eucalyptus garland
 
@@ -70,7 +70,7 @@ Amazon: [Clear glass bud vases](https://www.amazon.com/dp/B09WN3924T/?tag=partyc
 
 This garland brings the sage in at table height, and it stays put when platters start landing.
 
-Amazon: [Faux eucalyptus garland](https://www.amazon.com/dp/B0B93V2F1R/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/dusty-blue-baby-shower-table.html#cart
 
 ### Ivory flameless pillar candles
 
@@ -79,7 +79,7 @@ Amazon: [Faux eucalyptus garland](https://www.amazon.com/dp/B0B93V2F1R/?tag=part
 
 These candles give you the glow without the worry, because real wax and a remote mean no flame near gauze, garland, or a guest of honor reaching for cake.
 
-Amazon: [Ivory flameless pillar candles](https://www.amazon.com/dp/B088F2DNJ3/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/dusty-blue-baby-shower-table.html#cart
 
 ### Dusty blue and sage balloon garland kit
 
@@ -88,7 +88,7 @@ Amazon: [Ivory flameless pillar candles](https://www.amazon.com/dp/B088F2DNJ3/?t
 
 This kit makes the backdrop, because dusty blue, sage, and cream balloons take the color up the wall so photos look finished.
 
-Amazon: [Dusty blue and sage balloon garland kit](https://www.amazon.com/dp/B0DMVW84FG/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/dusty-blue-baby-shower-table.html#cart
 
 ---
 Full post with photos: https://partycart.github.io/dusty-blue-baby-shower-table.html

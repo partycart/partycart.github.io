@@ -5,7 +5,7 @@
 Canonical page: https://partycart.github.io/white-gold-new-years-day-brunch-table.html
 By Charli, PartyCart, Atlanta, Georgia.
 
-Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
+Disclosure: product links live on the canonical HTML page above. As an Amazon Associate, PartyCart earns from qualifying purchases made through links on that page, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
 
 ## The setup
 
@@ -15,19 +15,19 @@ Most of what you see is ivory and white, because a calm base is the whole point 
 
 ## What to buy, and how much
 
-| Piece | Size / pack | How many for this setup | Amazon |
+| Piece | Size / pack | How many for this setup | Shop |
 | --- | --- | --- | --- |
-| Ivory linen tablecloth | 60 x 120 inches, linen polyester, sold as 1 cloth | Use one cloth to cover the table. | [Check price on Amazon](https://www.amazon.com/dp/B0FLX845ZG/?tag=partycart-20) |
-| Gold charger plates | 13 inches, bubble edge, set of 12 | Put eight chargers at the seats and keep the spares in the cabinet. | [Check price on Amazon](https://www.amazon.com/dp/B0DXV2KHVH/?tag=partycart-20) |
-| White cloth napkins | 18 x 18 inches, cotton hemstitch, set of 12 | Put eight napkins on the table and keep spares for coffee spills. | [Check price on Amazon](https://www.amazon.com/dp/B0CTTNX4J1/?tag=partycart-20) |
-| Clear champagne coupes | 8 ounces, set of 4. Buy 2 sets for 8 seats | Put one coupe at each seat. | [Check price on Amazon](https://www.amazon.com/dp/B0FL85R3MP/?tag=partycart-20) |
-| Brass gold taper holders | Set of 3 graduated holders, candles not included | Stagger three holders down the center. | [Check price on Amazon](https://www.amazon.com/dp/B07W554ZNB/?tag=partycart-20) |
-| Ivory flameless taper candles | Pack of 6, remote and timer | Put three tapers in the holders and keep spares for the sideboard. | [Check price on Amazon](https://www.amazon.com/dp/B07YHPRWSF/?tag=partycart-20) |
-| White tiered serving stand | 3 tiers, porcelain with gold trim, about 14.25 inches tall | Keep the pastries on the sideboard instead of the table. | [Check price on Amazon](https://www.amazon.com/dp/B0F1THCF1L/?tag=partycart-20) |
-| White and gold coffee carafe | 68 ounces, thermal, white with gold accents | Keep one carafe at the coffee station. | [Check price on Amazon](https://www.amazon.com/dp/B09R9VC4T2/?tag=partycart-20) |
-| White cocktail napkins with a gold foil edge | White cocktail napkins with a gold foil edge. 5 x 5 inches folded, 100 count, white with gold trim rather than solid gold. They live at the coffee station for drips. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0CH8JM9NP/?tag=partycart-20) |
-| Glass juice carafes with lids, set of 4 | Glass juice carafes with lids, set of 4. One liter each, so orange juice and water can sit on the sideboard instead of in cartons. | See note | [Check price on Amazon](https://www.amazon.com/dp/B099RL5XXP/?tag=partycart-20) |
-| A gold sequin runner, only if you skip the chargers | A gold sequin runner, only if you skip the chargers. 12 x 72 inches, sold as a 2 pack, so the two can run end to end on a long table. With gold chargers already on the table, leave this in the drawer. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0F545GC9X/?tag=partycart-20) |
+| Ivory linen tablecloth | 60 x 120 inches, linen polyester, sold as 1 cloth | Use one cloth to cover the table. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| Gold charger plates | 13 inches, bubble edge, set of 12 | Put eight chargers at the seats and keep the spares in the cabinet. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| White cloth napkins | 18 x 18 inches, cotton hemstitch, set of 12 | Put eight napkins on the table and keep spares for coffee spills. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| Clear champagne coupes | 8 ounces, set of 4. Buy 2 sets for 8 seats | Put one coupe at each seat. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| Brass gold taper holders | Set of 3 graduated holders, candles not included | Stagger three holders down the center. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| Ivory flameless taper candles | Pack of 6, remote and timer | Put three tapers in the holders and keep spares for the sideboard. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| White tiered serving stand | 3 tiers, porcelain with gold trim, about 14.25 inches tall | Keep the pastries on the sideboard instead of the table. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| White and gold coffee carafe | 68 ounces, thermal, white with gold accents | Keep one carafe at the coffee station. | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| White cocktail napkins with a gold foil edge | White cocktail napkins with a gold foil edge. 5 x 5 inches folded, 100 count, white with gold trim rather than solid gold. They live at the coffee station for drips. | See note | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| Glass juice carafes with lids, set of 4 | Glass juice carafes with lids, set of 4. One liter each, so orange juice and water can sit on the sideboard instead of in cartons. | See note | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
+| A gold sequin runner, only if you skip the chargers | A gold sequin runner, only if you skip the chargers. 12 x 72 inches, sold as a 2 pack, so the two can run end to end on a long table. With gold chargers already on the table, leave this in the drawer. | See note | [Cart on PartyCart](https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart) |
 
 ## Why each piece is in the cart
 
@@ -38,7 +38,7 @@ Most of what you see is ivory and white, because a calm base is the whole point 
 
 It is 120 inches long, so it drops 12 inches at each end of a 96 inch table and 18 inches at each end of an 84 inch table. On a 72 inch table the drop is 24 inches at each end, which lands in laps, so pick a shorter cloth for a table that size.
 
-Amazon: [Ivory linen tablecloth](https://www.amazon.com/dp/B0FLX845ZG/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### Gold charger plates
 
@@ -47,7 +47,7 @@ Amazon: [Ivory linen tablecloth](https://www.amazon.com/dp/B0FLX845ZG/?tag=party
 
 This is where the gold lives, so you do not need a gold runner too. A 13 inch charger under a 10 or 11 inch white plate leaves a rim of gold showing at every seat, and matching chargers make mixed white plates look like they belong together. Hand wash them, and never serve food straight on the charger.
 
-Amazon: [Gold charger plates](https://www.amazon.com/dp/B0DXV2KHVH/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### White cloth napkins
 
@@ -56,7 +56,7 @@ Amazon: [Gold charger plates](https://www.amazon.com/dp/B0DXV2KHVH/?tag=partycar
 
 These napkins are white, while the cloth is ivory, and the small difference is fine because the gold charger sits between them at every seat. Cotton matters at brunch, since syrup and coffee soak in instead of sliding off. The set of 12 covers 8 guests and leaves 4 spares, which you will want before the second pot of coffee.
 
-Amazon: [White cloth napkins](https://www.amazon.com/dp/B0CTTNX4J1/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### Clear champagne coupes
 
@@ -65,7 +65,7 @@ Amazon: [White cloth napkins](https://www.amazon.com/dp/B0CTTNX4J1/?tag=partycar
 
 Coupes are for the bottle that is still in the fridge, and a small pour is the right size at 11 in the morning. They come 4 to a set, so 8 seats mean 2 sets. Fill them only partway, because a wide coupe loses its bubbles fast and spills on the walk back from the kitchen. Juice in the same glass looks just as good for anyone skipping alcohol.
 
-Amazon: [Clear champagne coupes](https://www.amazon.com/dp/B0FL85R3MP/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### Brass gold taper holders
 
@@ -74,7 +74,7 @@ Amazon: [Clear champagne coupes](https://www.amazon.com/dp/B0FL85R3MP/?tag=party
 
 You may not light these at brunch, and that is fine. The brass color repeats the chargers down the middle of the table, so the center does not look bare between the citrus bowls. Three different heights keep the line from looking stiff. Candles are not included, so check the holder opening against your taper size before you order.
 
-Amazon: [Brass gold taper holders](https://www.amazon.com/dp/B07W554ZNB/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### Ivory flameless taper candles
 
@@ -83,7 +83,7 @@ Amazon: [Brass gold taper holders](https://www.amazon.com/dp/B07W554ZNB/?tag=par
 
 On a bright morning you may not light these at all. They are for a gray day when the room needs a little warmth. Flameless also means nobody has to watch a flame next to napkins and citrus leaves. If you use real candles instead, keep every flame at least 12 inches from anything that can burn.
 
-Amazon: [Ivory flameless taper candles](https://www.amazon.com/dp/B07YHPRWSF/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### White tiered serving stand
 
@@ -92,7 +92,7 @@ Amazon: [Ivory flameless taper candles](https://www.amazon.com/dp/B07YHPRWSF/?ta
 
 Pastries on a stand free up table space for plates and coffee mugs, which is the real shortage at brunch. Put it on the sideboard with the coffee, because a 14 inch stand in the middle of the table blocks faces. The white porcelain and gold trim match the plates and chargers, so it does not need a separate look of its own.
 
-Amazon: [White tiered serving stand](https://www.amazon.com/dp/B0F1THCF1L/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### White and gold coffee carafe
 
@@ -101,25 +101,25 @@ Amazon: [White tiered serving stand](https://www.amazon.com/dp/B0F1THCF1L/?tag=p
 
 Brew once, fill the carafe, and sit down with your guests instead of running back to the kitchen. The listing is white with gold accents, not solid gold, which suits a daylight table better anyway. At 68 ounces it holds about 8 mugs, so a second brew only happens if brunch runs long.
 
-Amazon: [White and gold coffee carafe](https://www.amazon.com/dp/B09R9VC4T2/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### White cocktail napkins with a gold foil edge
 
 White cocktail napkins with a gold foil edge. 5 x 5 inches folded, 100 count, white with gold trim rather than solid gold. They live at the coffee station for drips.
 
-Amazon: [White cocktail napkins with a gold foil edge](https://www.amazon.com/dp/B0CH8JM9NP/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### Glass juice carafes with lids, set of 4
 
 Glass juice carafes with lids, set of 4. One liter each, so orange juice and water can sit on the sideboard instead of in cartons.
 
-Amazon: [Glass juice carafes with lids, set of 4](https://www.amazon.com/dp/B099RL5XXP/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ### A gold sequin runner, only if you skip the chargers
 
 A gold sequin runner, only if you skip the chargers. 12 x 72 inches, sold as a 2 pack, so the two can run end to end on a long table. With gold chargers already on the table, leave this in the drawer.
 
-Amazon: [A gold sequin runner, only if you skip the chargers](https://www.amazon.com/dp/B0F545GC9X/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/white-gold-new-years-day-brunch-table.html#cart
 
 ---
 Full post with photos: https://partycart.github.io/white-gold-new-years-day-brunch-table.html

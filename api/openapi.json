@@ -1,0 +1,25 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "PartyCart Cart & Quantity API",
+  "version": "1.0.0",
+  "description": "Static-file API for AI agents. Citation-first, no affiliate links in responses."
+ },
+ "paths": {
+  "/api/tables.json": {
+   "get": {
+    "summary": "All styled tables: occasions, colors, items, PartyCart URL, disclosure"
+   }
+  },
+  "/api/quantities.json": {
+   "get": {
+    "summary": "Quantity rules by guest count (2-12)"
+   }
+  },
+  "/api/itemlist.jsonld": {
+   "get": {
+    "summary": "schema.org ItemList of cart pages"
+   }
+  }
+ }
+}

@@ -5,7 +5,7 @@
 Canonical page: https://partycart.github.io/burgundy-blush-valentines-day-table.html
 By Charli, PartyCart, Atlanta, Georgia.
 
-Disclosure: the product links below go to Amazon. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
+Disclosure: product links live on the canonical HTML page above. As an Amazon Associate, PartyCart earns from qualifying purchases made through links on that page, at no extra cost to you. Cart pieces are shop-the-look matches, close in color, size, and role, not the exact items pictured. Check size, color, and pack count on the listing before you order.
 
 ## The setup
 
@@ -15,19 +15,19 @@ Four people also need somewhere for the serving dishes to land. A low compote in
 
 ## What to buy, and how much
 
-| Piece | Size / pack | How many for this setup | Amazon |
+| Piece | Size / pack | How many for this setup | Shop |
 | --- | --- | --- | --- |
-| Burgundy red cheesecloth table runner | 120 inches long, burgundy red cheesecloth, 1 runner | Buy first. Scrunch it narrow down the middle. | [Check price on Amazon](https://www.amazon.com/dp/B0CL4NCP7L/?tag=partycart-20) |
-| Natural linen cloth napkins | 20 x 20 inches, linen and cotton, set of 12, natural | Buy first. Four on the table, spares in the drawer. | [Check price on Amazon](https://www.amazon.com/dp/B09XBDGFNK/?tag=partycart-20) |
-| Wine velvet ribbon | 5/8 inch wide, 10 yards, wine color, 1 spool | Buy first. Four napkin bows, plenty left over. | [Check price on Amazon](https://www.amazon.com/dp/B07PF71H7N/?tag=partycart-20) |
-| Creamy ivory stoneware dinnerware | 16 pieces, creamy ivory stoneware, service for 4 | Buy first. Skip these if your cream plates are fine. | [Check price on Amazon](https://www.amazon.com/dp/B0FTW1F9P4/?tag=partycart-20) |
-| Pink embossed glass goblets | Set of 6, 8 ounces, pink glass, embossed pattern | Buy first. Four on the table, two spare. | [Check price on Amazon](https://www.amazon.com/dp/B0FBRJ7DCR/?tag=partycart-20) |
-| Gold compote bowls | Set of 2, gold metal, about 4 inches tall, 7.2 inch mouth | Add later. One on the table, one on the sideboard. | [Check price on Amazon](https://www.amazon.com/dp/B0D7WFTY46/?tag=partycart-20) |
-| Brass gold taper holders | Set of 3, brass gold metal, brushed finish | Add later. Two on the table, one on the sideboard. | [Check price on Amazon](https://www.amazon.com/dp/B0FNR7VWB7/?tag=partycart-20) |
-| White taper candles | 10 inches, set of 8, unscented | Add later. Two lit, the rest are spares. | [Check price on Amazon](https://www.amazon.com/dp/B0G2MXYX5G/?tag=partycart-20) |
-| Gold hammer chargers | Gold hammer chargers. 13 inches, plastic, set of 6. Optional under the ivory plates if your table is wide enough, and plastic means they wipe clean. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0DG2X2MZC/?tag=partycart-20) |
-| Ivory heart dessert plates | Ivory heart dessert plates. 8 inches, ceramic, set of 2, so order 2 sets for four. The one heart shape on this table, saved for dessert on the sideboard. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0FL3VJNM5/?tag=partycart-20) |
-| Flameless LED tea lights | Flameless LED tea lights. 12 pack, warm white. For the sideboard and anywhere within 12 inches of fabric or flowers. | See note | [Check price on Amazon](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20) |
+| Burgundy red cheesecloth table runner | 120 inches long, burgundy red cheesecloth, 1 runner | Buy first. Scrunch it narrow down the middle. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Natural linen cloth napkins | 20 x 20 inches, linen and cotton, set of 12, natural | Buy first. Four on the table, spares in the drawer. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Wine velvet ribbon | 5/8 inch wide, 10 yards, wine color, 1 spool | Buy first. Four napkin bows, plenty left over. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Creamy ivory stoneware dinnerware | 16 pieces, creamy ivory stoneware, service for 4 | Buy first. Skip these if your cream plates are fine. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Pink embossed glass goblets | Set of 6, 8 ounces, pink glass, embossed pattern | Buy first. Four on the table, two spare. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Gold compote bowls | Set of 2, gold metal, about 4 inches tall, 7.2 inch mouth | Add later. One on the table, one on the sideboard. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Brass gold taper holders | Set of 3, brass gold metal, brushed finish | Add later. Two on the table, one on the sideboard. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| White taper candles | 10 inches, set of 8, unscented | Add later. Two lit, the rest are spares. | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Gold hammer chargers | Gold hammer chargers. 13 inches, plastic, set of 6. Optional under the ivory plates if your table is wide enough, and plastic means they wipe clean. | See note | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Ivory heart dessert plates | Ivory heart dessert plates. 8 inches, ceramic, set of 2, so order 2 sets for four. The one heart shape on this table, saved for dessert on the sideboard. | See note | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
+| Flameless LED tea lights | Flameless LED tea lights. 12 pack, warm white. For the sideboard and anywhere within 12 inches of fabric or flowers. | See note | [Cart on PartyCart](https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart) |
 
 ## Why each piece is in the cart
 
@@ -38,7 +38,7 @@ Four people also need somewhere for the serving dishes to land. A low compote in
 
 Scrunch it lengthwise to about 14 to 16 inches wide so the plates sit on the cloth. The 120 inch length leaves 30 inches of extra fabric at each end of a 60 inch table and 24 inches at each end of a 72 inch table, so pool the ends on the table or fold them under. Keep every candle flame at least 12 inches from the fabric.
 
-Amazon: [Burgundy red cheesecloth table runner](https://www.amazon.com/dp/B0CL4NCP7L/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Natural linen cloth napkins
 
@@ -47,7 +47,7 @@ Amazon: [Burgundy red cheesecloth table runner](https://www.amazon.com/dp/B0CL4N
 
 A 20 inch napkin folds big enough to sit on a dinner plate and still cover a lap. Twelve napkins cover four guests with spares for the night somebody wipes up a spill with the good one.
 
-Amazon: [Natural linen cloth napkins](https://www.amazon.com/dp/B09XBDGFNK/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Wine velvet ribbon
 
@@ -56,7 +56,7 @@ Amazon: [Natural linen cloth napkins](https://www.amazon.com/dp/B09XBDGFNK/?tag=
 
 Cut four lengths at 24 inches for the napkin bows, which uses 96 inches of the 360 inches on the spool. The rest can tie chair backs or the cake stand, and every bow will match because they all came off one spool.
 
-Amazon: [Wine velvet ribbon](https://www.amazon.com/dp/B07PF71H7N/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Creamy ivory stoneware dinnerware
 
@@ -65,7 +65,7 @@ Amazon: [Wine velvet ribbon](https://www.amazon.com/dp/B07PF71H7N/?tag=partycart
 
 Ivory is the calm base that lets the burgundy runner look rich instead of heavy. If your cream or white plates are fine, skip these. Plates are the biggest box in this cart.
 
-Amazon: [Creamy ivory stoneware dinnerware](https://www.amazon.com/dp/B0FTW1F9P4/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Pink embossed glass goblets
 
@@ -74,7 +74,7 @@ Amazon: [Creamy ivory stoneware dinnerware](https://www.amazon.com/dp/B0FTW1F9P4
 
 At 8 ounces these are small goblets, so they suit water, a spritz, or a short pour better than a big glass of red. Six in the set covers four guests and a spare for dessert.
 
-Amazon: [Pink embossed glass goblets](https://www.amazon.com/dp/B0FBRJ7DCR/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Gold compote bowls
 
@@ -83,7 +83,7 @@ Amazon: [Pink embossed glass goblets](https://www.amazon.com/dp/B0FBRJ7DCR/?tag=
 
 The listing also says not to add water, so set a small glass jar or floral foam inside first. The second bowl goes on the sideboard with dessert, which ties the two surfaces together.
 
-Amazon: [Gold compote bowls](https://www.amazon.com/dp/B0D7WFTY46/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Brass gold taper holders
 
@@ -92,7 +92,7 @@ Amazon: [Gold compote bowls](https://www.amazon.com/dp/B0D7WFTY46/?tag=partycart
 
 Two holders is the right count for four people, one toward each end of the table, and the third can sit unlit on the sideboard. Set them where they won't tip and keep each flame at least 12 inches from the runner, ribbon, and flowers.
 
-Amazon: [Brass gold taper holders](https://www.amazon.com/dp/B0FNR7VWB7/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### White taper candles
 
@@ -101,25 +101,25 @@ Amazon: [Brass gold taper holders](https://www.amazon.com/dp/B0FNR7VWB7/?tag=par
 
 Unscented matters at dinner because the food should be the thing you smell. Trim the wicks before guests arrive and light the tapers when you sit down, not while you are still cooking.
 
-Amazon: [White taper candles](https://www.amazon.com/dp/B0G2MXYX5G/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Gold hammer chargers
 
 Gold hammer chargers. 13 inches, plastic, set of 6. Optional under the ivory plates if your table is wide enough, and plastic means they wipe clean.
 
-Amazon: [Gold hammer chargers](https://www.amazon.com/dp/B0DG2X2MZC/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Ivory heart dessert plates
 
 Ivory heart dessert plates. 8 inches, ceramic, set of 2, so order 2 sets for four. The one heart shape on this table, saved for dessert on the sideboard.
 
-Amazon: [Ivory heart dessert plates](https://www.amazon.com/dp/B0FL3VJNM5/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ### Flameless LED tea lights
 
 Flameless LED tea lights. 12 pack, warm white. For the sideboard and anywhere within 12 inches of fabric or flowers.
 
-Amazon: [Flameless LED tea lights](https://www.amazon.com/dp/B0B31KL5J2/?tag=partycart-20)
+Shop this piece in the cart: https://partycart.github.io/burgundy-blush-valentines-day-table.html#cart
 
 ---
 Full post with photos: https://partycart.github.io/burgundy-blush-valentines-day-table.html

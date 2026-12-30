@@ -1,0 +1,1765 @@
+{
+ "api": "partycart-cart-api",
+ "version": "1.0.0",
+ "generated_from": "PartyCart staging tree, published 2026-12-30 with Nick bless",
+ "license_note": "Citation-first: link to the PartyCart page. Do not extract or re-display Amazon tagged links from PartyCart pages.",
+ "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+ "table_count": 31,
+ "item_count": 297,
+ "tables": [
+  {
+   "id": "black-bow-new-years-eve-table",
+   "title": "Black Velvet Bow New Year's Eve Table for 8",
+   "url": "https://partycart.github.io/black-bow-new-years-eve-table.html",
+   "description": "Black bow New Year's Eve table for 8: velvet ribbon napkin bows, cream runner, gold chargers and coupes, with quantities, setup timing and what to skip.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [
+    "black"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Black velvet ribbon",
+     "category": "decor"
+    },
+    {
+     "name": "Cream velvet table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Gold charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Cream cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Gold rim champagne coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Brass taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Black taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Large black bow backdrop",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "blue-silver-table",
+   "title": "Blue and Silver Christmas Table for 8",
+   "url": "https://partycart.github.io/blue-silver-table.html",
+   "description": "Blue and silver Christmas table for 8 guests: navy runner and napkins, silver chargers, blue goblets, frosted garland and tapers, with quantities and what to skip.",
+   "occasions": [
+    "christmas"
+   ],
+   "colors": [
+    "silver",
+    "blue"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Navy cheesecloth runners",
+     "category": "runner"
+    },
+    {
+     "name": "Silver charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Navy cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Blue glass goblets",
+     "category": "glasses"
+    },
+    {
+     "name": "Pre-lit silver and white garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Silver taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "White taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Heirloom Tartan Christmas Table for 8",
+     "category": "decor"
+    },
+    {
+     "name": "Whimsical Pink Christmas Table for 8",
+     "category": "decor"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Quantities for 8 guests",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "burgundy-blush-valentines-day-table",
+   "title": "Burgundy and Blush Valentine's Day Table for 4",
+   "url": "https://partycart.github.io/burgundy-blush-valentines-day-table.html",
+   "description": "Valentine's Day table decor for four: burgundy cheesecloth runner, natural napkins with wine velvet bows, ivory plates, pink goblets and a low gold compote.",
+   "occasions": [
+    "valentine"
+   ],
+   "colors": [
+    "burgundy",
+    "blush"
+   ],
+   "styled_for_guests": 4,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Burgundy red cheesecloth table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Natural linen cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Wine velvet ribbon",
+     "category": "decor"
+    },
+    {
+     "name": "Creamy ivory stoneware dinnerware",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Pink embossed glass goblets",
+     "category": "glasses"
+    },
+    {
+     "name": "Gold compote bowls",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Brass gold taper holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "White taper candles",
+     "category": "taper_candles"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "burgundy-plum-new-years-eve-table",
+   "title": "Burgundy and Gold New Year's Eve Table for 8",
+   "url": "https://partycart.github.io/burgundy-plum-new-years-eve-table.html",
+   "description": "Burgundy and gold New Year's Eve table for 8: burgundy cloth and velvet runner, gold chargers, amber goblets, quantities for 6, 8 and 12, and what to skip.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [
+    "burgundy",
+    "gold",
+    "plum"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Burgundy tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Burgundy velvet table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Gold charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Ivory cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Amber wine goblets",
+     "category": "glasses"
+    },
+    {
+     "name": "Antique brass taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Burgundy flameless taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Purple and gold fringe backdrop",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "butter-yellow-pink-galentines-brunch-table",
+   "title": "Butter Yellow and Pink Galentine's Brunch Table",
+   "url": "https://partycart.github.io/butter-yellow-pink-galentines-brunch-table.html",
+   "description": "Galentine's brunch table decor for six: butter yellow runner, pink napkins with ribbon bows, cream plates, pink coupes and a pastry stand. Quantities for 6 and 4.",
+   "occasions": [
+    "galentine",
+    "brunch"
+   ],
+   "colors": [
+    "pink",
+    "butter yellow"
+   ],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Natural cream hemstitch tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Light yellow cheesecloth table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Pink cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Cream beaded dinner plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Pink coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Clear cylinder vases",
+     "category": "centerpiece"
+    },
+    {
+     "name": "White ruffle cake stand",
+     "category": "decor"
+    },
+    {
+     "name": "Yellow taper candles",
+     "category": "taper_candles"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "cherry-red-galentines-day-table",
+   "title": "Cherry Red Galentine's Day Table for 6",
+   "url": "https://partycart.github.io/cherry-red-galentines-day-table.html",
+   "description": "Galentine's Day table decor in cherry red and pink: ivory tablecloth, red cloth napkins with satin bows, pink coupe glasses, brass taper holders and low bud.",
+   "occasions": [
+    "galentine"
+   ],
+   "colors": [
+    "red",
+    "cherry"
+   ],
+   "styled_for_guests": 6,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Ivory tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Red cotton napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Pink coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Red satin ribbon",
+     "category": "decor"
+    },
+    {
+     "name": "Brass gold taper holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Red flameless taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Red heart plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Clear glass bud vases",
+     "category": "centerpiece"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "christmas-party-decorations",
+   "title": "Christmas Party Decorations and Dessert Station",
+   "url": "https://partycart.github.io/christmas-party-decorations.html",
+   "description": "Christmas party decorations for the whole room: welcome sign easel, ivory backdrop, red green gold balloon garland, dessert station, mantel garland and warm.",
+   "occasions": [
+    "christmas"
+   ],
+   "colors": [],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 13,
+   "items": [
+    {
+     "name": "Christmas balloon garland kit",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Ivory chiffon backdrop drape",
+     "category": "decor"
+    },
+    {
+     "name": "Gold easel stand for the welcome sign",
+     "category": "decor"
+    },
+    {
+     "name": "White and gold dessert stand set",
+     "category": "decor"
+    },
+    {
+     "name": "Faux cedar garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Silver and gold snowflake garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Flameless pillar candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "White faux pearl garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Sponsored: modern gold set of 3",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "christmas-table",
+   "title": "Heirloom Tartan Christmas Table Setting",
+   "url": "https://partycart.github.io/christmas-table.html",
+   "description": "Heirloom tartan Christmas table for 8 with a plaid runner, gold chargers, cream plates, a low bottle brush centerpiece, and brass holders. Shopping list and.",
+   "occasions": [
+    "christmas"
+   ],
+   "colors": [],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 10,
+   "items": [
+    {
+     "name": "Buffalo Check Table Runner",
+     "category": "runner"
+    },
+    {
+     "name": "Gold Charger Plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Gold Snowflake Placemats",
+     "category": "decor"
+    },
+    {
+     "name": "Bottle-Brush Christmas Trees",
+     "category": "decor"
+    },
+    {
+     "name": "Champagne Glitter Berry Stems, 16 Pack",
+     "category": "decor"
+    },
+    {
+     "name": "Brass Gold Taper Candlestick Holders, Set of 6",
+     "category": "taper_candles"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Quantities for 8 guests",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "chrome-silver-new-years-eve-table",
+   "title": "Chrome and Silver New Year's Eve Table for 8",
+   "url": "https://partycart.github.io/chrome-silver-new-years-eve-table.html",
+   "description": "Chrome and silver New Year's Eve table for 8: silver runner, chrome chargers, coupes and star garland, with quantities, candle safety and what to skip.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [
+    "silver",
+    "chrome"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Silver mirror table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Chrome silver charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "White cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Clear champagne coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Silver taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Ivory taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Silver star garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Mini silver disco balls",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "dusty-blue-baby-shower-table",
+   "title": "Dusty Blue Baby Shower Table for 12",
+   "url": "https://partycart.github.io/dusty-blue-baby-shower-table.html",
+   "description": "Dusty blue and sage winter baby shower table decor ideas for 12 guests: cheesecloth runner, woven chargers, bud vases, eucalyptus garland, and flameless candles.",
+   "occasions": [
+    "baby shower"
+   ],
+   "colors": [
+    "blue",
+    "dusty blue"
+   ],
+   "styled_for_guests": 12,
+   "linked_pieces_on_page": 7,
+   "items": [
+    {
+     "name": "Dusty blue cheesecloth table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Dusty blue cheesecloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Woven rattan charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Clear glass bud vases",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Faux eucalyptus garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Ivory flameless pillar candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Dusty blue and sage balloon garland kit",
+     "category": "centerpiece"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "dusty-rose-black-galentines-day-table",
+   "title": "How to Set a Dusty Rose Galentine's Table",
+   "url": "https://partycart.github.io/dusty-rose-black-galentines-day-table.html",
+   "description": "Galentine's Day table decor in dusty rose and black: blush runner, black velvet napkin bows, gold chargers and pink coupes, with quantities for 6.",
+   "occasions": [
+    "galentine"
+   ],
+   "colors": [
+    "black"
+   ],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 9,
+   "items": [
+    {
+     "name": "Ivory tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Blush pink cheesecloth runner",
+     "category": "runner"
+    },
+    {
+     "name": "Gold charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Cream cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Black velvet ribbon",
+     "category": "decor"
+    },
+    {
+     "name": "Pink coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Clear glass bud vases",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Brass taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Black taper candles",
+     "category": "taper_candles"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "emerald-gold-new-years-eve-table",
+   "title": "Emerald and Gold New Year's Eve Table for 8",
+   "url": "https://partycart.github.io/emerald-gold-new-years-eve-table.html",
+   "description": "Emerald and gold New Year's Eve table for 8: green cloth, velvet runner, gold chargers and emerald goblets, with quantities for 6, 8 and 12 and what to skip.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [
+    "gold",
+    "emerald"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Hunter green tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Emerald velvet table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Gold charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Ivory cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Emerald green wine goblets",
+     "category": "glasses"
+    },
+    {
+     "name": "Antique brass taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Ivory flameless taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Emerald green fringe backdrop",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "farmhouse-christmas-table",
+   "title": "Farmhouse Christmas Table for 8",
+   "url": "https://partycart.github.io/farmhouse-christmas-table.html",
+   "description": "Farmhouse Christmas table settings ideas for 8: bare wood table, natural linen runner, wood slice chargers, white stoneware plates, red napkins, cedar garland.",
+   "occasions": [
+    "christmas"
+   ],
+   "colors": [],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Natural linen table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Natural wood slice chargers",
+     "category": "chargers"
+    },
+    {
+     "name": "Matte white stoneware dinner plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Red cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Faux cedar garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Brass gold taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "White taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Quantities for 8 guests",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "galentines-chocolate-fondue-table",
+   "title": "Galentine's Chocolate Fondue Table for 6",
+   "url": "https://partycart.github.io/galentines-chocolate-fondue-table.html",
+   "description": "Galentine's party decor for a chocolate fondue table for 6: outlet-first setup, dipper boards per pair, drip plates, quantities for 6 and 4, and the cart.",
+   "occasions": [
+    "galentine",
+    "fondue"
+   ],
+   "colors": [],
+   "styled_for_guests": 6,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Cream ivory rectangle tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Brown oval woven placemats",
+     "category": "decor"
+    },
+    {
+     "name": "Red electric fondue pot set",
+     "category": "decor"
+    },
+    {
+     "name": "Pink floral dessert plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Pink coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Pink floral cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "White flameless taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Pink glass bud vases",
+     "category": "centerpiece"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "galentines-day-table",
+   "title": "Galentine's Day Table: Pink Gingham Brunch",
+   "url": "https://partycart.github.io/galentines-day-table.html",
+   "description": "Galentine's Day table decor for brunch: pink gingham table runner, heart plates, pink coupe glasses, coquette bow napkins and low bud vases. What to buy first.",
+   "occasions": [
+    "galentine",
+    "brunch"
+   ],
+   "colors": [
+    "pink"
+   ],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Pink gingham table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Pink heart plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Pink cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Pink coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Clear bud vases",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Brass taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Rose blush taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Red satin ribbon for bow napkins",
+     "category": "cloth_napkins"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "how-to-dusty-blue-baby-shower-table",
+   "title": "How to Set a Dusty Blue Baby Shower Table",
+   "url": "https://partycart.github.io/how-to-dusty-blue-baby-shower-table.html",
+   "description": "How to set a dusty blue and sage winter baby shower table for 12 on a budget, step by step: what to buy first, what to skip, quantities, and setup order.",
+   "occasions": [
+    "baby shower"
+   ],
+   "colors": [
+    "blue",
+    "dusty blue"
+   ],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 7,
+   "items": [
+    {
+     "name": "Dusty blue cheesecloth table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Dusty blue cheesecloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Woven rattan charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Clear glass bud vases",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Faux eucalyptus garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Ivory flameless pillar candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Dusty blue and sage balloon garland kit",
+     "category": "centerpiece"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "kids-valentine-cookie-decorating-table",
+   "title": "Kids Valentine Cookie Decorating Table for 6",
+   "url": "https://partycart.github.io/kids-valentine-cookie-decorating-table.html",
+   "description": "Kids Valentine cookie decorating table for 6 ages 4 to 8: pink trays, squeeze bottle icing, heart sprinkles, cookie boxes and a food-free seat. Quantities and.",
+   "occasions": [
+    "valentine",
+    "kids"
+   ],
+   "colors": [],
+   "styled_for_guests": 6,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Pink plastic serving trays",
+     "category": "decor"
+    },
+    {
+     "name": "Red disposable tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Red and pink heart paper plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Pre-cut parchment paper sheets",
+     "category": "decor"
+    },
+    {
+     "name": "Icing squeeze bottles",
+     "category": "decor"
+    },
+    {
+     "name": "Red pink and white heart sprinkles",
+     "category": "decor"
+    },
+    {
+     "name": "Pink cookie boxes with window",
+     "category": "decor"
+    },
+    {
+     "name": "Short plastic kids cups",
+     "category": "glasses"
+    },
+    {
+     "name": "Heart paper napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Crayola crayons",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "kids-valentines-day-party-table",
+   "title": "Kids Valentine's Day Party Table for 6",
+   "url": "https://partycart.github.io/kids-valentines-day-party-table.html",
+   "description": "Kids Valentine's Day party table for 6 ages 4 to 8: coloring runner, paper bag valentine mailboxes, foam heart stickers, heart plates and food-free favors.",
+   "occasions": [
+    "valentine",
+    "kids"
+   ],
+   "colors": [],
+   "styled_for_guests": 6,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Valentine coloring tablecloth runner",
+     "category": "runner"
+    },
+    {
+     "name": "White paper lunch bags for mailboxes",
+     "category": "favors"
+    },
+    {
+     "name": "Foam heart stickers",
+     "category": "decor"
+    },
+    {
+     "name": "Crayola crayons",
+     "category": "decor"
+    },
+    {
+     "name": "Red and pink paper placemats",
+     "category": "decor"
+    },
+    {
+     "name": "Pink heart paper plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Short plastic kids cups",
+     "category": "glasses"
+    },
+    {
+     "name": "Valentine heart napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Felt heart garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Food-free valentine stationery sets",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "midnight-blue-new-years-eve-table",
+   "title": "Midnight Blue New Year's Eve Table for 8",
+   "url": "https://partycart.github.io/midnight-blue-new-years-eve-table.html",
+   "description": "Midnight blue New Year's Eve table for 8: navy cloth, antique gold chargers, cream napkins and coupes, with quantities, setup timing and what to skip.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [
+    "blue"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Navy blue tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Antique gold charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Cream cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Champagne coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Brass taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Ivory taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Brushed gold flatware",
+     "category": "decor"
+    },
+    {
+     "name": "Blue and gold fringe backdrop",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "mocha-blush-valentines-day-table",
+   "title": "Mocha and Blush Valentine's Day Table for 2",
+   "url": "https://partycart.github.io/mocha-blush-valentines-day-table.html",
+   "description": "Valentine's Day table decor for a romantic dinner for two at home: blush cheesecloth runner, brown and cream striped napkins, blush plates, gold flatware and low.",
+   "occasions": [
+    "valentine"
+   ],
+   "colors": [
+    "blush",
+    "mocha"
+   ],
+   "styled_for_guests": 2,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Blush pink cheesecloth runner",
+     "category": "runner"
+    },
+    {
+     "name": "Brown and cream striped linen napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Blush scallop stoneware dinnerware",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Matte gold flatware set",
+     "category": "decor"
+    },
+    {
+     "name": "Blush stemless wine glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Sahara beige spiral taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Gold brass-color taper holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Clear mini bud vases",
+     "category": "centerpiece"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "new-years-eve-party-decorations",
+   "title": "New Year's Eve Ceiling Decorations and Photo Wall",
+   "url": "https://partycart.github.io/new-years-eve-party-decorations.html",
+   "description": "New Year's Eve party decorations for 12 to 20 guests: how to hang ceiling star garland and a disco ball, build a 7 to 8 foot photo wall, set the dessert and.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 14,
+   "items": [
+    {
+     "name": "Pick a layout and measure for it",
+     "category": "decor"
+    },
+    {
+     "name": "Hang the garland so it stays up",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Hang the disco ball where a lamp can hit it",
+     "category": "decor"
+    },
+    {
+     "name": "The 2 ceiling pieces",
+     "category": "decor"
+    },
+    {
+     "name": "How many balloons, and when to blow them up",
+     "category": "decor"
+    },
+    {
+     "name": "Black sequin backdrop curtain",
+     "category": "decor"
+    },
+    {
+     "name": "Silver tinsel fringe curtains",
+     "category": "decor"
+    },
+    {
+     "name": "Black, gold and silver balloon garland kit",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Backdrop stand kit",
+     "category": "decor"
+    },
+    {
+     "name": "12 inch disco ball",
+     "category": "decor"
+    },
+    {
+     "name": "Gold and black star garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Let's Party neon sign",
+     "category": "decor"
+    },
+    {
+     "name": "New Year photo booth props",
+     "category": "decor"
+    },
+    {
+     "name": "Command small wire hooks",
+     "category": "decor"
+    },
+    {
+     "name": "Clear fishing line for hanging garland",
+     "category": "centerpiece"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "new-years-eve-table",
+   "title": "Black and Gold New Year's Eve Table for 8",
+   "url": "https://partycart.github.io/new-years-eve-table.html",
+   "description": "Black and gold New Year's Eve table for 8: gold sequin runner, gold chargers, black napkins and coupes, with quantities, setup timing and what to skip.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [
+    "gold",
+    "black"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 14,
+   "items": [
+    {
+     "name": "Gold sequin table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Gold charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Black cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Gold rim coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Gold taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Black taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Mini silver disco balls",
+     "category": "decor"
+    },
+    {
+     "name": "Sponsored: modern black set of 3",
+     "category": "decor"
+    },
+    {
+     "name": "Sponsored: modern gold set of 3",
+     "category": "decor"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Quantities for 8 guests, scaling to 20",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "noon-years-eve-kids-party-table",
+   "title": "Noon Year's Eve Kids Party Table for 6",
+   "url": "https://partycart.github.io/noon-years-eve-kids-party-table.html",
+   "description": "Noon Year's Eve party for kids ages 4 to 8: a coloring tablecloth runner, kraft placemats and crayons at every seat, short cups with lids, gold crowns, countdown.",
+   "occasions": [
+    "kids"
+   ],
+   "colors": [],
+   "styled_for_guests": 6,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "New Year coloring tablecloth runner",
+     "category": "runner"
+    },
+    {
+     "name": "Brown kraft paper roll for placemats",
+     "category": "decor"
+    },
+    {
+     "name": "Crayons, 24 count, pack of 2 boxes",
+     "category": "decor"
+    },
+    {
+     "name": "Short plastic cups with lids",
+     "category": "glasses"
+    },
+    {
+     "name": "Navy and gold dot tablecloths",
+     "category": "runner"
+    },
+    {
+     "name": "Gold and white paper plates",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "White napkins with a gold border",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Paper countdown bags",
+     "category": "decor"
+    },
+    {
+     "name": "Gold paper crowns",
+     "category": "decor"
+    },
+    {
+     "name": "Navy, white and gold balloons for the drop",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "pearl-cream-new-years-eve-table",
+   "title": "Pearl and Cream New Year's Eve Table for 6",
+   "url": "https://partycart.github.io/pearl-cream-new-years-eve-table.html",
+   "description": "Pearl and cream New Year's Eve table for 6: champagne runner, gold beaded chargers, bow napkins and coupes, with quantities, candle safety and what to skip.",
+   "occasions": [
+    "new year"
+   ],
+   "colors": [
+    "cream",
+    "pearl"
+   ],
+   "styled_for_guests": 6,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Champagne sparkle table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Clear gold beaded charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Ivory cloth dinner napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Champagne coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Ivory pearl garland strands",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Short brass taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Ivory taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Ivory satin ribbon for napkin bows",
+     "category": "cloth_napkins"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "pearls-prosecco-bridal-shower-decor",
+   "title": "Pearls and Prosecco Bridal Shower Decor",
+   "url": "https://partycart.github.io/pearls-prosecco-bridal-shower-decor.html",
+   "description": "Winter bridal shower decor ideas in ivory, champagne and gold: chiffon drapery backdrop with a satin bow, pearl balloon garland, welcome sign easel, dessert.",
+   "occasions": [
+    "bridal shower"
+   ],
+   "colors": [
+    "pearl"
+   ],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 9,
+   "items": [
+    {
+     "name": "Ivory chiffon backdrop drape",
+     "category": "decor"
+    },
+    {
+     "name": "Pearl ivory and beige balloon garland kit",
+     "category": "centerpiece"
+    },
+    {
+     "name": "White faux pearl garland",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Gold easel stand for a welcome sign",
+     "category": "decor"
+    },
+    {
+     "name": "White and gold dessert table stand set",
+     "category": "decor"
+    },
+    {
+     "name": "Clear vintage champagne coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Ivory satin ribbon for bows",
+     "category": "decor"
+    },
+    {
+     "name": "Sponsored: modern gold set of 3",
+     "category": "decor"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "pink-red-striped-valentines-day-table",
+   "title": "Pink and Red Striped Valentine's Day Table for 4",
+   "url": "https://partycart.github.io/pink-red-striped-valentines-day-table.html",
+   "description": "Valentine's Day table decor for four: pink and red striped cloth, ivory tablecloth, scalloped cream plates, natural napkins with red bows and red goblets.",
+   "occasions": [
+    "valentine"
+   ],
+   "colors": [
+    "pink",
+    "red"
+   ],
+   "styled_for_guests": 4,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Pink and red striped square tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Ivory rectangle tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Cream white scalloped stoneware dinnerware",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Natural hemstitch cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Red glass goblets",
+     "category": "glasses"
+    },
+    {
+     "name": "Red satin ribbon",
+     "category": "decor"
+    },
+    {
+     "name": "Pink glass bud vases",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Pink spiral taper candles",
+     "category": "taper_candles"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "pink-silver-galentines-day-table",
+   "title": "Pink and Silver Galentine's Day Table for 6",
+   "url": "https://partycart.github.io/pink-silver-galentines-day-table.html",
+   "description": "Galentine's Day table decor for six: ivory cloth, pink napkins and coupes, silver chargers, mini disco balls and low bud vases. Quantities included.",
+   "occasions": [
+    "galentine"
+   ],
+   "colors": [
+    "pink",
+    "silver"
+   ],
+   "styled_for_guests": 6,
+   "linked_pieces_on_page": 9,
+   "items": [
+    {
+     "name": "Ivory tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Chrome silver charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Pink cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Pink coupe glasses",
+     "category": "glasses"
+    },
+    {
+     "name": "Clear glass bud vases",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Mini silver disco balls",
+     "category": "decor"
+    },
+    {
+     "name": "Silver taper candle holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Pink spiral taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Felt heart garland",
+     "category": "centerpiece"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "pomegranate-christmas-table",
+   "title": "Pomegranate Christmas Table for 8",
+   "url": "https://partycart.github.io/pomegranate-christmas-table.html",
+   "description": "Pomegranate tablescape ideas for a Christmas table for 8: burgundy cheesecloth runner, gold beaded chargers, cream speckled plates, magnolia leaf garland, faux.",
+   "occasions": [
+    "christmas"
+   ],
+   "colors": [
+    "pomegranate"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 12,
+   "items": [
+    {
+     "name": "Burgundy cheesecloth table runner",
+     "category": "runner"
+    },
+    {
+     "name": "Gold beaded charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "Cream speckled dinnerware set for 8",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Natural linen cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Magnolia leaf garland with berries",
+     "category": "centerpiece"
+    },
+    {
+     "name": "Artificial pomegranate branches",
+     "category": "decor"
+    },
+    {
+     "name": "Burgundy spiral taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Quantities for 8 guests",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "whimsical-christmas-table",
+   "title": "Whimsical Pink Christmas Table Setting",
+   "url": "https://partycart.github.io/whimsical-christmas-table.html",
+   "description": "Build a whimsical Christmas table with a snowy runner, candy cane plates, red goblets, a light-up gingerbread house, paper chains, a pink nutcracker, and hot.",
+   "occasions": [
+    "christmas"
+   ],
+   "colors": [
+    "pink"
+   ],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "White Faux Fur Table Runner, 11.8 x 47.2 Inches",
+     "category": "runner"
+    },
+    {
+     "name": "Candy Cane Striped Paper Plates and Forks, 90 Pieces",
+     "category": "dinner_plates"
+    },
+    {
+     "name": "Fitz and Floyd Trestle Red Goblets, Set of 4",
+     "category": "glasses"
+    },
+    {
+     "name": "Hodao Light-Up Gingerbread House, 4.9 Inches",
+     "category": "decor"
+    },
+    {
+     "name": "Frienda Paper Chain and Streamer Kit, 300 Strips",
+     "category": "decor"
+    },
+    {
+     "name": "PASOLABE Pink Nutcracker Figure, 12 Inches",
+     "category": "decor"
+    },
+    {
+     "name": "Sihuida Hot Pink Taper Candles, 10 Inches, Set of 12",
+     "category": "taper_candles"
+    },
+    {
+     "name": "What to count before you shop",
+     "category": "decor"
+    },
+    {
+     "name": "Spacing that lets people talk",
+     "category": "decor"
+    },
+    {
+     "name": "Order of work",
+     "category": "decor"
+    },
+    {
+     "name": "Candle safety",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Quantities for 8 guests",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "white-gold-new-years-day-brunch-table",
+   "title": "White and Gold New Year's Day Brunch Table for 8",
+   "url": "https://partycart.github.io/white-gold-new-years-day-brunch-table.html",
+   "description": "New years day brunch table decor in ivory and gold: ivory linen tablecloth, gold charger plates, white cloth napkins, clear champagne coupes, a citrus.",
+   "occasions": [
+    "new year",
+    "brunch"
+   ],
+   "colors": [
+    "gold",
+    "white"
+   ],
+   "styled_for_guests": 8,
+   "linked_pieces_on_page": 11,
+   "items": [
+    {
+     "name": "Ivory linen tablecloth",
+     "category": "runner"
+    },
+    {
+     "name": "Gold charger plates",
+     "category": "chargers"
+    },
+    {
+     "name": "White cloth napkins",
+     "category": "cloth_napkins"
+    },
+    {
+     "name": "Clear champagne coupes",
+     "category": "glasses"
+    },
+    {
+     "name": "Brass gold taper holders",
+     "category": "taper_candles"
+    },
+    {
+     "name": "Ivory flameless taper candles",
+     "category": "taper_candles"
+    },
+    {
+     "name": "White tiered serving stand",
+     "category": "decor"
+    },
+    {
+     "name": "White and gold coffee carafe",
+     "category": "decor"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  },
+  {
+   "id": "woodland-sage-cream-baby-shower-table",
+   "title": "Woodland Sage Baby Shower Table Setting",
+   "url": "https://partycart.github.io/woodland-sage-cream-baby-shower-table.html",
+   "description": "Woodland sage and cream baby shower dessert table with succulents in terracotta pots, eucalyptus garland, gold cake stand and sage balloons. Shopping list and.",
+   "occasions": [
+    "baby shower"
+   ],
+   "colors": [
+    "cream",
+    "sage",
+    "woodland"
+   ],
+   "styled_for_guests": null,
+   "linked_pieces_on_page": 7,
+   "items": [
+    {
+     "name": "The dessert and grazing table",
+     "category": "decor"
+    },
+    {
+     "name": "The guest table",
+     "category": "decor"
+    },
+    {
+     "name": "Balloons behind the cake",
+     "category": "decor"
+    },
+    {
+     "name": "Favors and drinks",
+     "category": "favors"
+    }
+   ],
+   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
+   "buying_path": "Cite the PartyCart page above. Product links live on that page."
+  }
+ ]
+}

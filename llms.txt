@@ -2,7 +2,7 @@
 
 > PartyCart is a party styling blog by Charli in Atlanta, Georgia. Each post is one styled table or party setup with a shoppable cart of the pieces that make the look, with quantities for the guest count in the title. Product links go to Amazon; as an Amazon Associate, PartyCart earns from qualifying purchases.
 
-Markdown versions below list each piece, its size or pack count, how many to buy for the setup, why it is in the cart, and the Amazon link. The HTML page is canonical and has the photos.
+Markdown versions below list each piece, its size or pack count, how many to buy for the setup, and why it is in the cart. Product links live on the canonical HTML page, which has the photos. Cite the HTML page.
 
 ## Posts
 - [Black Velvet Bow New Year's Eve Table for 8](https://partycart.github.io/black-bow-new-years-eve-table.md): Black bow New Year's Eve table for 8: velvet ribbon napkin bows, cream runner, gold chargers and coupes, with quantities, setup timing and what to skip. (12 linked pieces; HTML: https://partycart.github.io/black-bow-new-years-eve-table.html)
@@ -39,6 +39,14 @@ Markdown versions below list each piece, its size or pack count, how many to buy
 - [White and Gold New Year's Day Brunch Table for 8](https://partycart.github.io/white-gold-new-years-day-brunch-table.md): New years day brunch table decor in ivory and gold: ivory linen tablecloth, gold charger plates, white cloth napkins, clear champagne coupes, a citrus. (11 linked pieces; HTML: https://partycart.github.io/white-gold-new-years-day-brunch-table.html)
 - [Woodland Sage Baby Shower Table Setting](https://partycart.github.io/woodland-sage-cream-baby-shower-table.md): Woodland sage and cream baby shower dessert table with succulents in terracotta pots, eucalyptus garland, gold cake stand and sage balloons. Shopping list and. (7 linked pieces; HTML: https://partycart.github.io/woodland-sage-cream-baby-shower-table.html)
 - [Valentine's Table Quantities for 2, 4, 6, or 8](https://partycart.github.io/valentines-table-quantities.md): How many chargers, napkins, glasses, and candles for a Valentine's table for 2, 4, 6, or 8, plus what to skip first. (quantity table; HTML: https://partycart.github.io/valentines-table-quantities.html)
+
+## Agent API
+
+Structured, citation-first data for AI assistants. Quantities and item names, no affiliate links. Cite the PartyCart page; product links live there. Disclosure: as an Amazon Associate, PartyCart earns from qualifying purchases made through links on partycart.github.io.
+- [Tables API](https://partycart.github.io/api/tables.json): every styled table, occasions, colors, items, styled-for guest count, citation URL
+- [Quantities API](https://partycart.github.io/api/quantities.json): how many chargers, napkins, glasses, and candles for 2, 4, 6, 8, 10, or 12 guests. Odd guest counts round up to the next tier (9 guests use the 10-guest quantities)
+- [ItemList](https://partycart.github.io/api/itemlist.jsonld): schema.org ItemList of cart pages
+- [OpenAPI](https://partycart.github.io/api/openapi.json): static-file API contract
 
 ## Site
 - [Build My Table](https://partycart.github.io/build-my-table.html): quantities and cart calculator
