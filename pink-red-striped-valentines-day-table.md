@@ -25,6 +25,7 @@ That balance works for a double date on Sunday, February 14. It feels playful wh
 | Red satin ribbon | 1.5 inches wide, 25 yards, red satin, 1 spool | Extra, if you want it. Four napkin bows, plenty left over. | [Cart on PartyCart](https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart) |
 | Pink glass bud vases | Set of 12, pink glass, vintage style | Extra, if you want it. Three on the table, rest for sideboard and entry. | [Cart on PartyCart](https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart) |
 | Pink spiral taper candles | 10 inches, set of 4, pink, unscented | Extra, if you want it. Two lit, the rest are spares. | [Cart on PartyCart](https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart) |
+| Pink and red bow garland | 7 long-tail bows, 4 red and 3 pink, on a slim pink ribbon, 1 garland | Add it if the room needs the same colors as the table. | [Cart on PartyCart](https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart) |
 | White marble taper holders | White marble taper holders. Set of 2, white marble. Buy these if you don't have holders. Spiral tapers wobble in a loose fit. | See note | [Cart on PartyCart](https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart) |
 | Ivory heart dessert plates | Ivory heart dessert plates. 8 inches, ceramic, set of 2, so order 2 sets for four. Dessert is where the heart shape shows up, out on the sideboard. | See note | [Cart on PartyCart](https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart) |
 | Flameless LED tea lights | Flameless LED tea lights. 12 pack, warm white. For the sideboard, the entry console, and anywhere within 12 inches of fabric or flowers. | See note | [Cart on PartyCart](https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart) |
@@ -100,6 +101,15 @@ Shop this piece in the cart: https://partycart.github.io/pink-red-striped-valent
 - Quantity: Extra, if you want it. Two lit, the rest are spares.
 
 There is no scent on these, so dinner still smells like dinner. Set them in holders that won't tip, beside the striped band and keep each flame at least 12 inches from fabric, ribbon, and flowers.
+
+Shop this piece in the cart: https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart
+
+### Pink and red bow garland
+
+- Size / pack: 7 long-tail bows, 4 red and 3 pink, on a slim pink ribbon, 1 garland
+- Quantity: Add it if the room needs the same colors as the table.
+
+Hang one garland across a mantel, shelf, or dessert table front, then shape the soft bows by hand so the tails fall evenly. Check the measured size on the listing before you order, because the right swag depends on the width you are covering.
 
 Shop this piece in the cart: https://partycart.github.io/pink-red-striped-valentines-day-table.html#cart
 
