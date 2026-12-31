@@ -4,8 +4,8 @@
   "generated_from": "PartyCart staging tree, published 2026-12-30 with Nick bless",
   "license_note": "Citation-first: link to the PartyCart page. Do not extract or re-display Amazon tagged links from PartyCart pages.",
   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
-  "table_count": 34,
-  "item_count": 328,
+  "table_count": 35,
+  "item_count": 339,
   "tables": [
     {
       "id": "black-bow-new-years-eve-table",
@@ -1944,6 +1944,71 @@
         {
           "name": "Pink spiral taper candles",
           "category": "taper_candles"
+        }
+      ],
+      "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you."
+    },
+    {
+      "id": "lilac-silver-galentines-brunch-table",
+      "title": "Lilac and Silver Galentine's Brunch Table for 8",
+      "url": "https://partycart.github.io/lilac-silver-galentines-brunch-table.html",
+      "description": "Galentine's Day table decor for a brunch for 8: lilac tulips, silver chargers, pink gingham runner and clear coupes. Quantities for 4, 6 and 8.",
+      "occasions": [
+        "galentine's day"
+      ],
+      "colors": [
+        "lilac",
+        "silver",
+        "pink",
+        "ivory",
+        "white"
+      ],
+      "styled_for_guests": 8,
+      "linked_pieces_on_page": 11,
+      "items": [
+        {
+          "name": "Ivory tablecloth",
+          "category": "tablecloth"
+        },
+        {
+          "name": "Pink gingham table runner",
+          "category": "runner"
+        },
+        {
+          "name": "Silver charger plates",
+          "category": "chargers"
+        },
+        {
+          "name": "Cream white scalloped stoneware dinnerware",
+          "category": "plates"
+        },
+        {
+          "name": "White cloth napkins",
+          "category": "cloth_napkins"
+        },
+        {
+          "name": "Clear champagne coupe glasses",
+          "category": "glasses"
+        },
+        {
+          "name": "Clear glass bud vases",
+          "category": "vases"
+        },
+        {
+          "name": "Silver taper candle holders",
+          "category": "taper_candles"
+        },
+        {
+          "name": "Pink spiral taper candles",
+          "category": "taper_candles"
+        },
+        {
+          "name": "Mini silver disco balls",
+          "category": "decor"
+        },
+        {
+          "name": "White ruffle cake stand",
+          "category": "serving"
         }
       ],
       "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you."

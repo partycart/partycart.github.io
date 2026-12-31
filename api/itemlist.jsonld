@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "PartyCart styled tables with carts and quantities",
-  "numberOfItems": 34,
+  "numberOfItems": 35,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -207,6 +207,12 @@
       "position": 34,
       "url": "https://partycart.github.io/blush-cherry-valentines-day-table.html",
       "name": "Blush and Cherry Valentine's Day Table for 6"
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "url": "https://partycart.github.io/lilac-silver-galentines-brunch-table.html",
+      "name": "Lilac and Silver Galentine's Brunch Table for 8"
     }
   ]
 }
