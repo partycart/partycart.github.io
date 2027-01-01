@@ -4,8 +4,8 @@
   "generated_from": "PartyCart staging tree, published 2026-12-30 with Nick bless",
   "license_note": "Citation-first: link to the PartyCart page. Do not extract or re-display Amazon tagged links from PartyCart pages.",
   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
-  "table_count": 36,
-  "item_count": 350,
+  "table_count": 37,
+  "item_count": 361,
   "tables": [
     {
       "id": "black-bow-new-years-eve-table",
@@ -2072,6 +2072,70 @@
         },
         {
           "name": "Ivory taper candles",
+          "category": "taper_candles"
+        }
+      ],
+      "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you."
+    },
+    {
+      "id": "black-gold-valentines-date-night-table",
+      "title": "How to Set a Black and Gold Valentine's Table for 2",
+      "url": "https://partycart.github.io/black-gold-valentines-date-night-table.html",
+      "description": "Valentine's Day table decor for a romantic dinner for two: black napkins and tapers, gold chargers and cream plates on an ivory cloth, with quantities for 2.",
+      "occasions": [
+        "valentine's day"
+      ],
+      "colors": [
+        "black",
+        "gold",
+        "ivory",
+        "red"
+      ],
+      "styled_for_guests": 2,
+      "linked_pieces_on_page": 11,
+      "items": [
+        {
+          "name": "Ivory tablecloth",
+          "category": "tablecloth"
+        },
+        {
+          "name": "Black cloth napkins",
+          "category": "cloth_napkins"
+        },
+        {
+          "name": "Red satin ribbon",
+          "category": "decor"
+        },
+        {
+          "name": "Creamy ivory stoneware dinnerware",
+          "category": "plates"
+        },
+        {
+          "name": "Gold charger plates",
+          "category": "chargers"
+        },
+        {
+          "name": "Matte gold flatware set",
+          "category": "flatware"
+        },
+        {
+          "name": "Gold rim champagne coupe glasses",
+          "category": "glasses"
+        },
+        {
+          "name": "Gold compote bowls",
+          "category": "centerpiece"
+        },
+        {
+          "name": "Clear mini bud vases",
+          "category": "vases"
+        },
+        {
+          "name": "Brass gold taper holders",
+          "category": "taper_candles"
+        },
+        {
+          "name": "Black taper candles",
           "category": "taper_candles"
         }
       ],

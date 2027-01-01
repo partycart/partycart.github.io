@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "PartyCart styled tables with carts and quantities",
-  "numberOfItems": 36,
+  "numberOfItems": 37,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -219,6 +219,12 @@
       "position": 36,
       "url": "https://partycart.github.io/burgundy-ivory-valentines-date-night-table.html",
       "name": "Burgundy and Ivory Valentine's Date Night Table for 2"
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "url": "https://partycart.github.io/black-gold-valentines-date-night-table.html",
+      "name": "How to Set a Black and Gold Valentine's Table for 2"
     }
   ]
 }
