@@ -4,8 +4,8 @@
   "generated_from": "PartyCart staging tree, published 2026-12-30 with Nick bless",
   "license_note": "Citation-first: link to the PartyCart page. Do not extract or re-display Amazon tagged links from PartyCart pages.",
   "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you.",
-  "table_count": 35,
-  "item_count": 339,
+  "table_count": 36,
+  "item_count": 350,
   "tables": [
     {
       "id": "black-bow-new-years-eve-table",
@@ -2009,6 +2009,70 @@
         {
           "name": "White ruffle cake stand",
           "category": "serving"
+        }
+      ],
+      "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you."
+    },
+    {
+      "id": "burgundy-ivory-valentines-date-night-table",
+      "title": "Burgundy and Ivory Valentine's Date Night Table for 2",
+      "url": "https://partycart.github.io/burgundy-ivory-valentines-date-night-table.html",
+      "description": "Valentine's Day table decor for a date night for 2: burgundy runner, ivory cloth, cream plates and clear coupes, with quantities for 2 and 4.",
+      "occasions": [
+        "valentine's day"
+      ],
+      "colors": [
+        "burgundy",
+        "ivory",
+        "cream",
+        "gold"
+      ],
+      "styled_for_guests": 2,
+      "linked_pieces_on_page": 11,
+      "items": [
+        {
+          "name": "Ivory tablecloth",
+          "category": "tablecloth"
+        },
+        {
+          "name": "Burgundy red cheesecloth table runner",
+          "category": "runner"
+        },
+        {
+          "name": "Natural linen cloth napkins",
+          "category": "cloth_napkins"
+        },
+        {
+          "name": "Wine velvet ribbon",
+          "category": "decor"
+        },
+        {
+          "name": "Creamy ivory stoneware dinnerware",
+          "category": "plates"
+        },
+        {
+          "name": "Gold charger plates",
+          "category": "chargers"
+        },
+        {
+          "name": "Clear champagne coupe glasses",
+          "category": "glasses"
+        },
+        {
+          "name": "Gold compote bowls",
+          "category": "centerpiece"
+        },
+        {
+          "name": "Clear mini bud vases",
+          "category": "vases"
+        },
+        {
+          "name": "Brass gold taper holders",
+          "category": "taper_candles"
+        },
+        {
+          "name": "Ivory taper candles",
+          "category": "taper_candles"
         }
       ],
       "disclosure": "PartyCart earns from qualifying purchases made through links on partycart.github.io. As an Amazon Associate, PartyCart earns from qualifying purchases, at no extra cost to you."

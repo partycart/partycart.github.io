@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "PartyCart styled tables with carts and quantities",
-  "numberOfItems": 35,
+  "numberOfItems": 36,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -213,6 +213,12 @@
       "position": 35,
       "url": "https://partycart.github.io/lilac-silver-galentines-brunch-table.html",
       "name": "Lilac and Silver Galentine's Brunch Table for 8"
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "url": "https://partycart.github.io/burgundy-ivory-valentines-date-night-table.html",
+      "name": "Burgundy and Ivory Valentine's Date Night Table for 2"
     }
   ]
 }
